@@ -1,0 +1,16 @@
+{
+  "name": "adaptive-mirror-miniprogram",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Open-source WeChat Mini Program for native 3D AR eyewear and headwear try-on and appearance management. Mini program runtime is native CommonJS and requires no npm build.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node tools/check_project.js",
+    "recommendation:report": "node tools/recommendation-report.js",
+    "recommendation:resources": "node tools/recommendation-report.js --write-resources",
+    "recommendation:v2-report": "node tools/recommendation-v2-report.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

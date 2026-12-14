@@ -1,0 +1,11 @@
+{
+  "evidence": "synthetic-data-NOT-device-performance",
+  "sampleIntervalMs": 33,
+  "rawStdNormalized": 0.003143711990633715,
+  "filteredStdNormalized": 0.0008196061188103604,
+  "reductionPercent": 73.9287148042737,
+  "stepRaw": 0.42,
+  "stepFilteredAfter33ms": 0.38794376376409795,
+  "tauSlow": 0.08,
+  "tauFast": 0.025
+}

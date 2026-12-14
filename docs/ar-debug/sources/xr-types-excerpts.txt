@@ -1,0 +1,316 @@
+LINES 1550-1598
+     * 支持定制的渲染状态。
+     *
+     * 大部分状态会定制的开发者应该看名字就懂，就不详细说明了。
+     */
+    export interface IRenderStates {
+        /**
+         * 渲染队列，大于等于`2500`为透明物体，否则为非透明物体。
+         */
+        renderQueue?: number
+        blendOn?: boolean
+        /**
+         * 不要使用，使用`blendSrcRGB`。
+         */
+        blendSrc?: Kanata.EBlendFactor
+        blendSrcRGB?: Kanata.EBlendFactor
+        blendSrcAlpha?: Kanata.EBlendFactor
+        /**
+         * 不要使用，使用`blendDstRGB`。
+         */
+        blendDst?: Kanata.EBlendFactor
+        blendDstRGB?: Kanata.EBlendFactor
+        blendDstAlpha?: Kanata.EBlendFactor
+        blendFunc?: Kanata.EBlendEquation
+        cullOn?: boolean
+        cullFace?: Kanata.ECullMode
+        depthWrite?: boolean
+        depthTestOn?: boolean
+        depthTestComp?: Kanata.ECompareFunc
+        /**
+         * 在基础库版本`v2.31.1`以上支持。
+         */
+        colorWrite?: number
+        stencilWriteMask?: number
+        stencilTestOn?: boolean
+        stencilRef?: number
+        stencilReadMask?: number
+        stencilComp?: Kanata.ECompareFunc
+        stencilPass?: Kanata.EStencilOp
+        stencilFail?: Kanata.EStencilOp
+        stencilZFail?: Kanata.EStencilOp
+        primitiveType?: Kanata.EPrimitiveType
+    }
+    /**
+     * `Effect`资源的参数接口。
+     */
+    export interface IEffectAsset {
+        /**
+         * 名字，应当和`registerEffect`时的名字一致。
+         */
+
+LINES 5238-5309
+    export default class Transform extends Component<ITransformData> {
+        /**
+         * 详见{@link TransformSchema}。
+         */
+        readonly schema: IComponentSchema
+        readonly priority: number
+        get node(): import('XrFrame/kanata/lib/index').Entity3D
+        /**
+         * 获取世界矩阵，**注意不可修改**。
+         */
+        get worldMatrix(): Matrix4
+        /**
+         * 获取世界绝对位移，**注意不可修改**。
+         */
+        get worldPosition(): Vector3
+        /**
+         * 获取世界绝对旋转，**注意不可修改**。
+         */
+        get worldQuaternion(): Quaternion
+        /**
+         * 获取世界绝对缩放，**注意不可修改**。
+         */
+        get worldScale(): Vector3
+        /**
+         * 获取世界前向向量，**注意不可修改**。
+         */
+        get worldForward(): Vector3
+        /**
+         * 获取世界上向向量，**注意不可修改**。
+         */
+        get worldUp(): Vector3
+        /**
+         * 获取世界右向向量，**注意不可修改**。
+         */
+        get worldRight(): Vector3
+        get position(): Vector3
+        /**
+         * 注意如果这里直接修改，使用**弧度**。
+         */
+        get rotation(): Vector3
+        get quaternion(): Quaternion
+        get scale(): Vector3
+        get visible(): boolean
+        set visible(value: boolean)
+        get layer(): number
+        set layer(value: number)
+        /**
+         * @internal
+         */
+        /**
+         * 直接设置本地矩阵。
+         */
+        setLocalMatrix(mat: Matrix4): void
+        onAdd(parent: Element, data: ITransformData): void
+        onUpdate(data: ITransformData, preData: ITransformData): void
+        onRemove(parent: Element, data: ITransformData): void
+        onRelease(data: ITransformData): void
+    }
+}
+
+declare module 'XrFrame/components/AssetLoad' {
+    /**
+     * AssetLoad.ts
+     *
+     *         * @Date    : 2022/3/31下午4:56:14
+     */
+    import Component, { IComponentSchema } from 'XrFrame/core/Component'
+    import Element from 'XrFrame/core/Element'
+    import { IAssetLoadData } from 'XrFrame/loader/types'
+    /**
+     * {@link AssetLoad}的`schema`，详见{@link IAssetLoadData}。
+     */
+
+LINES 7228-7341
+     * {@link ARTracker}组件数据接口。
+     */
+    export interface IARTrackerData {
+        /**
+         * 跟踪模式，必须在{@link ARSystem}已开启的模式列表中。
+         * `xml`中数据为`string`类型。
+         */
+        mode: TTrackMode
+        /**
+         * 要追踪的图片资源，优先使用。
+         * `xml`中数据为`image`类型。
+         */
+        image?: Kanata.IImage
+        /**
+         * 要追踪的图片地址，如果`image`没有定义，则使用这个。
+         * `xml`中数据为`string`类型。
+         */
+        src?: string
+        /**
+         * 在`Face`模式下，给定一个**特征点索引**列表，详见官网对应文档。
+         * 系统会自动同步位置和缩放到`ARTracker`下对应的顺序的子节点。
+         * `-1`代表不同步位置，只同步缩放。
+         */
+        autoSync?: number[]
+    }
+    /**
+     * {@link ARTracker}的`schema`，详见{@link IARTrackerData}。
+     */
+    export const ARTrackSchema: {
+        mode: {
+            type: string
+        }
+        image: {
+            type: string
+        }
+        src: {
+            type: string
+        }
+        autoSync: {
+            type: string
+        }
+    }
+    /**
+     * AR追踪组件，配合{@link ARSystem}和{@link Camera}的`isARCamera`属性一起使用。
+     * 一般被代理到{@link XRARTracker}元素。
+     *
+     * 其提供了追踪的能力，节点将会自动同步识别到的追踪目标的位置和旋转，
+     */
+    export default class ARTracker extends Component<IARTrackerData> {
+        static EVENTS: string[]
+        /**
+         * 详见{@link ARTrackSchema}。
+         */
+        readonly schema: IComponentSchema
+        /**
+         * 跟踪模式。
+         */
+        get mode(): TTrackMode
+        /**
+         * 当前识别状态。
+         *
+         * @version v2.29.1
+         */
+        get state(): EARTrackerState
+        /**
+         * 如果为错误状态，错误信息。
+         *
+         * @version v2.29.1
+         */
+        get errorMessage(): string
+        /**
+         * 是否已经检测到了目标。
+         */
+        get arActive(): boolean
+        /**
+         * `Body`/`Hand`模式下，获取当前的置信度。
+         * 一般为`0~1`。
+         */
+        get score(): number
+        /**
+         * 在`Hand`模式下，手势分类，正常`0~18`，无效为`-1`。
+         */
+        get gesture(): number
+        /**
+         * @internal
+         */
+        get filePath(): string
+        /**
+         * @internal
+         */
+        get trackId(): number
+        onAdd(parent: Element, data: IARTrackerData): void
+        onUpdate(data: IARTrackerData, preData: IARTrackerData): void
+        onRemove(parent: Element, data: IARTrackerData): void
+        /**
+         * 在`Face`/`Body`/`Hand`模式下，获取某个特征点的位置。
+         *
+         * @param point 特征点索引，需要在`0~105`，否则返回`undefined`。
+         * @param relativeToTracker 仅在`ar-system`的`pose3d`属性为`false`时生效。是否相对于`ARTracker`本身，默认为`true`，否则返回世界空间坐标。
+         * @returns 只有在`arActive`时才有值，否则返回`undefined`。
+         */
+        getPosition(
+            point: number,
+            output?: Vector3,
+            relativeToTracker?: boolean
+        ): Vector3
+        /**
+         * @internal
+         */
+        /**
+         * @internal
+         */
+    }
+}
+
+LINES 10972-11045
+    export enum ECompareFunc {
+        LESS = 1,
+        LEQUAL = 2,
+        EQUAL = 3,
+        GEQUAL = 4,
+        GREATER = 5,
+        NOTEQUAL = 6,
+        NEVER = 7,
+        ALWAYS = 8
+    }
+    /**
+     * 模板测试操作枚举。
+     */
+    export enum EStencilOp {
+        ZERO = 0,
+        KEEP = 1,
+        REPLACE = 2,
+        INCR_WRAP = 3,
+        INCR = 4,
+        DECR_WRAP = 5,
+        DECR = 6,
+        INVERT = 7
+    }
+    /**
+     * 混合因子枚举。
+     */
+    export enum EBlendFactor {
+        ZERO = 0,
+        ONE = 1,
+        SRC_COLOR = 2,
+        ONE_MINUS_SRC_COLOR = 3,
+        SRC_ALPHA = 4,
+        ONE_MINUS_SRC_ALPHA = 5,
+        DST_ALPHA = 6,
+        ONE_MINUS_DST_ALPHA = 7,
+        DST_COLOR = 8,
+        ONE_MINUS_DST_COLOR = 9,
+        SRC_ALPHA_SATURATE = 10,
+        CONSTANT_COLOR = 11,
+        ONE_MINUS_CONSTANT_COLOR = 12
+    }
+    /**
+     * 混合方式枚举。
+     */
+    export enum EBlendEquation {
+        FUNC_ADD = 0,
+        FUNC_SUBTRACT = 1,
+        FUNC_REVERSE_SUBTRACT = 2,
+        MIN = 3,
+        MAX = 4
+    }
+    /**
+     * 颜色通道掩码枚举。
+     */
+    export enum EColorMask {
+        /**
+         * 将会禁掉所有通道的输出。
+         */
+        NONE = 16,
+        R = 1,
+        G = 2,
+        B = 4,
+        A = 8,
+        RGB = 7,
+        RGBA = 15
+    }
+    /**
+     * 像素数据类型枚举。
+     */
+    export enum EPixelType {
+        UNSIGNED_BYTE = 5121,
+        FLOAT = 5126,
+        UNSIGNED_SHORT_5_6_5 = 33635,
+        UNSIGNED_SHORT_4_4_4_4 = 32819,

@@ -1,0 +1,31 @@
+{
+  "state": {
+    "problem": "D37R1 rigid AR eyewear/headwear fit; engineering text only, no user images. VK provides row-major anchor matrix; existing filter correctly transposes once into column-major. Current proxy is Google canonical facial surface only, no back cranium. Source model coordinates verified: Jeeliz frame arms extend toward negative Z; front lenses Z+10..26; whole frame X width239.8 author units. New legally pinned Jeeliz glassesVTO face occluder has 6102 vertices,12100 triangles, bounds X+-93,Y[-156,123],Z[-149,96]; not yet visually verified full cranium. Khronos model node transforms already rotate local axes. Poly hat bounds X+-0.162,Y[-.034,.0895],Z[-.172,.178], origin below crown, brim/hat opening need explicit support anchor. Existing all materials cullOff. Existing hat only face-root offset[0,1.32,0],scale8.2, no head support point or normalization center. Shared old exhibit code frozen.",
+    "options": {
+      "matched_proxy": "Use authorized Jeeliz occluder with separate transform calibrated in same normalized VK head coordinates; independent head/bridge/hat anchors; compute hat opening center from inspected source geometry, no mesh edits; conservative segmented depth shader; debug face/full/none modes; validate node matrices and rendered synthetic poses before phone.",
+      "global_offset": "Keep canonical facial proxy and adjust overall offsets/scales only; quickest but no backhead occlusion or explicit hat opening fitting.",
+      "force_full_default": "Immediately default full head depth everywhere including lens/front frame with no conservative zoning, trust generic head as personalized."
+    },
+    "uncertainty": "No physical phone, screenshots show symptoms but no raw pose numbers. No documented VK106 semantic landmark mapping; cannot use MediaPipe index labels. 2D point bounds can validate global size but cannot invent nose/temple positions. Need retain real-head fit uncertainty, no commercial quality claim."
+  },
+  "questions": {
+    "route": {
+      "type": "choice",
+      "instructions": "Choose the most defensible bounded engineering approach. Treat model estimates as advisory; respect no geometry creation and frozen trial.",
+      "criteria": {
+        "matched_proxy": "Independent normalized proxy, accessory anchors and conservative per-category depth with debug comparisons.",
+        "global_offset": "Offset-only calibration with existing face mesh.",
+        "force_full_default": "Full head depth globally without fit safeguards."
+      }
+    },
+    "landmark_policy": {
+      "type": "choice",
+      "instructions": "What to do about undocumented VK106 semantic indices while building bridge anchor?",
+      "criteria": {
+        "project_reference": "Use documented rigid pose plus projected normalized reference anchors; accept explicitly supplied validated semantic landmarks only, use 2D cloud for aggregate diagnostics, no guessed indices.",
+        "guess_mapping": "Guess eye/nose indices based on familiar106 point datasets and silently use."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

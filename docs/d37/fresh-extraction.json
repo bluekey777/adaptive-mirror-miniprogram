@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--prefix",
+        "server",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "test",
+        "--prefix",
+        "server"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "zipCRC": "PASS",
+  "fileSHA256": "PASS",
+  "checkedFileCount": 551,
+  "freshExtraction": true,
+  "privateFilesExcluded": true
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "file": "miniprogram/packageTryonModels/assets/fishermans_hat.gltf",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fishermans_hat/fishermans_hat_1k.gltf",
+    "bytes": 2788,
+    "sha256": "5178f62b9238f27624f99b32b590085233bfa373f97e5b999eb111f8b3f1c473",
+    "originalMd5Verified": true
+  },
+  {
+    "file": "miniprogram/packageTryonTextures/textures/fishermans_hat_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fishermans_hat/fishermans_hat_nor_gl_1k.jpg",
+    "bytes": 831090,
+    "sha256": "906540073940562861e555f05f9359edec554272fcfa89452ac70e275a0f1430",
+    "originalMd5Verified": true
+  },
+  {
+    "file": "miniprogram/packageTryonTextures/textures/fishermans_hat_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fishermans_hat/fishermans_hat_diff_1k.jpg",
+    "bytes": 458124,
+    "sha256": "68d281ac3b8d01a195ea4fc68dd6e403b7589a2c8fa950b7a732ae2e7bea6e5d",
+    "originalMd5Verified": true
+  },
+  {
+    "file": "miniprogram/packageTryonTextures/textures/fishermans_hat_arm_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fishermans_hat/fishermans_hat_arm_1k.jpg",
+    "bytes": 771591,
+    "sha256": "345aee18896df5879d845dd3852b734fbb53551e1110245d6e5a4297b64e959d",
+    "originalMd5Verified": true
+  },
+  {
+    "file": "miniprogram/packageTryonModels/assets/fishermans_hat.bin",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/fishermans_hat/fishermans_hat.bin",
+    "bytes": 276096,
+    "sha256": "793a27019bd1d99302452729a3feb0cd271b3f268f059a8fec60ec0c23a443e1",
+    "originalMd5Verified": true
+  },
+  {
+    "file": "miniprogram/packageTryonModels/assets/SunglassesKhronos.glb",
+    "source": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/edc7c9e67c639d230715049ee31f9a96a6babbbe/Models/SunglassesKhronos/glTF-Binary/SunglassesKhronos.glb",
+    "bytes": 371188,
+    "sha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c",
+    "originalMd5Verified": false
+  },
+  {
+    "file": "docs/d37/sources/khronos-trademark.txt",
+    "source": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/edc7c9e67c639d230715049ee31f9a96a6babbbe/LICENSES/LicenseRef-LegalMark-Khronos.txt",
+    "bytes": 589,
+    "sha256": "2ea9821de870cf8d3faaa115ffc47f56632bf9f98d54d2ac1ce61592040b765c",
+    "originalMd5Verified": false
+  }
+]

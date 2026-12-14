@@ -1,0 +1,275 @@
+<view class="db-page patient-try">
+  <view class="db-card">
+    <view class="brand-row">
+      <view class="logo"><view class="logo-ring"></view><view class="logo-head"></view><view class="logo-eye l"></view><view class="logo-eye r"></view></view>
+      <view class="brand-copy"><view class="brand-name">自适造型镜</view><view class="brand-en">PERSONAL VISUAL CARE</view></view>
+      <view class="step-no">{{phase === 'save' ? '08 / 08' : (phase === 'compare' ? '07 / 08' : (!ready ? '05 / 08' : '06 / 08'))}}</view>
+    </view>
+    <view class="segs"><view wx:for="{{segs}}" wx:key="n" class="seg {{item.fill ? 'on' : ''}}" data-step="{{item.n}}" bindtap="onJump"></view></view>
+
+    <view class="kicker">{{phase === 'save' ? 'STEP 08 · 完成' : (phase === 'compare' ? 'STEP 07 · 对比' : (!ready ? 'STEP 05 · 交接' : 'STEP 06 · 试戴'))}}</view>
+    <view class="db-title">{{phase === 'save' ? '保留喜欢的样子' : (phase === 'compare' ? '看看前后的搭配' : (!ready ? '正在准备试戴' : '看看试戴效果'))}}</view>
+    <view class="db-sub">{{phase === 'save' ? '保存是自愿的，你也可以直接完成。' : (phase === 'compare' ? '在原始画面与试戴效果之间自由切换。' : '调整造型，找到适合自己的搭配。')}}</view>
+
+    <view class="stage">
+      <view class="stage-top">
+        <button wx:if="{{!inspect && (verifiedEye || verifiedHeadwear || pair)}}" class="small-button" bindtap="togglePersonalFit">{{personalOpen ? '收起校准' : '个人校准'}}</button>
+        <button wx:if="{{!inspect}}" class="small-button" bindtap="onFitProbeToggle">{{fitProbeOpen ? '收起测试' : '个人适配测试'}}</button>
+        <text class="ar-badge" bindlongpress="onUnlockDeveloper">{{showOriginal ? '原始画面' : (phase === 'compare' ? '搭配效果' : '实时 AR')}}</text>
+      </view>
+      <view class="viewer-slot" style="height:{{height}}px">
+        <view wx:if="{{mounted}}" class="viewer" style="height:{{height}}px">
+          <block wx:if="{{!pair}}">
+            <block wx:if="{{!verifiedHeadwear}}">
+              <accessory-ar-renderer wx:if="{{!verifiedEye}}" id="accessory" width="{{pixelWidth}}" height="{{pixelHeight}}" style="width:{{width}}px;height:{{height}}px" frame-width="{{pixelWidth}}" frame-height="{{pixelHeight}}" model-id="{{selected}}" fit="{{fit}}" show-original="{{showOriginal}}" inspect="{{inspect}}" inspect-yaw="{{yaw}}" inspect-pitch="{{pitch}}" bind:status="onStatus" bind:failure="onFailure" bind:metrics="onMetrics" bind:diagnostics="onDiagnostics" diagnostic-enabled="{{developer}}" inspect-roll="{{roll}}" occlusion-mode="{{occlusionMode}}" proxy-debug="{{proxyDebug}}" proxy-scale="{{proxyScale}}" axes-debug="{{axesDebug}}"/>
+              <verified-eyewear wx:if="{{verifiedEye && !inspect}}" id="accessory" width="{{pixelWidth}}" height="{{pixelHeight}}" style="width:{{width}}px;height:{{height}}px" fit="{{nativeFit}}" model-id="{{selected}}" model-src="{{eyewearSrc}}" authoring="{{eyewearAuthoring}}" show-cubes="{{showCubes}}" mode="depth" show-original="{{showOriginal}}" show-head="{{!showOriginal}}" bind:status="onStatus" personal-fit="{{personalRenderProfiles.eyewear}}"/>
+              <verified-eyewear-bench wx:if="{{verifiedEye && inspect}}" id="accessory" width="{{pixelWidth}}" height="{{pixelHeight}}" style="width:{{width}}px;height:{{height}}px" fit="{{nativeFit}}" model-id="{{selected}}" model-src="{{eyewearSrc}}" authoring="{{eyewearAuthoring}}" show-cubes="{{showCubes}}" mode="depth" show-original="{{showOriginal}}" show-head="{{!showOriginal}}" bench="{{true}}" bench-rotation="{{nativeRotation}}" bind:status="onStatus" personal-fit="{{personalRenderProfiles.eyewear}}"/>
+            </block>
+            <verified-headwear wx:if="{{verifiedHeadwear && !inspect}}" pitch-gain-override="{{devPitchGain}}" id="accessory" width="{{pixelWidth}}" height="{{pixelHeight}}" style="width:{{width}}px;height:{{height}}px" fit="{{nativeFit}}" model-id="{{selected}}" model-src="{{headwearSrc}}" authoring="{{headwearAuthoring}}" show-cubes="{{showCubes}}" mode="depth" show-original="{{showOriginal}}" show-head="{{!showOriginal}}" bind:status="onStatus" personal-fit="{{personalRenderProfiles.headwear}}"/>
+            <verified-headwear-bench wx:if="{{verifiedHeadwear && inspect}}" id="accessory" width="{{pixelWidth}}" height="{{pixelHeight}}" style="width:{{width}}px;height:{{height}}px" fit="{{nativeFit}}" model-id="{{selected}}" model-src="{{headwearSrc}}" authoring="{{headwearAuthoring}}" show-cubes="{{showCubes}}" mode="depth" show-original="{{showOriginal}}" show-head="{{!showOriginal}}" bench="{{true}}" bench-rotation="{{nativeRotation}}" bind:status="onStatus" personal-fit="{{personalRenderProfiles.headwear}}"/>
+          </block>
+          <verified-pair wx:if="{{pair && !inspect}}" id="accessory" width="{{pixelWidth}}" height="{{pixelHeight}}" style="width:{{width}}px;height:{{height}}px" eye-src="{{pairEyeSrc}}" hat-src="{{pairHatSrc}}" eye-authoring="{{pairEyeAuthoring}}" hat-authoring="{{pairHatAuthoring}}" eye-fit="{{pairEyeFit}}" hat-fit="{{pairHatFit}}" eye-model-id="{{pairEyeId}}" hat-model-id="{{pairHatId}}" show-cubes="{{showCubes}}" mode="depth" show-original="{{showOriginal}}" show-head="{{!showOriginal}}" bind:status="onStatus" eye-personal-fit="{{personalRenderProfiles.eyewear}}" hat-personal-fit="{{personalRenderProfiles.headwear}}"/>
+          <view wx:if="{{personalOpen && featureMarkers.length && !showOriginal}}" style="position:absolute;left:0;top:0;width:{{width}}px;height:{{height}}px;pointer-events:none;z-index:4;">
+            <view wx:for="{{featureMarkers}}" wx:key="id" style="position:absolute;left:{{item.left}}%;top:{{item.top}}%;width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);border:2px solid {{item.key === 'eyeOuter' ? '#35a56b' : '#aa68c6'}};color:{{item.key === 'eyeOuter' ? '#35a56b' : '#aa68c6'}};font-size:10px;">{{item.id}}</view>
+          </view>
+          <view wx:if="{{phase === 'try' && !showOriginal && !swapOpen && !showPrep && !saveOpen}}" class="gesture-layer" style="width:{{width}}px;height:{{height}}px" catchtouchstart="onGestureStart" catchtouchmove="onGestureMove" catchtouchend="onGestureEnd" catchtouchcancel="onGestureEnd"></view>
+        </view>
+        <view wx:if="{{showPrep}}" class="prep-overlay {{prepOut ? 'out' : ''}}">
+          <view class="prep-kicker">SOFT FLOW · AR TRANSITION</view>
+          <block wx:if="{{error}}">
+            <view class="prep-title">没有准备好</view>
+            <view class="prep-sub">{{status}}</view>
+            <button class="db-btn prep-retry" bindtap="retryStart">再试一次</button>
+            <button class="text-finish" bindtap="settings">检查相机权限</button>
+          </block>
+          <block wx:else>
+            <view class="prep-title">正在准备试戴</view>
+            <view class="prep-face">
+              <view class="br tl"></view><view class="br tr"></view><view class="br bl"></view><view class="br brc"></view>
+              <view class="prep-oval"></view>
+            </view>
+            <view class="prep-sub">正在准备你的试戴画面...</view>
+            <view class="prep-dots"><view class="dot on"></view><view class="dot"></view><view class="dot"></view></view>
+            <view class="prep-foot">页面准备完成后，自动进入实时试戴。</view>
+          </block>
+        </view>
+        <view wx:if="{{mounted && !showPrep && phase !== 'save'}}" class="origin-hold {{showOriginal ? 'on' : ''}}" catchtouchstart="onCompareStart" catchtouchend="onCompareEnd" catchtouchcancel="onCompareEnd">{{compareLabel || '看原来'}}</view>
+        <view wx:if="{{mounted && !showPrep && phase === 'try' && !showOriginal}}" class="hold-hint">按住看原来 · 轻点锁定</view>
+      </view>
+    </view>
+    <view wx:if="{{personalOpen && (verifiedEye || verifiedHeadwear || pair)}}" class="panel helper">
+      <view>个人校准 · {{personalFamilyLabel}}{{personalDirty ? ' · 未保存' : ''}}</view>
+      <view>自动宽度建议（实验）</view>
+      <view>按提示完成近、远两段采样。高度、深度和整体大小保持原值。</view>
+      <view class="foot-nav">
+        <button class="small-button" disabled="{{autoBusy || fitProbeBusy || !mounted}}" bindtap="startAutoFit">{{autoBusy ? '正在采样…' : '自动适配宽度'}}</button>
+        <button class="small-button" disabled="{{autoBusy || fitProbeBusy || !mounted}}" bindtap="startAutoReference">{{autoReferenceLabel}}</button>
+        <button class="small-button" disabled="{{autoBusy || fitProbeBusy || !mounted || !autoHasReference}}" bindtap="startAutoMigration">按参考适配</button>
+      </view>
+      <view wx:if="{{autoReferenceStatus}}" class="helper">{{autoReferenceStatus}}</view>
+      <view wx:if="{{featureHasSample}}">
+        <view>量尺快照：绿色两点应在外眼角，紫色两点应在上侧脸轮廓。位置不对请撤销。</view>
+        <checkbox-group bindchange="confirmFeaturePoints"><label><checkbox value="yes" checked="{{featurePointsConfirmed}}" disabled="{{autoBusy}}"/>已核对量尺位置</label></checkbox-group>
+      </view>
+      <view>{{autoMessage}}</view>
+      <view class="foot-nav"><button class="small-button" disabled="{{autoBusy}}" bindtap="undoAutoFit">撤销自动建议</button><button class="small-button" disabled="{{autoBusy}}" bindtap="copyAutoFitReport">复制自动适配结果</button></view>
+      <view>正面先调宽度、高度，再侧转查看深度。组合试戴时先选择要调的帽子或眼镜。</view>
+      <view class="fine-row" wx:for="{{personalRows}}" wx:key="axis">
+        <text>{{item.label}} {{item.percent}}%</text>
+        <slider style="flex:1;min-width:0" min="75" max="125" step="1" value="{{item.percent}}" data-axis="{{item.axis}}" activeColor="#235B9A" backgroundColor="#E1E9F1" block-size="22" block-color="#235B9A" bindchanging="onPersonalDimension" bindchange="onPersonalDimension" />
+      </view>
+      <button class="db-btn" disabled="{{autoBusy}}" bindtap="savePersonalFit">保存个人校准</button>
+      <view class="foot-nav"><button class="small-button" bindtap="discardPersonalFit">撤销未保存调整</button><button class="small-button" bindtap="resetPersonalFamily">此类恢复 100%</button></view>
+      <button class="text-finish" bindtap="clearPersonalFit">换人：清空两类个人校准</button>
+      <view>{{personalMessage}}</view>
+      <view>校准保存在本机并用于同类素材。原有大小和精确位置仍可按单件微调。</view>
+    </view>
+    <view wx:if="{{fitProbeOpen && !inspect}}" class="panel helper">
+      <view>个人适配测试 · 已记录 {{fitProbeCount}}/6 组</view>
+      <view>{{fitProbeTip}}</view>
+      <picker mode="selector" range="{{fitProbeLabels}}" value="{{fitProbeIndex}}" disabled="{{fitProbeBusy}}" bindchange="onFitProbeSelect">
+        <view class="fine-row">当前组：{{fitProbeLabel}} · 点此选组或重新记录 ›</view>
+      </picker>
+      <button class="db-btn" disabled="{{!mounted || fitProbeBusy}}" bindtap="onFitProbeRecord">{{fitProbeBusy ? '记录中，请保持正面…' : '记录一次（约 2 秒）'}}</button>
+      <view>{{fitProbeMessage}}</view>
+      <view class="foot-nav">
+        <button class="small-button" disabled="{{fitProbeBusy}}" bindtap="onFitProbeGenerate">生成总体结果</button>
+        <button class="small-button" disabled="{{fitProbeBusy}}" bindtap="onFitProbeCopy">复制总体结果</button>
+        <button class="small-button" bindtap="onFitProbeClear">清空</button>
+      </view>
+      <view wx:for="{{fitProbeRows}}" wx:key="label">{{item.done ? '✓' : '○'}} {{item.label}}</view>
+      <view wx:for="{{fitProbeSummary}}" wx:key="*this">{{item}}</view>
+      <view>仅记录统计，不调整佩戴。数据在本次页面内存中保留，复制后可发给我。</view>
+    </view>
+    <view class="face-hint" wx:if="{{ready && !faceVisible && !error && !showPrep}}">请把脸放在画面中间</view>
+    <view class="status" wx:elif="{{error || !ready}}">{{status}}</view>
+
+    <view wx:if="{{phase === 'try'}}" class="soft-in">
+      <view class="tune-dock">
+        <view class="tune-bar">
+          <view class="size-row">
+            <view class="size-btn" data-step="-0.02" bindtap="nudgeScale">−</view>
+            <view class="size-slider">
+              <slider min="80" max="120" value="{{scalePercent}}" activeColor="#235B9A" backgroundColor="#E1E9F1" block-size="22" block-color="#235B9A" bindchange="onScale" bindchanging="onScale" />
+            </view>
+            <view class="size-btn" data-step="0.02" bindtap="nudgeScale">+</view>
+          </view>
+          <view class="bar-meta">
+            <text class="size-readout">大小 {{scalePercent}}%</text>
+            <view class="precise-toggle" bindtap="togglePrecise">{{preciseOpen ? '收起精确位置' : '精确位置'}}</view>
+          </view>
+        </view>
+        <view wx:if="{{preciseOpen}}" class="precise-panel">
+          <view class="fine-row"><text>左右 {{(verifiedEye || verifiedHeadwear || pair) ? nativeFitText.x : ''}}</text><button class="small-button" data-axis="offsetX" data-step="-.03" bindtap="adjust">−</button><button class="small-button" data-axis="offsetX" data-step=".03" bindtap="adjust">+</button></view>
+          <view class="fine-row"><text>上下 {{(verifiedEye || verifiedHeadwear || pair) ? nativeFitText.y : ''}}</text><button class="small-button" data-axis="offsetY" data-step="-.03" bindtap="adjust">−</button><button class="small-button" data-axis="offsetY" data-step=".03" bindtap="adjust">+</button></view>
+          <view class="fine-row"><text>前后 {{(verifiedEye || verifiedHeadwear || pair) ? nativeFitText.z : ''}}</text><button class="small-button" data-axis="offsetZ" data-step="-.02" bindtap="adjust">−</button><button class="small-button" data-axis="offsetZ" data-step=".02" bindtap="adjust">+</button></view>
+          <view class="precise-links">
+            <view class="text-btn" bindtap="reset">恢复默认位置</view>
+            <view wx:if="{{verifiedEye || verifiedHeadwear || pair}}" class="text-btn" bindtap="discardFit">撤销到上次保存</view>
+            <view wx:if="{{verifiedEye || verifiedHeadwear || pair}}" class="text-btn {{fitDirty ? '' : 'text-btn-idle'}}" bindtap="saveFit">保存本机位置</view>
+            <view wx:if="{{developer && verifiedHeadwear}}" class="quiet-note">俯仰补偿 {{devPitchGainText}}（仅开发）</view>
+            <view wx:if="{{developer && verifiedHeadwear}}" class="row">
+              <view class="text-btn" bindtap="nudgePitchGain" data-step="-0.02">补偿 −</view>
+              <view class="text-btn" bindtap="nudgePitchGain" data-step="0.02">补偿 +</view>
+            </view>
+          </view>
+        </view>
+      </view>
+      <view class="wearing" wx:if="{{ready}}">
+        <view class="wear-copy">
+          <view class="wear-kicker">正在试戴</view>
+          <view class="wear-name">{{activeName || name}}</view>
+        </view>
+        <view class="wear-tools">
+          <view wx:if="{{wornChips.length > 1}}" class="wear-chips">
+            <view class="chip wear-chip {{item.on ? 'on' : ''}}" wx:for="{{wornChips}}" wx:key="id" data-id="{{item.id}}" bindtap="onWornChip">{{item.short || item.name}}</view>
+          </view>
+          <view class="swap" bindtap="onSwap">更换素材</view>
+        </view>
+      </view>
+      <button class="db-btn" bindtap="toCompare">比较搭配效果 →</button>
+      <view class="quiet-block">
+        <view class="quiet-label">颜色</view>
+        <scroll-view wx:if="{{colorChoices.length}}" class="chip-row" scroll-x show-scrollbar="{{false}}">
+          <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{colorChoices}}" wx:key="id" data-id="{{item.id}}" bindtap="onColor">{{item.name}}</view>
+        </scroll-view>
+        <view wx:else class="quiet-note">{{colorEmptyText}}</view>
+        <view class="quiet-label">角度</view>
+        <view wx:if="{{verifiedEye || verifiedHeadwear || pair}}" class="quiet-note">朝向已选定不变，位置和大小可以调；正对屏幕时效果最好。</view>
+        <view wx:else class="fine-row"><text>转动</text><button class="small-button" data-axis="rotation" data-step="-2" bindtap="adjust">−</button><button class="small-button" data-axis="rotation" data-step="2" bindtap="adjust">+</button></view>
+      </view>
+      <view class="foot-nav"><view class="foot-link" bindtap="onBackStep">‹ 上一步</view></view>
+    </view>
+    <view wx:elif="{{phase === 'compare'}}" class="soft-in">
+      <view class="compare-toggle">
+        <view class="ghost {{showOriginal ? 'on' : ''}}" bindtap="showRaw">原始画面</view>
+        <view class="ghost {{showOriginal ? '' : 'on'}}" bindtap="showStyled">搭配效果</view>
+      </view>
+      <view class="helper">按住「看原来」看相机原画面；轻点可以锁定，再点一下解除。</view>
+      <view class="feel">
+        <view class="feel-title">让选择回归你的感受</view>
+        <view class="feel-body">可以继续更换搭配，也可以直接结束体验。虚拟造型仅供日常搭配参考。</view>
+      </view>
+      <button class="db-btn" bindtap="toFinish">完成搭配 →</button>
+      <view class="foot-nav"><view class="foot-link" bindtap="onBackStep">‹ 上一步</view></view>
+    </view>
+    <view wx:else class="foot-nav"><view class="foot-link" bindtap="onBackStep">‹ 上一步</view></view>
+  </view>
+
+  <view class="db-mask {{(swapOpen || saveOpen) ? 'show' : ''}}" catchtouchmove="noop" bindtap="closeDrawers"></view>
+  <view class="db-drawer {{swapOpen ? 'swap' : ''}} {{saveOpen ? 'tall' : ''}} {{(swapOpen || saveOpen) ? 'show' : ''}}">
+    <block wx:if="{{saveOpen}}">
+      <view class="grab"></view>
+      <view class="drawer-title">保留喜欢的样子</view>
+      <view class="done">
+        <view class="done-head"><view class="mark on"><view class="tick"></view></view><text>已完成搭配体验</text></view>
+        <view class="done-now">当前造型：{{activeName || name || '尚未选择'}}</view>
+        <button class="db-btn" bindtap="confirmSave">保存在本机</button>
+        <view class="text-finish" bindtap="finishWithoutSave">先不保存，完成</view>
+        <view wx:if="{{savedHint}}" class="saved-row">
+          <view wx:if="{{saveOk}}" class="mini-check"></view>
+          <text class="saved-hint">{{savedHint}}</text>
+        </view>
+        <view class="plan-quiet" wx:if="{{looks.length}}">已留下 {{looks.length}} 次，点一条可以再戴上</view>
+
+        <view class="shelf-row" wx:for="{{looks}}" wx:key="id">
+          <view class="shelf-name" data-id="{{item.id}}" bindtap="onApplySaved">{{item.items[0].name}}{{item.items.length > 1 ? ' 等' : ''}}</view>
+          <view class="look-actions">
+            <view class="shelf-note" data-id="{{item.id}}" bindtap="showCard">搭配卡</view>
+            <view class="shelf-note" data-id="{{item.id}}" bindtap="onDeleteSaved">删掉</view>
+          </view>
+        </view>
+        <view wx:if="{{cardOpen && card}}" class="look-card">
+          <view class="look-card-head">
+            <view class="look-card-title">{{card.label}}</view>
+            <view class="shelf-note" bindtap="closeCard">收起</view>
+          </view>
+          <view class="look-card-thumbs">
+            <image wx:for="{{card.items}}" wx:key="id" class="look-card-thumb" src="{{item.thumb}}" mode="aspectFit" />
+          </view>
+          <view class="look-card-line" wx:for="{{card.items}}" wx:key="id">{{item.name}} · 大小 {{item.scale}} · 左右 {{item.x}} 上下 {{item.y}} 前后 {{item.z}}</view>
+          <view class="look-card-note">保存于 {{card.savedAtText}} · 仅在本机，未上传</view>
+          <button class="small-button look-card-copy" bindtap="copyCard">复制搭配说明</button>
+        </view>
+      </view>
+      <view class="foot-nav"><view class="foot-link" bindtap="onBackStep">‹ 上一步</view></view>
+    </block>
+    <block wx:else>
+      <view class="grab"></view>
+      <view class="drawer-title">更换素材</view>
+      <scroll-view scroll-y class="swap-body" show-scrollbar="{{false}}">
+        <scroll-view class="chip-row" scroll-x show-scrollbar="{{false}}">
+          <view class="chip {{item.on ? 'on' : ''}} {{item.ready ? '' : 'wait'}}" wx:for="{{patientCategories}}" wx:key="id" data-id="{{item.id}}" bindtap="onPatientCat">{{item.name}}</view>
+        </scroll-view>
+        <scroll-view wx:if="{{regionFilters.length}}" class="chip-row" scroll-x show-scrollbar="{{false}}">
+          <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{regionFilters}}" wx:key="id" data-id="{{item.id}}" bindtap="onRegion">{{item.name}}</view>
+        </scroll-view>
+        <scroll-view class="chip-row" scroll-x show-scrollbar="{{false}}">
+          <view class="chip {{item.on ? 'on' : ''}}" wx:for="{{coverageFilters}}" wx:key="id" data-id="{{item.id}}" bindtap="onCoverage">{{item.name}}</view>
+        </scroll-view>
+        <view wx:if="{{shelf.length}}" class="shelf-grid">
+          <view class="shelf-card {{item.wearing ? 'on' : ''}} {{item.ready ? '' : 'wait'}}" wx:for="{{shelf}}" wx:key="id" data-id="{{item.id}}" bindtap="choose">
+            <image wx:if="{{item.thumb}}" class="shelf-thumb" src="{{item.thumb}}" mode="aspectFill" />
+            <view wx:else class="shelf-thumb shelf-thumb-empty" style="background:{{item.swatch}}"></view>
+            <view class="shelf-card-line">
+              <view class="shelf-card-name">{{item.name}}</view>
+              <view class="shelf-card-mark" wx:if="{{item.wearing}}">✓</view>
+            </view>
+            <view class="shelf-card-note">{{item.coverageLabel}}{{item.ready ? '' : ' · 稍后开放'}}</view>
+          </view>
+        </view>
+        <view wx:else class="helper">{{emptyShelf}}</view>
+        <view class="combo-note" wx:if="{{combo}}">组合开着：再选别的种类会叠在一起，最多两件。例如棒球帽和眼镜。</view>
+      </scroll-view>
+      <view class="foot-nav">
+        <view class="text-btn" bindtap="onCombo">{{combo ? '组合已开' : '组合试戴'}}</view>
+        <view class="text-btn" bindtap="onClear">先不戴</view>
+        <view class="text-btn" bindtap="onSwap">收起</view>
+      </view>
+    </block>
+  </view>
+
+  <view wx:if="{{inspect}}" class="panel">
+    <view class="helper">仅检查模型渲染，不代表真机佩戴验收。</view>
+    <view class="foot-nav"><button class="small-button" data-yaw="0" bindtap="inspectAngle">正面</button><button class="small-button" data-yaw="30" bindtap="inspectAngle">左转</button><button class="small-button" data-yaw="-30" bindtap="inspectAngle">右转</button></view>
+    <view class="foot-nav"><button class="small-button" data-pitch="15" bindtap="inspectAngle">低头</button><button class="small-button" data-pitch="-15" bindtap="inspectAngle">抬头</button></view>
+  </view>
+
+  <button wx:if="{{developer}}" class="text-finish" bindtap="toggleDebug">{{debugOpen?'收起诊断':'开发诊断'}}</button>
+  <view wx:if="{{developer && mounted && debugOpen && !verifiedEye && !verifiedHeadwear && !pair}}" class="panel">
+    <view class="helper">实际遮挡：{{diagnostic.occlusion || occlusionMode}} · 代理仅用于工程对照</view>
+    <view class="foot-nav"><button class="small-button" data-mode="none" bindtap="occlusion">A 仅配饰</button><button class="small-button" data-mode="face" bindtap="occlusion">B 标准脸</button><button class="small-button" data-mode="full" bindtap="occlusion">C 完整头</button></view>
+    <view class="foot-nav"><button class="small-button" bindtap="toggleProxy">{{proxyDebug?'隐藏代理':'D 显示代理'}}</button><button class="small-button" bindtap="toggleAxes">{{axesDebug?'隐藏坐标轴':'显示坐标轴'}}</button></view>
+  </view>
+  <view wx:if="{{developer && debugOpen}}" class="panel helper">
+    {{selected}} · {{error||'无错误码'}}
+    <view wx:if="{{cubeDebug && (verifiedEye || verifiedHeadwear || pair)}}"><button class="small-button" bindtap="toggleCubes">{{showCubes?(verifiedHeadwear || pair?'隐藏额冠和头壳':'隐藏前后校准方块'):(verifiedHeadwear || pair?'显示额冠和头壳':'显示前后校准方块')}}</button></view>
+    <view>{{inspect?'模拟姿态，没有真机帧率':'当前相机 FPS：'+fps}}</view>
+    <view wx:if="{{!verifiedEye && !verifiedHeadwear && !pair}}" class="fine-row"><text>遮挡体积 {{proxyScale}}</text><button class="small-button" data-step="-.03" bindtap="adjustProxy">−</button><button class="small-button" data-step=".03" bindtap="adjustProxy">+</button></view>
+    <block wx:if="{{!verifiedEye && !verifiedHeadwear && !pair}}">
+      <view class="fine-row"><text>俯仰校准</text><button class="small-button" data-axis="pitchOffset" data-step="-2" bindtap="adjust">−</button><button class="small-button" data-axis="pitchOffset" data-step="2" bindtap="adjust">+</button></view>
+      <view class="fine-row"><text>偏航校准</text><button class="small-button" data-axis="yawOffset" data-step="-2" bindtap="adjust">−</button><button class="small-button" data-axis="yawOffset" data-step="2" bindtap="adjust">+</button></view>
+    </block>
+    <view class="status">{{diagnosticText}}</view>
+  </view>
+</view>

@@ -1,0 +1,113 @@
+{
+  "jeeliz-rectangle": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/jeeliz-rectangle.png",
+    "source": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+    "sourceSha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02",
+    "bytes": 7763
+  },
+  "khronos-metal": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/khronos-metal.png",
+    "source": "/packageTryonModels/assets/SunglassesKhronos.glb",
+    "sourceSha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c",
+    "bytes": 5084
+  },
+  "rose-gold-round": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/rose-gold-round.png",
+    "source": "/packageTryonModels/assets/rose-gold-round.glb",
+    "sourceSha256": "1501508bc66cec443a2f675e8325ef36dd5eb68f5b408b25ca664f06411f5a0c",
+    "bytes": 9251
+  },
+  "charcoal-flat": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/charcoal-flat.png",
+    "source": "/packageTryonModels/assets/charcoal-flat.glb",
+    "sourceSha256": "5f6fb9b3388aa86b1cfe94e50f1fbbb70ccf4f0d0954b5c5f4a77c0d0e35269b",
+    "bytes": 6130
+  },
+  "black-bold": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/black-bold.png",
+    "source": "/packageTryonModels/assets/black-bold.glb",
+    "sourceSha256": "06d6359463b66eb0f42fffaa205e9b8b9eb0d3bd9a98acc0ff434a4f3c4bca06",
+    "bytes": 7446
+  },
+  "baseball-dark": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/baseball-dark.png",
+    "source": "/packageTryonModels/assets/baseball-dark.glb",
+    "sourceSha256": "409d9b6704a7d3b6d74dbefac6168806d8a22bceb1397568f30f35e51cb76772",
+    "bytes": 5878
+  },
+  "lavender-visor": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/lavender-visor.png",
+    "source": "/packageHeadwearA/assets/lavender-visor.glb",
+    "sourceSha256": "4102fa56024193a4716d3386fe16349a81ffcf0a871e284c351107711d7b5ef5",
+    "bytes": 7314
+  },
+  "navy-baseball": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/navy-baseball.png",
+    "source": "/packageHeadwearA/assets/navy-baseball.glb",
+    "sourceSha256": "e04fadf6684c11381b47b86910334607f069b3285c70159c4aaa9f35da904ad7",
+    "bytes": 8755
+  },
+  "straw-navy-bow": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/straw-navy-bow.png",
+    "source": "/packageHeadwearA/assets/straw-navy-bow.glb",
+    "sourceSha256": "9ead0d1885c90e3e94fc7728159dc7158d7c624fb57684c152bbaa36d42dec1a",
+    "bytes": 7345
+  },
+  "olive-sunhat": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/olive-sunhat.png",
+    "source": "/packageHeadwearA/assets/olive-sunhat.glb",
+    "sourceSha256": "c14852cee32a21449fc6205b07dc501f032ce7dc79582c905e9bcf79bafd9e1e",
+    "bytes": 7314
+  },
+  "gray-pillbox": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/gray-pillbox.png",
+    "source": "/packageHeadwearA/assets/gray-pillbox.glb",
+    "sourceSha256": "9d46c48ff31d4198102cb15285a0cb43614f4c1a9f6d84bb364bc04d8281d1d1",
+    "bytes": 14472
+  },
+  "black-newsboy": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/black-newsboy.png",
+    "source": "/packageHeadwearB/assets/black-newsboy.glb",
+    "sourceSha256": "f881f8ed289a3210454ef6c166c4fca682bed8cc4324070a6abe671ba7cf0526",
+    "bytes": 9739
+  },
+  "khaki-headband": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/khaki-headband.png",
+    "source": "/packageHeadwearB/assets/khaki-headband.glb",
+    "sourceSha256": "48769cdbc90aa779edce24e9210beae46c1e4cf4489d9d1ae03591c1e05f8bc6",
+    "bytes": 15413
+  },
+  "blue-headband": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/blue-headband.png",
+    "source": "/packageHeadwearB/assets/blue-headband.glb",
+    "sourceSha256": "94766422e7eef70a0c7ff8aa72591ba41689a77865624188f9c4014b90785ba1",
+    "bytes": 14345
+  },
+  "khaki-bucket": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/khaki-bucket.png",
+    "source": "/packageHeadwearB/assets/khaki-bucket.glb",
+    "sourceSha256": "3a3d1234939310b43c7c07e68e6f30b6bf0b4bed06f860a6db0c0aec1c645340",
+    "bytes": 9914
+  },
+  "rose-earmuffs": {
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/rose-earmuffs.png",
+    "source": "/packageHeadwearB/assets/rose-earmuffs.glb",
+    "sourceSha256": "232ea9a9df297a7caace049b01b580a021565f4cb705d0e78be6ef0d04f19483",
+    "bytes": 12241
+  },
+  "jeeliz-haze": {
+    "source": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+    "sourceSha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02",
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/jeeliz-haze.png"
+  },
+  "jeeliz-champagne": {
+    "source": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+    "sourceSha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02",
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/jeeliz-champagne.png"
+  },
+  "jeeliz-amber": {
+    "source": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+    "sourceSha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02",
+    "thumbnail": "/packageTryon3d/assets/material-thumbnails/jeeliz-amber.png"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "scope": "Native DevTools fixed-camera XR pixels only; no phone/Face fit acceptance",
+  "checks": [
+    "foreground object visible with depth enabled",
+    "foreground comparable to occlusion-off control",
+    "behind-head control visible with occlusion off",
+    "behind-head object suppressed by depth",
+    "depth-only proxy leaves no white color silhouette",
+    "translucent head has real rendered blue pixels",
+    "stencil cuts foreground too, proving silhouette-only limitation",
+    "stencil back object is suppressed"
+  ],
+  "results": {
+    "bench-translucent-front": {
+      "name": "bench-translucent-front",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 675,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 4630
+    },
+    "bench-depth-front": {
+      "name": "bench-depth-front",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 650,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 0
+    },
+    "bench-depth-back": {
+      "name": "bench-depth-back",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 0,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 0
+    },
+    "bench-off-back": {
+      "name": "bench-off-back",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 196,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 0
+    },
+    "bench-off-front": {
+      "name": "bench-off-front",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 650,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 0
+    },
+    "bench-stencil-front": {
+      "name": "bench-stencil-front",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 0,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 0
+    },
+    "bench-stencil-back": {
+      "name": "bench-stencil-back",
+      "image": [
+        285,
+        617
+      ],
+      "region": {
+        "left": 17,
+        "top": 129,
+        "width": 250,
+        "height": 246
+      },
+      "redObjectPixels": 0,
+      "whiteProxyPixels": 0,
+      "blueProxyPixels": 0
+    }
+  }
+}

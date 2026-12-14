@@ -1,0 +1,38 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "core_route": {
+        "type": "choice",
+        "choice": "native_isolated",
+        "confidence": 1.0,
+        "probabilities": {
+          "web_migration": 0.0,
+          "native_isolated": 1.0
+        }
+      },
+      "segmentation_scope": {
+        "type": "choice",
+        "choice": "prove_adapter_first",
+        "confidence": 1.0,
+        "probabilities": {
+          "prove_adapter_first": 1.0,
+          "integrate_browser_first": 0.0
+        }
+      },
+      "mock_contract": {
+        "type": "choice",
+        "choice": "labelled_fixture",
+        "confidence": 0.8,
+        "probabilities": {
+          "failure_only": 0.1,
+          "labelled_fixture": 0.9
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 986,
+      "output_tokens": 114
+    }
+  }
+]

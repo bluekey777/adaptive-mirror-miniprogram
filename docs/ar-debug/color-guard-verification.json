@@ -1,0 +1,494 @@
+{
+  "status": "PASS",
+  "scope": "Native fixed-camera fault injection: ignored NONE mask, fresh live material readback. Not proof of phone GPU cause or V5 acceptance.",
+  "checks": [
+    {
+      "guarded": false,
+      "where": "back",
+      "pixels": {
+        "red": 0,
+        "blue": 5279
+      },
+      "diagnostic": {
+        "diagnosticSource": "copy-time",
+        "materialSampleAt": 1791531263847,
+        "componentControls": {
+          "mode": "depth",
+          "depthColorProbe": false,
+          "materialPath": "official",
+          "objectRenderer": "native",
+          "showHead": true
+        },
+        "trackerActiveNow": false,
+        "trackerLocalPosition": null,
+        "trackerRotationRad": null,
+        "trackerLocalScale": null,
+        "trackerWorldPosition": null,
+        "headLocal": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationRad": [
+            0,
+            0,
+            0
+          ]
+        },
+        "headWorldPosition": [
+          0,
+          0,
+          0
+        ],
+        "objectLocal": [
+          0,
+          0.5,
+          -1.5
+        ],
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            -1.5
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "headPipeline": "native-pbr-depth-color-guard",
+        "headAlphaMode": null,
+        "depthColorProbe": false,
+        "submittedHeadStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "headMaterialReadback": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1,
+          "stencilTestOn": false
+        },
+        "objectMaterialReadback": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 0,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 0,
+          "stencilTestOn": false
+        }
+      }
+    },
+    {
+      "guarded": true,
+      "where": "back",
+      "pixels": {
+        "red": 0,
+        "blue": 0
+      },
+      "diagnostic": {
+        "diagnosticSource": "copy-time",
+        "materialSampleAt": 1791531265165,
+        "componentControls": {
+          "mode": "depth",
+          "depthColorProbe": false,
+          "materialPath": "official",
+          "objectRenderer": "native",
+          "showHead": true
+        },
+        "trackerActiveNow": false,
+        "trackerLocalPosition": null,
+        "trackerRotationRad": null,
+        "trackerLocalScale": null,
+        "trackerWorldPosition": null,
+        "headLocal": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationRad": [
+            0,
+            0,
+            0
+          ]
+        },
+        "headWorldPosition": [
+          0,
+          0,
+          0
+        ],
+        "objectLocal": [
+          0,
+          0.5,
+          -1.5
+        ],
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            -1.5
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "headPipeline": "native-pbr-depth-color-guard",
+        "headAlphaMode": null,
+        "depthColorProbe": false,
+        "submittedHeadStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "headMaterialReadback": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": true,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1,
+          "stencilTestOn": false
+        },
+        "objectMaterialReadback": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 0,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 0,
+          "stencilTestOn": false
+        }
+      }
+    },
+    {
+      "guarded": true,
+      "where": "front",
+      "pixels": {
+        "red": 650,
+        "blue": 0
+      },
+      "diagnostic": {
+        "diagnosticSource": "copy-time",
+        "materialSampleAt": 1791531266475,
+        "componentControls": {
+          "mode": "depth",
+          "depthColorProbe": false,
+          "materialPath": "official",
+          "objectRenderer": "native",
+          "showHead": true
+        },
+        "trackerActiveNow": false,
+        "trackerLocalPosition": null,
+        "trackerRotationRad": null,
+        "trackerLocalScale": null,
+        "trackerWorldPosition": null,
+        "headLocal": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationRad": [
+            0,
+            0,
+            0
+          ]
+        },
+        "headWorldPosition": [
+          0,
+          0,
+          0
+        ],
+        "objectLocal": [
+          0,
+          0.5,
+          2.3
+        ],
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            2.3
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "headPipeline": "native-pbr-depth-color-guard",
+        "headAlphaMode": null,
+        "depthColorProbe": false,
+        "submittedHeadStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "headMaterialReadback": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": true,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1,
+          "stencilTestOn": false
+        },
+        "objectMaterialReadback": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 0,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 0,
+          "stencilTestOn": false
+        }
+      }
+    }
+  ],
+  "probe": {
+    "red": 650,
+    "blue": 4603
+  },
+  "normal": {
+    "red": 650,
+    "blue": 0
+  }
+}

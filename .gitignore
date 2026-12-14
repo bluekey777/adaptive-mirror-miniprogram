@@ -1,0 +1,23 @@
+# WeChat DevTools writes this per machine; it must never enter the repo.
+project.private.config.json
+
+# Local credentials, environment secrets, and preview artifacts.
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+miniprogram/config/webar.private.js
+.local-preview/
+tmp/
+
+# Mini program build output and local tooling.
+miniprogram_npm/
+node_modules/
+server/node_modules/
+
+# macOS / editor noise.
+.DS_Store
+*.log
+__pycache__/

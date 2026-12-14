@@ -1,0 +1,21 @@
+{
+  "camera": "NOT USED / synthetic pose",
+  "crop": [
+    65,
+    305,
+    510,
+    800
+  ],
+  "proxyColorEffect": {
+    "pixelsOver5": 0,
+    "maxChannelDelta": 0
+  },
+  "colorMaskIgnoredGuard": {
+    "pixelsOver5": 0,
+    "maxChannelDelta": 0
+  },
+  "depthEffect": {
+    "pixelsOver5": 7024,
+    "maxChannelDelta": 60
+  }
+}

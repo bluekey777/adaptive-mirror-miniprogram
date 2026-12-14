@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "实时试戴比较",
+  "usingComponents": {
+    "hat-tryon-3d": "../../components/hat-tryon-3d/index"
+  }
+}

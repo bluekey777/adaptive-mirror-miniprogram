@@ -1,0 +1,32 @@
+{
+  "baseZipSha256": "3c4d3e67e907d0b9aaf019dee0974b09f2246531361297f739efd52f1033f906",
+  "modifiedRuntimeFiles": [
+    "miniprogram/app.wxss",
+    "miniprogram/packageHat3d/pages/hat3d/hat3d.js",
+    "miniprogram/packageHat3d/pages/hat3d/hat3d.wxml",
+    "miniprogram/pages/concern/concern.js",
+    "miniprogram/pages/concern/concern.wxml",
+    "miniprogram/pages/index/index.js",
+    "miniprogram/pages/index/index.wxml",
+    "miniprogram/pages/live/live.js",
+    "miniprogram/pages/live/live.wxml",
+    "miniprogram/pages/photo/photo.js",
+    "miniprogram/pages/photo/photo.wxml",
+    "miniprogram/pages/plans/plans.js",
+    "miniprogram/pages/plans/plans.wxml",
+    "miniprogram/pages/preferences/preferences.js",
+    "miniprogram/pages/preferences/preferences.wxml",
+    "miniprogram/pages/recommendations/recommendations.js",
+    "miniprogram/pages/recommendations/recommendations.wxml"
+  ],
+  "protectedFilesUnchanged": 150,
+  "trialButtonMarkup": "unchanged",
+  "trialHandler": "unchanged",
+  "trialBranches": "byte-identical",
+  "existingPageStyles": "all byte-identical",
+  "trackingRenderingAssets": "byte-identical",
+  "visibleTrialComparison": "3 screens; no differences above RGB tolerance 3, excluding OS status bar",
+  "trialButtonColor": "rgb(37, 71, 98), same as D35A",
+  "uiOnly": true,
+  "allPageBehavior": "byte-identical after removal of UI-only chrome hooks"
+}

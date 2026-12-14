@@ -1,0 +1,150 @@
+{
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.js": [
+    {
+      "from": "const { personalData, personalMethods } = require('../../lib/personal-fit-page');",
+      "to": "const { personalData, personalMethods } = require('../../lib/personal-fit-page');\nconst { autoData, autoMethods } = require('../../lib/auto-personal-fit-page');"
+    },
+    {
+      "from": "  data: Object.assign({}, personalData, probeData, {",
+      "to": "  data: Object.assign({}, autoData, personalData, probeData, {"
+    },
+    {
+      "from": "    this.initPersonalFit(wx);",
+      "to": "    this.initPersonalFit(wx);\n    this.initAutoFit(wx);"
+    },
+    {
+      "from": "  stop() {\n    this.cancelFitProbe();",
+      "to": "  stop() {\n    this.cancelAutoFit();\n    this.cancelFitProbe();"
+    },
+    {
+      "from": "  ...personalMethods\n});",
+      "to": "  ...personalMethods,\n  ...autoMethods\n});"
+    },
+    {
+      "from": "  onGestureStart(e) {",
+      "to": "  onGestureStart(e) {\n    if (this.data.autoBusy) return;"
+    },
+    {
+      "from": "  onGestureMove(e) {",
+      "to": "  onGestureMove(e) {\n    if (this.data.autoBusy) return;"
+    }
+  ],
+  "miniprogram/packageTryon3d/lib/personal-fit-page.js": [
+    {
+      "from": "    if (this.data.fitProbeBusy) this.cancelFitProbe();",
+      "to": "    this.cancelAutoFit();\n    if (this.data.fitProbeBusy) this.cancelFitProbe();"
+    },
+    {
+      "from": " || this.data.fitProbeBusy) return;",
+      "to": " || this.data.fitProbeBusy || this.data.autoBusy) return;"
+    },
+    {
+      "from": "  savePersonalFit() {\n",
+      "to": "  savePersonalFit() {\n    if (this.data.autoBusy) return;\n"
+    },
+    {
+      "from": "  discardPersonalFit() {\n",
+      "to": "  discardPersonalFit() {\n    this.cancelAutoFit();\n"
+    },
+    {
+      "from": "  resetPersonalFamily() {\n",
+      "to": "  resetPersonalFamily() {\n    this.cancelAutoFit();\n"
+    },
+    {
+      "from": "  clearPersonalFit() {\n",
+      "to": "  clearPersonalFit() {\n    this.cancelAutoFit();\n"
+    },
+    {
+      "from": "    const key = family(this), profile = personal.profiles(this.data.personalProfiles);\n    const labels",
+      "to": "    const key = family(this), profile = personal.profiles(this.data.personalProfiles);\n    const rendered = this.renderFeatureProfiles(profile);\n    const labels"
+    },
+    {
+      "from": "    this.setData({ personalFamilyLabel: key === 'headwear' ? '头部素材' : '眼镜',",
+      "to": "    this.setData({ personalRenderProfiles: rendered, personalFamilyLabel: key === 'headwear' ? '头部素材' : '眼镜',"
+    },
+    {
+      "from": "percent: Math.round(profile[key][axis] * 100)",
+      "to": "percent: Math.round(rendered[key][axis] * 100)"
+    },
+    {
+      "from": "      personalDirty: JSON.stringify(profile) !== JSON.stringify(personal.profiles(this._savedPersonal)) });",
+      "to": "      personalDirty: JSON.stringify(profile) !== JSON.stringify(personal.profiles(this._savedPersonal)) || this.featureDirty() });\n    this.updateFeatureView();"
+    },
+    {
+      "from": "    profiles[key] = personal.clean(Object.assign({}, profiles[key], { [axis]: value / 100 }));",
+      "to": "    if (!this.editFeatureWidth(axis, value / 100)) profiles[key] = personal.clean(Object.assign({}, profiles[key], { [axis]: value / 100 }));"
+    },
+    {
+      "from": "    if (!this._personalStore) return;\n    const profiles",
+      "to": "    if (!this._personalStore) return;\n    const featureError = this.featureSaveError();\n    if (featureError) { this.setData({ personalMessage: featureError }); return; }\n    const profiles"
+    },
+    {
+      "from": "    const ok = this._personalStore.save(profiles);\n    if (ok) this._savedPersonal = personal.profiles(profiles);\n    this.setData({ personalMessage: ok ? '个人校准已保存在本机；同类素材会使用这组比例。' : '保存失败，当前预览仍在；请稍后重试。' });",
+      "to": "    const baseOk = this._personalStore.save(profiles);\n    const ok = baseOk && this.saveFeatureFit();\n    if (baseOk) this._savedPersonal = personal.profiles(profiles);\n    this.setData({ personalMessage: ok ? '个人校准已保存在本机；量尺会按素材分别生成宽度建议。' : '尚未全部保存，当前预览仍在；请重试。' });"
+    },
+    {
+      "from": "  discardPersonalFit() {\n    this.cancelAutoFit();",
+      "to": "  discardPersonalFit() {\n    this.cancelAutoFit();\n    this.discardFeatureFit();"
+    },
+    {
+      "from": "    profiles[family(this)] = personal.clean();",
+      "to": "    this.resetFeatureFamily(family(this));\n    profiles[family(this)] = personal.clean();"
+    },
+    {
+      "from": "    const defaults = personal.profiles();\n    if (!this._personalStore.save(defaults))",
+      "to": "    const defaults = personal.profiles();\n    if (!this.clearFeatureFit()) { this.setData({ personalMessage: '个人量尺未清空，请重试后再换人。' }); return; }\n    if (!this._personalStore.save(defaults))"
+    }
+  ],
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.wxml": [
+    {
+      "from": "      <view>个人校准 · {{personalFamilyLabel}}{{personalDirty ? ' · 未保存' : ''}}</view>",
+      "to": "      <view>个人校准 · {{personalFamilyLabel}}{{personalDirty ? ' · 未保存' : ''}}</view>\n      <view>自动宽高参考迁移（实验）· {{autoHasReference ? '参考已保存' : '尚未建立参考'}}</view>\n      <view>参考与当前采样需使用同一手机、正面和相近距离。深度保持已确认值。</view>\n      <view class=\"foot-nav\">\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted}}\" bindtap=\"startAutoReference\">设为参考（一次）</button>\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted}}\" bindtap=\"startAutoFit\">{{autoBusy ? '正在采样…' : '自动适配宽高（实验）'}}</button>\n      </view>\n      <view>{{autoMessage}}</view>\n      <view class=\"foot-nav\"><button class=\"small-button\" disabled=\"{{autoBusy}}\" bindtap=\"undoAutoFit\">撤销自动建议</button><button class=\"small-button\" disabled=\"{{autoBusy}}\" bindtap=\"copyAutoFitReport\">复制自动适配结果</button></view>"
+    },
+    {
+      "from": "      <button class=\"db-btn\" bindtap=\"savePersonalFit\">",
+      "to": "      <button class=\"db-btn\" disabled=\"{{autoBusy}}\" bindtap=\"savePersonalFit\">"
+    },
+    {
+      "from": "              <verified-eyewear wx:if=\"{{verifiedEye && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.eyewear}}\"/>",
+      "to": "              <verified-eyewear wx:if=\"{{verifiedEye && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" personal-fit=\"{{personalRenderProfiles.eyewear}}\"/>"
+    },
+    {
+      "from": "              <verified-eyewear-bench wx:if=\"{{verifiedEye && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.eyewear}}\"/>",
+      "to": "              <verified-eyewear-bench wx:if=\"{{verifiedEye && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\" personal-fit=\"{{personalRenderProfiles.eyewear}}\"/>"
+    },
+    {
+      "from": "            <verified-headwear wx:if=\"{{verifiedHeadwear && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.headwear}}\"/>",
+      "to": "            <verified-headwear wx:if=\"{{verifiedHeadwear && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" personal-fit=\"{{personalRenderProfiles.headwear}}\"/>"
+    },
+    {
+      "from": "            <verified-headwear-bench wx:if=\"{{verifiedHeadwear && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.headwear}}\"/>",
+      "to": "            <verified-headwear-bench wx:if=\"{{verifiedHeadwear && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\" personal-fit=\"{{personalRenderProfiles.headwear}}\"/>"
+    },
+    {
+      "from": "          <verified-pair wx:if=\"{{pair && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" eye-src=\"{{pairEyeSrc}}\" hat-src=\"{{pairHatSrc}}\" eye-authoring=\"{{pairEyeAuthoring}}\" hat-authoring=\"{{pairHatAuthoring}}\" eye-fit=\"{{pairEyeFit}}\" hat-fit=\"{{pairHatFit}}\" eye-model-id=\"{{pairEyeId}}\" hat-model-id=\"{{pairHatId}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" eye-personal-fit=\"{{personalProfiles.eyewear}}\" hat-personal-fit=\"{{personalProfiles.headwear}}\"/>",
+      "to": "          <verified-pair wx:if=\"{{pair && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" eye-src=\"{{pairEyeSrc}}\" hat-src=\"{{pairHatSrc}}\" eye-authoring=\"{{pairEyeAuthoring}}\" hat-authoring=\"{{pairHatAuthoring}}\" eye-fit=\"{{pairEyeFit}}\" hat-fit=\"{{pairHatFit}}\" eye-model-id=\"{{pairEyeId}}\" hat-model-id=\"{{pairHatId}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" eye-personal-fit=\"{{personalRenderProfiles.eyewear}}\" hat-personal-fit=\"{{personalRenderProfiles.headwear}}\"/>"
+    },
+    {
+      "from": "      <view>自动宽高参考迁移（实验）· {{autoHasReference ? '参考已保存' : '尚未建立参考'}}</view>\n      <view>参考与当前采样需使用同一手机、正面和相近距离。深度保持已确认值。</view>\n      <view class=\"foot-nav\">\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted}}\" bindtap=\"startAutoReference\">设为参考（一次）</button>\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted}}\" bindtap=\"startAutoFit\">{{autoBusy ? '正在采样…' : '自动适配宽高（实验）'}}</button>\n      </view>",
+      "to": "      <view>自动宽度建议（实验）</view>\n      <view>按提示完成近、远两段采样。高度、深度和整体大小保持原值。</view>\n      <view class=\"foot-nav\">\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted}}\" bindtap=\"startAutoFit\">{{autoBusy ? '正在采样…' : '自动适配宽度'}}</button>\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted}}\" bindtap=\"startAutoReference\">设为参考</button>\n        <button class=\"small-button\" disabled=\"{{autoBusy || fitProbeBusy || !mounted || !autoHasReference}}\" bindtap=\"startAutoMigration\">按参考适配</button>\n      </view>\n      <view wx:if=\"{{featureHasSample}}\">\n        <view>量尺快照：绿色两点应在外眼角，紫色两点应在上侧脸轮廓。位置不对请撤销。</view>\n        <checkbox-group bindchange=\"confirmFeaturePoints\"><label><checkbox value=\"yes\" checked=\"{{featurePointsConfirmed}}\" disabled=\"{{autoBusy}}\"/>已核对量尺位置</label></checkbox-group>\n      </view>"
+    },
+    {
+      "from": "          <view wx:if=\"{{phase === 'try' && !showOriginal && !swapOpen && !showPrep && !saveOpen}}\" class=\"gesture-layer\"",
+      "to": "          <view wx:if=\"{{personalOpen && featureMarkers.length && !showOriginal}}\" style=\"position:absolute;left:0;top:0;width:{{width}}px;height:{{height}}px;pointer-events:none;z-index:4;\">\n            <view wx:for=\"{{featureMarkers}}\" wx:key=\"id\" style=\"position:absolute;left:{{item.left}}%;top:{{item.top}}%;width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);border:2px solid {{item.key === 'eyeOuter' ? '#35a56b' : '#aa68c6'}};color:{{item.key === 'eyeOuter' ? '#35a56b' : '#aa68c6'}};font-size:10px;\">{{item.id}}</view>\n          </view>\n          <view wx:if=\"{{phase === 'try' && !showOriginal && !swapOpen && !showPrep && !saveOpen}}\" class=\"gesture-layer\""
+    },
+    {
+      "from": "bindtap=\"startAutoReference\">设为参考</button>",
+      "to": "bindtap=\"startAutoReference\">{{autoReferenceLabel}}</button>"
+    },
+    {
+      "from": "      <view wx:if=\"{{featureHasSample}}\">",
+      "to": "      <view wx:if=\"{{autoReferenceStatus}}\" class=\"helper\">{{autoReferenceStatus}}</view>\n      <view wx:if=\"{{featureHasSample}}\">"
+    }
+  ],
+  "miniprogram/packageTryon3d/lib/personal-fit-probe-page.js": [
+    {
+      "from": "  onFitProbeToggle() {\n    if (this.data.inspect) return;",
+      "to": "  onFitProbeToggle() {\n    if (this.data.autoBusy) this.cancelAutoFit();\n    if (this.data.inspect) return;"
+    }
+  ]
+}

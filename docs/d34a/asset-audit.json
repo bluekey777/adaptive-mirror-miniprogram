@@ -1,0 +1,36 @@
+[
+  {
+    "file": "miniprogram/assets/hat-curved-cap-frontal-v2.png",
+    "size": [
+      480,
+      352
+    ],
+    "alphaBounds": [
+      35,
+      22,
+      448,
+      334
+    ],
+    "transparentPixels": 77778,
+    "partialAlphaPixels": 91182,
+    "sha256": "7676430c1229202b3e6bedc1cb60e4c9717ab8e7914264cfdd7d3098b3cdc0a3",
+    "action": "unchanged original; no colour threshold deletion; contact anchor is engineering calibration"
+  },
+  {
+    "file": "miniprogram/assets/hat-light-bucket-frontal-v2.png",
+    "size": [
+      480,
+      329
+    ],
+    "alphaBounds": [
+      0,
+      36,
+      471,
+      310
+    ],
+    "transparentPixels": 84307,
+    "partialAlphaPixels": 73613,
+    "sha256": "539679b0ac01b006f95f637ceb459c3d78c9d27679c0cc17cdee10d4ac3e796f",
+    "action": "unchanged original; no colour threshold deletion; contact anchor is engineering calibration"
+  }
+]

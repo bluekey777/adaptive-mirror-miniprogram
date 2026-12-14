@@ -1,0 +1,21 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "next_experiment": {
+        "type": "choice",
+        "choice": "official_baseline_plus_probes",
+        "confidence": 1.0,
+        "probabilities": {
+          "official_baseline_plus_probes": 1.0,
+          "random_offsets": 0.0,
+          "force_pose": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 669,
+      "output_tokens": 55
+    }
+  }
+]

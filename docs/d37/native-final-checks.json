@@ -1,0 +1,54 @@
+[
+  {
+    "tool": "get_simulator_console",
+    "args": {
+      "command": "grep -i error"
+    },
+    "result": {
+      "ok": true,
+      "tool": "get_simulator_console",
+      "clientName": "Codex",
+      "result": ""
+    }
+  },
+  {
+    "tool": "simulator_open_page",
+    "args": {
+      "page": "packageTryon3d/pages/home/home"
+    },
+    "result": {
+      "ok": true,
+      "tool": "simulator_open_page",
+      "clientName": "Codex",
+      "result": {
+        "success": true,
+        "page": "packageTryon3d/pages/home/home",
+        "query": "",
+        "scene": 1001
+      }
+    }
+  },
+  {
+    "tool": "automation_navigate",
+    "args": {
+      "action": "reLaunch",
+      "url": "/packageTryon3d/pages/live-ar/live-ar?inspect=1"
+    },
+    "result": {
+      "ok": false,
+      "errorType": "MCP_TOOL_ERROR",
+      "message": "timeout waiting for automator response",
+      "source": "mcp_business",
+      "detail": {
+        "rawResult": {
+          "success": false,
+          "error": "timeout waiting for automator response"
+        }
+      },
+      "reason": "mcp_business_fail",
+      "tool": "automation_navigate",
+      "clientName": "Codex",
+      "suggestions": "查看该工具完整参数, wechatide -c Codex automation_navigate -h"
+    }
+  }
+]

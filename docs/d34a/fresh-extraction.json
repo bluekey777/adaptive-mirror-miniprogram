@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "node",
+        "tools/check_project.js"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/d34a.test.js"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "zipCRC": "PASS",
+  "fileSHA256": "PASS",
+  "checkedFileCount": 323,
+  "freshExtraction": true,
+  "privateFilesExcluded": true
+}

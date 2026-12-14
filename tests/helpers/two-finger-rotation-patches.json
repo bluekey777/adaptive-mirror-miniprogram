@@ -1,0 +1,130 @@
+{
+  "miniprogram/packageTryon3d/lib/tryon-gesture.js": [
+    {
+      "from": "// One finger moves the active item. Two fingers change scale only.\n// Facing stays on the verified mount; this module never writes rotation.",
+      "to": "// One finger moves the active item. Parallel two-finger drag rotates it.\n// Pinch remains scale-only; the initial dominant motion locks the gesture mode.\nconst rotation = require('./tryon-rotation');\nconst ROTATE_PER_PX = 0.35;\nconst MOTION_THRESHOLD = 6;"
+    },
+    {
+      "from": "  return { x, y };",
+      "to": "  return { x, y, id: touch.identifier == null ? touch.id : touch.identifier };"
+    },
+    {
+      "from": "  if (pts.length !== 1 && pts.length !== 2) return null;",
+      "to": "  if ((pts.length !== 1 && pts.length !== 2) || pts.length !== touches.length) return null;"
+    },
+    {
+      "from": "    count: pts.length,",
+      "to": "    count: pts.length,\n    identifiers: pts.map(p => p.id),\n    mode: null,\n    ...rotation.clean(fit),"
+    },
+    {
+      "from": "  if (pts.length !== 1 && pts.length !== 2) return { action: 'none' };",
+      "to": "  if ((pts.length !== 1 && pts.length !== 2) || pts.length !== touches.length) return { action: 'rebuild' };"
+    },
+    {
+      "from": "  if (pts.length !== baseline.count) return { action: 'rebuild' };",
+      "to": "  if (pts.length !== baseline.count) return { action: 'rebuild' };\n  if (baseline.identifiers.every(id => id != null) && pts.some(p => !baseline.identifiers.includes(p.id))) return { action: 'rebuild' };"
+    },
+    {
+      "from": "  return {\n    action: 'apply',\n    fit: {\n      offsetX: baseline.offsetX,\n      offsetY: baseline.offsetY,\n      scale: clampScale(baseline.scale * distance / baseline.distance)\n    }\n  };",
+      "to": "  const dx = mid.x - baseline.x, dy = mid.y - baseline.y;\n  const drag = Math.hypot(dx, dy), pinch = Math.abs(distance - baseline.distance);\n  if (!baseline.mode) {\n    if (drag >= MOTION_THRESHOLD && drag > pinch * 0.75) baseline.mode = 'rotate';\n    else if (pinch >= MOTION_THRESHOLD) baseline.mode = 'pinch';\n  }\n  const rotated = baseline.mode === 'rotate';\n  return {\n    action: 'apply',\n    fit: {\n      offsetX: baseline.offsetX,\n      offsetY: baseline.offsetY,\n      scale: rotated ? baseline.scale : clampScale(baseline.scale * distance / baseline.distance),\n      ...(rotated ? rotation.clean({\n        pitchOffset: baseline.pitchOffset + dy * ROTATE_PER_PX,\n        yawOffset: rotation.wrapYaw(baseline.yawOffset + dx * ROTATE_PER_PX)\n      }) : {})\n    }\n  };"
+    },
+    {
+      "from": "  DRAG_PER_PX,",
+      "to": "  ROTATE_PER_PX,\n  DRAG_PER_PX,"
+    }
+  ],
+  "miniprogram/packageTryon3d/lib/verified-eyewear-session.js": [
+    {
+      "from": "const {cleanFit}=require('./asset-calibration');",
+      "to": "const {cleanFit}=require('./asset-calibration');\nconst rotation=require('./tryon-rotation');"
+    },
+    {
+      "from": "rotation:0,pitchOffset:0,yawOffset:0,rollOffset:0",
+      "to": "rotation:0,...rotation.clean(f||{}),rollOffset:0"
+    },
+    {
+      "from": "scale:a.scale};",
+      "to": "scale:a.scale,...rotation.native(a)};"
+    },
+    {
+      "from": "offsetZ:a.offsetZ,scale:a.scale};",
+      "to": "offsetZ:a.offsetZ,scale:a.scale,...rotation.optional(a)};"
+    }
+  ],
+  "miniprogram/packageTryon3d/components/verified-eyewear/definition.js": [
+    {
+      "from": "const factory=require('../v5-head-core/definition'),core=require('../../lib/native-eyewear/core'),{material}=require('../../lib/native-eyewear/materials'),fit=require('../../lib/native-eyewear/fit');",
+      "to": "const factory=require('../v5-head-core/definition'),core=require('../../lib/native-eyewear/core'),{material}=require('../../lib/native-eyewear/materials'),fit=require('../../lib/native-eyewear/fit');\nconst rotation=require('../../lib/tryon-rotation');"
+    },
+    {
+      "from": "position:p.anchor,rotation:[0,0,0],visible:active",
+      "to": "position:p.anchor,rotation:rotation.mount(this.properties.fit),visible:active"
+    }
+  ],
+  "miniprogram/packageTryon3d/lib/verified-headwear-session.js": [
+    {
+      "from": "const {cleanFit}=require('./asset-calibration');",
+      "to": "const {cleanFit}=require('./asset-calibration');\nconst rotation=require('./tryon-rotation');"
+    },
+    {
+      "from": "rotation:0,pitchOffset:0,yawOffset:0,rollOffset:0",
+      "to": "rotation:0,...rotation.clean(f||{}),rollOffset:0"
+    },
+    {
+      "from": "scale:a.scale};",
+      "to": "scale:a.scale,...rotation.native(a)};"
+    },
+    {
+      "from": "offsetZ:a.offsetZ,scale:a.scale};",
+      "to": "offsetZ:a.offsetZ,scale:a.scale,...rotation.optional(a)};"
+    }
+  ],
+  "miniprogram/packageTryon3d/components/verified-headwear/definition.js": [
+    {
+      "from": "const factory=require('../v5-head-core/definition'),core=require('../../lib/native-eyewear/core'),{material}=require('../../lib/native-eyewear/materials'),fit=require('../../lib/native-headwear/fit');",
+      "to": "const factory=require('../v5-head-core/definition'),core=require('../../lib/native-eyewear/core'),{material}=require('../../lib/native-eyewear/materials'),fit=require('../../lib/native-headwear/fit');\nconst rotation=require('../../lib/tryon-rotation');"
+    },
+    {
+      "from": "position:p.anchor,rotation:[0,0,0],visible:active",
+      "to": "position:p.anchor,rotation:rotation.mount(this.properties.fit),visible:active"
+    }
+  ],
+  "miniprogram/packageTryon3d/lib/v37-store.js": [
+    {
+      "from": "out.fit=require('./asset-calibration').cleanFit(p.fit)",
+      "to": "out.fit={...require('./asset-calibration').cleanFit(p.fit),...require('./tryon-rotation').optional(p.fit)}"
+    }
+  ],
+  "miniprogram/packageTryon3d/logic/patient-session.js": [
+    {
+      "from": "const { ITEMS, get } = require('../data/catalog');",
+      "to": "const { ITEMS, get } = require('../data/catalog');\nconst rotation = require('../lib/tryon-rotation');"
+    },
+    {
+      "from": "        scale: Number(fit.scale) || 1",
+      "to": "        scale: Number(fit.scale) || 1,\n        ...rotation.optional(fit)"
+    }
+  ],
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.js": [
+    {
+      "from": "fits[item.id] = { offsetX: item.offsetX, offsetY: item.offsetY, offsetZ: item.offsetZ, scale: item.scale };",
+      "to": "fits[item.id] = { offsetX: item.offsetX, offsetY: item.offsetY, offsetZ: item.offsetZ, scale: item.scale, pitchOffset: item.pitchOffset, yawOffset: item.yawOffset };"
+    },
+    {
+      "from": "  onGestureEnd(e) {\n",
+      "to": "  onGestureEnd(e) {\n    if (e && (e.type === 'touchcancel' || e._gestureCancelled)) { this._gesture = null; this._gestureLock = null; return; }\n"
+    },
+    {
+      "from": "const payload = { touches: gesture.eventTouches(evt), _gestureSource: 'scene' };",
+      "to": "const payload = { touches: gesture.eventTouches(evt), _gestureSource: 'scene', _gestureCancelled: kind === 'cancel' };"
+    },
+    {
+      "from": "touchcancel: listen('end')",
+      "to": "touchcancel: listen('cancel')"
+    },
+    {
+      "from": "    this.setData(this.rememberStep({ fits, saveOpen: false, phase: 'try' }));\n    this.look = patient.applySaved(this.look, record);",
+      "to": "    this.look = patient.applySaved(this.look, record);\n    // Seed the restored active fit before mountPair snapshots the current item.\n    // Otherwise its pre-restore/reset fit overwrites the saved fit for that id.\n    this.setData(this.rememberStep({ fits, selected: this.look.activeId, fit: fits[this.look.activeId] || cleanFit(), saveOpen: false, phase: 'try' }));"
+    }
+  ]
+}

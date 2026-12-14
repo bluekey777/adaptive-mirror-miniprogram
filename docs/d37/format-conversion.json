@@ -1,0 +1,30 @@
+{
+  "tool": "three@0.180.0 GLTFExporter/OBJLoader",
+  "processing": "lossless geometry format conversion; computed normals only; configured plain frame and alpha lens materials; no model creation",
+  "sources": [
+    {
+      "file": "jeeliz-frame.json",
+      "vertices": 2788,
+      "triangles": 5580,
+      "positionsUnchanged": true,
+      "indicesUnchanged": true
+    },
+    {
+      "file": "jeeliz-lenses.json",
+      "vertices": 688,
+      "triangles": 1368,
+      "positionsUnchanged": true,
+      "indicesUnchanged": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "jeeliz-rectangle.glb",
+      "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+    },
+    {
+      "name": "mediapipe-canonical-face.glb",
+      "sha256": "4f3768a7b4230be69eef16b4f6317ab4b140438581dcb7a8d8693e9e221ce135"
+    }
+  ]
+}

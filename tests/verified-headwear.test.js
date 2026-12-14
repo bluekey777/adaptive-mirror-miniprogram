@@ -1,0 +1,80 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),{createRequire}=require('node:module');
+const R=path.resolve(__dirname,'..'),file=path.join(R,'miniprogram/packageTryon3d/pages/live-ar/live-ar.js');
+function page(){let d;vm.runInNewContext(fs.readFileSync(file,'utf8'),{require:createRequire(file),Page:p=>d=p,wx:{authorize(o){o.success()},getWindowInfo(){return {windowWidth:375,pixelRatio:2}},getStorageSync(){},setStorageSync(){},setNavigationBarColor(){},showToast(){}}});const p={...d,data:structuredClone(d.data),setData(v,cb){Object.assign(this.data,v);if(cb)cb()},selectComponent(){return null}};return p;}
+function glb(){const bytes=fs.readFileSync(path.join(R,'miniprogram/packageTryonModels/assets/baseball-dark.glb'));const n=bytes.readUInt32LE(12);return {bytes,doc:JSON.parse(bytes.toString('utf8',20,20+n))};}
+test('baseball-dark uses verified-headwear on the cap opening, not the eyewear bridge or accessory renderer',()=>{
+ const eye=require('../miniprogram/packageTryon3d/lib/native-eyewear/fit'),hat=require('../miniprogram/packageTryon3d/lib/native-headwear/fit'),{get}=require('../miniprogram/packageTryon3d/data/catalog'),session=require('../miniprogram/packageTryon3d/lib/verified-headwear-session');
+ const item=get('baseball-dark'),spec=hat.authoring(item),{bytes,doc}=glb(),p=page();
+ p.onLoad({});
+ assert.equal(p.data.verifiedEye,true);assert.equal(p.data.verifiedHeadwear,false);assert.equal(p.data.showCubes,false);
+ assert.deepEqual(eye.MOUNT.anchor,[0,.65,1.25]);  /* 公共常量不变，按 SKU 覆盖到 1.43 */assert.deepEqual(eye.authoring(get('jeeliz-rectangle')).anchor,[0,.49,1.43]);
+ assert.equal(item.category,'headwear');assert.equal(item.name,'深色棒球帽');assert.equal(item.verifiedPath,'verified-headwear');assert.equal(item.thumbnail,null);
+ assert.equal(item.normalizationProfile.scale,2.75);assert.deepEqual(item.assetCoordinateProfile.pivot,[0,.065,-.116]);
+ assert.equal(item.occlusionProfile.strategy,'upper-cranium');assert.deepEqual(item.occlusionProfile.lensMeshIndices,[]);
+ assert.deepEqual(item.normalizationProfile.rotation,[0,0,0]);assert.deepEqual(spec.rotation,[0,0,0]);
+ const shellSrc=fs.readFileSync(path.join(R,'miniprogram/packageTryon3d/components/verified-headwear/definition.js'),'utf8');
+ assert.match(shellSrc,/guardedDepthStates/);assert.match(shellSrc,/originalMaterials/);assert.doesNotMatch(shellSrc,/headwearDepth/);assert.doesNotMatch(shellSrc,/discard/);
+ assert.notDeepEqual(hat.MOUNT.anchor,eye.MOUNT.anchor);assert.deepEqual(spec.anchor,[0,.88,.12]);assert.deepEqual(spec.pivot,[0,-.065,.116]);assert.equal(spec.scale,2.64);assert.equal(item.fitProfile.relativeScale,.96);assert.deepEqual(item.fitProfile.positionResidual,[0,-.08,-.1]);
+ assert.deepEqual(hat.transform({},spec).anchor,[0,.88,.12]);
+ const fisherItem=get('khaki-bucket'),fisher=hat.authoring(fisherItem);
+ assert.equal(fisherItem.verifiedPath,'verified-headwear');assert.equal(fisher.src,'/packageHeadwearB/assets/khaki-bucket.glb');
+ assert.equal(fisher.scale,2.8);assert.deepEqual(fisher.anchor,[0,1.02,.32]);assert.deepEqual(fisher.rotation,[0,0,0]);assert.deepEqual(fisher.pivot,[-.01,-.18,-.005]);
+ assert.equal(spec.src,'/packageTryonModels/assets/baseball-dark.glb');
+ assert.deepEqual(doc.extensionsRequired,['KHR_draco_mesh_compression']);assert.equal(bytes.includes(Buffer.from('EXT_texture_webp')),false);assert.equal(bytes.includes(Buffer.from('image/webp')),false);
+ assert.equal(doc.accessors[0].count/3,50000);
+ for(const image of doc.images)assert.equal(image.mimeType,'image/jpeg');
+ const draco=doc.meshes[0].primitives[0].extensions.KHR_draco_mesh_compression;assert.equal(typeof draco.bufferView,'number');assert.ok(doc.bufferViews[draco.bufferView].byteLength>100000);
+ p.select('baseball-dark');
+ assert.equal(p.data.verifiedHeadwear,true);assert.equal(p.data.verifiedEye,false);assert.equal(p.data.category,'headwear');assert.equal(p.data.selected,'baseball-dark');
+ assert.equal(p.data.headwearSrc,spec.src);assert.deepEqual(p.data.headwearAuthoring.anchor,[0,.88,.12]);assert.equal(p.data.headwearAuthoring.scale,2.64);assert.equal(p.data.eyewearAuthoring,null);assert.equal(p.data.showCubes,false);
+ assert.ok(p.data.items.some(x=>x.id==='khaki-bucket'));
+ p.select('khaki-bucket');assert.equal(p.data.verifiedHeadwear,true);assert.equal(p.data.verifiedEye,false);assert.equal(p.data.category,'headwear');
+ assert.equal(p.data.headwearSrc,'/packageHeadwearB/assets/khaki-bucket.glb');assert.equal(p.data.headwearAuthoring.scale,2.8);assert.deepEqual(p.data.headwearAuthoring.anchor,[0,1.02,.32]);assert.equal(p.data.eyewearAuthoring,null);
+ p.select('khronos-metal');assert.equal(p.data.verifiedEye,true);assert.equal(p.data.verifiedHeadwear,false);assert.deepEqual(p.data.eyewearAuthoring.anchor,[0,.395,1.43]);assert.equal(p.data.eyewearAuthoring.scale,11.18);
+ assert.notEqual(session.KEY,require('../miniprogram/packageTryon3d/lib/verified-eyewear-session').KEY);
+ const models=path.join(R,'miniprogram/packageTryonModels'),size=fs.readdirSync(models,{recursive:true}).reduce((n,rel)=>{const fp=path.join(models,rel);return n+(fs.statSync(fp).isFile()?fs.statSync(fp).size:0)},0);
+ assert.ok(size<2*1024*1024,size);
+});
+test('headwear calibration cubes exist only behind the debug wx:if',()=>{
+ for(const rel of ['miniprogram/packageTryon3d/components/verified-headwear/index.wxml','miniprogram/packageTryon3d/components/verified-headwear-bench/index.wxml']){
+  const w=fs.readFileSync(path.join(R,rel),'utf8');
+  assert.equal((w.match(/<xr-mesh wx:if="\{\{showCubes\}\}" id="cal-forehead"/g)||[]).length,2);
+  assert.equal((w.match(/<xr-mesh wx:if="\{\{showCubes\}\}" id="cal-crown"/g)||[]).length,2);
+  assert.doesNotMatch(w,/id="cal-forehead"[^>]*\bvisible=/);assert.doesNotMatch(w,/id="cal-crown"[^>]*\bvisible=/);
+  assert.doesNotMatch(w,/id="cal-front"/);assert.doesNotMatch(w,/\[0,\s*\.65,\s*1\.25\]/);
+  const hidden=w.replace(/<xr-mesh wx:if="\{\{showCubes\}\}" id="cal-(?:forehead|crown)"[^/]*\/>/g,'');
+  assert.equal((hidden.match(/id="cal-forehead"/g)||[]).length,0);assert.equal((hidden.match(/id="cal-crown"/g)||[]).length,0);
+ }
+ const p=page();p.onLoad({});assert.equal(p.data.showCubes,false);assert.equal(p.data.cubeDebug,false);p.toggleCubes();assert.equal(p.data.showCubes,false);
+ p.onLoad({debug:'1'});p.select('baseball-dark');assert.equal(p.data.cubeDebug,true);assert.equal(p.data.showCubes,false);assert.equal(p.data.verifiedHeadwear,true);
+ p.toggleCubes();assert.equal(p.data.showCubes,true);p.toggleCubes();assert.equal(p.data.showCubes,false);
+ const wxml=fs.readFileSync(file.replace(/live-ar\.js$/,'live-ar.wxml'),'utf8');
+ assert.match(wxml,/accessory-ar-renderer wx:if="\{\{!verifiedEye\}\}"/);
+ assert.match(wxml,/verified-eyewear wx:if="\{\{verifiedEye && !inspect\}\}"/);
+ assert.match(wxml,/verified-headwear wx:if="\{\{verifiedHeadwear && !inspect\}\}"/);
+ assert.match(wxml,/<block wx:if="\{\{!verifiedHeadwear\}\}">/);
+});
+test('verified headwear mount and full face depth shell match eyewear occlusion',()=>{
+ const hat=require('../miniprogram/packageTryon3d/lib/native-headwear/fit'),core=require('../miniprogram/packageTryon3d/lib/native-eyewear/core'),{get}=require('../miniprogram/packageTryon3d/data/catalog'),def=require('../miniprogram/packageTryon3d/components/verified-headwear/definition')();
+ const spec=hat.authoring(get('baseball-dark'));
+ const hidden=core.guardedDepthStates(false),visible=core.guardedDepthStates(true);
+ assert.equal(hidden.colorWrite,16);assert.equal(hidden.depthWrite,true);assert.equal(hidden.blendSrcRGB,0);assert.equal(hidden.blendDstRGB,1);assert.equal(hidden.renderQueue,1990);
+ assert.equal(visible.colorWrite,15);assert.equal(visible.depthWrite,true);
+ const hatMats=[{alphaMode:'OPAQUE',renderQueue:0,setRenderStates(){},getRenderState(){return null}}];
+ const faceMats=[{alphaMode:'BLEND',renderQueue:1,states:null,writes:0,setRenderStates(s){this.states=s;this.writes++;},setVector(){},getRenderState(k){return this.states?this.states[k]:null}}];
+ const placed=[];
+ const ctx={properties:{bench:true,showOriginal:false,showCubes:false,depthColorProbe:false,fit:{x:0,y:0,z:0,scale:1},authoring:spec,modelId:'baseball-dark',mode:'depth',showHead:true,materialPath:'official'},scene:{getElementById(){return {getComponent(){return {arActive:true}}}}},sys:{ARTracker:'ARTracker',Vector4:{createFromNumber(){return {}}}},headwear:{gltf:{meshes:hatMats.map(material=>({material}))},originalMaterials:hatMats},mount:{setData:d=>placed.push(['mount',d])},normalize:{setData:d=>placed.push(['normalize',d])},pivot:{setData:d=>placed.push(['pivot',d])},head:{gltf:{meshes:[{material:null}]},originalMaterials:faceMats}};
+ def.methods.applyObjectSettings.call(ctx);
+ assert.deepEqual(placed.find(x=>x[0]==='mount')[1].position,[0,.88,.12]);assert.notDeepEqual(placed.find(x=>x[0]==='mount')[1].position,[0,.49,1.43]);
+ assert.deepEqual(placed.find(x=>x[0]==='pivot')[1].position,[0,-.065,.116]);assert.deepEqual(placed.find(x=>x[0]==='normalize')[1].scale,[2.64,2.64,2.64]);
+ assert.deepEqual(placed.find(x=>x[0]==='normalize')[1].rotation,[0,0,0]);
+ assert.equal(hatMats[0].renderQueue,2000);
+ def.methods.applyDepthSettings.call(ctx);
+ assert.equal(ctx.head.gltf.meshes[0].material,faceMats[0]);assert.equal(faceMats[0].alphaMode,'OPAQUE');assert.equal(faceMats[0].renderQueue,1990);assert.equal(faceMats[0].states.colorWrite,16);assert.equal(faceMats[0].states.depthWrite,true);
+ ctx.properties.showCubes=true;def.methods.applyDepthSettings.call(ctx);assert.equal(faceMats[0].states.colorWrite,15);assert.equal(faceMats[0].states.depthWrite,true);
+ ctx.properties.showCubes=false;ctx.dead=false;ctx.data={};ctx.report=()=>{};ctx.applyDepthSettings=def.methods.applyDepthSettings;ctx.shellIntact=def.methods.shellIntact;
+ ctx.head.gltf.meshes[0].material=null;const before=faceMats[0].writes;def.methods.tick.call(ctx);
+ assert.equal(ctx.head.gltf.meshes[0].material,faceMats[0]);assert.ok(faceMats[0].writes>before);assert.equal(faceMats[0].states.colorWrite,16);
+ const held=faceMats[0].writes;def.methods.tick.call(ctx);assert.equal(faceMats[0].writes,held);
+ ctx.head.gltf.meshes[0].material={};def.methods.tick.call(ctx);assert.equal(ctx.head.gltf.meshes[0].material,faceMats[0]);assert.ok(faceMats[0].writes>held);
+});

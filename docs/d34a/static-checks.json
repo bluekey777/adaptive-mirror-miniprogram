@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "counts": {
+    "js": 134,
+    "requires": 268,
+    "assets": 126,
+    "pages": 17,
+    "components": 11
+  },
+  "packageSizes": {
+    "main": 1926276,
+    "subpackage": 7965670,
+    "total": 9891946,
+    "kind": "uncompressed-source conservative estimate; not uploaded package size",
+    "subpackages": {
+      "packageArDebug": 196012,
+      "packageHeadwearA": 1329484,
+      "packageHeadwearB": 1389992,
+      "packageTryon3d": 1202211,
+      "packageTryonModels": 1787099,
+      "packageTryonTextures": 2060872
+    }
+  },
+  "models": [
+    {
+      "file": "miniprogram/packageArDebug/assets/jeeliz-rectangle.glb",
+      "triangles": 6948,
+      "bytes": 127360,
+      "external": false,
+      "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/baseball-cap-v1.glb",
+      "triangles": 15716,
+      "bytes": 393088,
+      "external": false,
+      "sha256": "7c5c5f886d1b4e30732ceb6b55415acc5f5b9872ca1dc06bd0b78e1fc4bcdebc"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/bucket-hat-v1.glb",
+      "triangles": 13344,
+      "bytes": 338032,
+      "external": false,
+      "sha256": "145f75ad8a62447894dd740dd31d323e57f78b159c6428c05737edc5d5b026d0"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/face-proxy-canonical-v2.glb",
+      "triangles": 2208,
+      "bytes": 54168,
+      "external": false,
+      "sha256": "338c19383c444f63b1d96074281fdab21c65ccad6532972d103657eeaca38ec5"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/face-proxy-v1.glb",
+      "triangles": 2208,
+      "bytes": 54136,
+      "external": false,
+      "sha256": "e1605ee17d36e06cf70309c372e88bbd395f46adb1ce84c445e69fcc4fc4cff5"
+    },
+    {
+      "file": "miniprogram/packageHeadwearA/assets/gray-pillbox.glb",
+      "triangles": 50000,
+      "bytes": 234756,
+      "external": false,
+      "sha256": "9d46c48ff31d4198102cb15285a0cb43614f4c1a9f6d84bb364bc04d8281d1d1"
+    },
+    {
+      "file": "miniprogram/packageHeadwearA/assets/lavender-visor.glb",
+      "triangles": 50000,
+      "bytes": 259140,
+      "external": false,
+      "sha256": "4102fa56024193a4716d3386fe16349a81ffcf0a871e284c351107711d7b5ef5"
+    },
+    {
+      "file": "miniprogram/packageHeadwearA/assets/navy-baseball.glb",
+      "triangles": 39994,
+      "bytes": 274528,
+      "external": false,
+      "sha256": "e04fadf6684c11381b47b86910334607f069b3285c70159c4aaa9f35da904ad7"
+    },
+    {
+      "file": "miniprogram/packageHeadwearA/assets/olive-sunhat.glb",
+      "triangles": 50000,
+      "bytes": 259508,
+      "external": false,
+      "sha256": "c14852cee32a21449fc6205b07dc501f032ce7dc79582c905e9bcf79bafd9e1e"
+    },
+    {
+      "file": "miniprogram/packageHeadwearA/assets/straw-navy-bow.glb",
+      "triangles": 50000,
+      "bytes": 301496,
+      "external": false,
+      "sha256": "9ead0d1885c90e3e94fc7728159dc7158d7c624fb57684c152bbaa36d42dec1a"
+    },
+    {
+      "file": "miniprogram/packageHeadwearB/assets/black-newsboy.glb",
+      "triangles": 50000,
+      "bytes": 271124,
+      "external": false,
+      "sha256": "f881f8ed289a3210454ef6c166c4fca682bed8cc4324070a6abe671ba7cf0526"
+    },
+    {
+      "file": "miniprogram/packageHeadwearB/assets/blue-headband.glb",
+      "triangles": 50000,
+      "bytes": 271524,
+      "external": false,
+      "sha256": "94766422e7eef70a0c7ff8aa72591ba41689a77865624188f9c4014b90785ba1"
+    },
+    {
+      "file": "miniprogram/packageHeadwearB/assets/khaki-bucket.glb",
+      "triangles": 40000,
+      "bytes": 246140,
+      "external": false,
+      "sha256": "3a3d1234939310b43c7c07e68e6f30b6bf0b4bed06f860a6db0c0aec1c645340"
+    },
+    {
+      "file": "miniprogram/packageHeadwearB/assets/khaki-headband.glb",
+      "triangles": 49998,
+      "bytes": 310704,
+      "external": false,
+      "sha256": "48769cdbc90aa779edce24e9210beae46c1e4cf4489d9d1ae03591c1e05f8bc6"
+    },
+    {
+      "file": "miniprogram/packageHeadwearB/assets/rose-earmuffs.glb",
+      "triangles": 39997,
+      "bytes": 290444,
+      "external": false,
+      "sha256": "232ea9a9df297a7caace049b01b580a021565f4cb705d0e78be6ef0d04f19483"
+    },
+    {
+      "file": "miniprogram/packageTryon3d/assets/eyewear/SunglassesKhronos.glb",
+      "triangles": 13396,
+      "bytes": 371188,
+      "external": false,
+      "sha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c"
+    },
+    {
+      "file": "miniprogram/packageTryon3d/assets/eyewear/jeeliz-rectangle.glb",
+      "triangles": 6948,
+      "bytes": 127360,
+      "external": false,
+      "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/SunglassesKhronos.glb",
+      "triangles": 13396,
+      "bytes": 371188,
+      "external": false,
+      "sha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/baseball-dark.glb",
+      "triangles": 50000,
+      "bytes": 192516,
+      "external": false,
+      "sha256": "409d9b6704a7d3b6d74dbefac6168806d8a22bceb1397568f30f35e51cb76772"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/black-bold.glb",
+      "triangles": 38365,
+      "bytes": 265524,
+      "external": false,
+      "sha256": "06d6359463b66eb0f42fffaa205e9b8b9eb0d3bd9a98acc0ff434a4f3c4bca06"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/charcoal-flat.glb",
+      "triangles": 39282,
+      "bytes": 211412,
+      "external": false,
+      "sha256": "5f6fb9b3388aa86b1cfe94e50f1fbbb70ccf4f0d0954b5c5f4a77c0d0e35269b"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/jeeliz-head-occluder.glb",
+      "triangles": 12100,
+      "bytes": 220292,
+      "external": false,
+      "sha256": "90a09523209f45615c08e46b9a0ec6c7fab08f7b3af86fff35cc1f376a9bfe1a"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "triangles": 6948,
+      "bytes": 127360,
+      "external": false,
+      "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/mediapipe-canonical-face.glb",
+      "triangles": 898,
+      "bytes": 87436,
+      "external": false,
+      "sha256": "4f3768a7b4230be69eef16b4f6317ab4b140438581dcb7a8d8693e9e221ce135"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/rose-gold-round.glb",
+      "triangles": 36366,
+      "bytes": 311304,
+      "external": false,
+      "sha256": "1501508bc66cec443a2f675e8325ef36dd5eb68f5b408b25ca664f06411f5a0c"
+    }
+  ],
+  "failures": [],
+  "ignoredRetiredEyewear": [
+    {
+      "type": "file",
+      "value": "assets/square-glasses.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-thin-round.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-gray-square.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-amber-clear.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-dark-sunglasses.png"
+    }
+  ],
+  "unchangedAppId": true,
+  "runtimeDependencies": []
+}

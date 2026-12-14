@@ -1,0 +1,42 @@
+{
+  "tool": "built-in image_gen, not fallback CLI, no patient input",
+  "purpose": "fixed mock fixtures, not personalized runtime generation",
+  "prompts": [
+    {
+      "type": "generate",
+      "text": "Fictional adult East Asian woman aged about 35; straight shoulder-length dark brown hair without bangs, blue blouse, pale blue-gray backdrop, natural unretouched skin; square, front-facing portrait; no accessories, no real-person input, no text."
+    },
+    {
+      "type": "edit",
+      "text": "Edit only the newly AI-generated fictional woman’s hair to a shoulder-length dark-brown bob with full bangs above eyebrows; preserve identity, visible skin, background, clothing, expression and composition; no accessory or medical changes. Static pre-generated fixture only."
+    }
+  ],
+  "images": [
+    {
+      "file": "miniprogram/packageTryon3d/assets/mock-input.jpg",
+      "serverFile": "server/assets/mock-input.jpg",
+      "source": "OpenAI built-in image_gen output for this project, 2026-10-08",
+      "sourceFilename": "exec-da6c4abf-ca54-4b75-b38c-0f9a4b5a4c73.png",
+      "sourceSha256": "b6171c72daad2d7b52607fb04a7ab88673c5a10f5a24c19ba8324f4e21007df3",
+      "sha256": "f809a62c7359605a7e141a0e70b6ead9eb1d1e2e412e9fa7d2c34bc13dffd9f9",
+      "bytes": 32675,
+      "processing": "512px JPEG encoding for app package, no accessory asset creation",
+      "synthetic": true,
+      "patientPhoto": false,
+      "license": "New AI-generated fictional fixture; not third-party photography; no CC0 claim"
+    },
+    {
+      "file": "miniprogram/packageTryon3d/assets/mock-result.jpg",
+      "serverFile": "server/assets/mock-result.jpg",
+      "source": "OpenAI built-in image_gen output for this project, 2026-10-08",
+      "sourceFilename": "exec-b99d02ad-1bba-4f94-831c-cdfe88646d80.png",
+      "sourceSha256": "4a3c554364e578e5cf18844d08c335a4be7d951e9e22cbbab1f483e682c351e4",
+      "sha256": "25d349485808daa3ea069c4fb28e972c4581cce02c6b4d6a1969208abffbfa20",
+      "bytes": 33201,
+      "processing": "512px JPEG encoding for app package, no accessory asset creation",
+      "synthetic": true,
+      "patientPhoto": false,
+      "license": "New AI-generated fictional fixture; not third-party photography; no CC0 claim"
+    }
+  ]
+}

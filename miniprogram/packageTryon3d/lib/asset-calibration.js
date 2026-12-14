@@ -1,0 +1,8 @@
+const {poseMatrix,multiply}=require('./head-space')
+const finite=(n,d,min,max)=>Number.isFinite(n)?Math.max(min,Math.min(max,n)):d
+function cleanFit(a={}){return {offsetX:finite(a.offsetX,0,-.35,.35),offsetY:finite(a.offsetY,0,-.5,.5),offsetZ:finite(a.offsetZ,0,-.35,.35),scale:finite(a.scale,1,.65,1.5),rotation:finite(a.rotation,0,-20,20),pitchOffset:finite(a.pitchOffset,0,-15,15),yawOffset:finite(a.yawOffset,0,-15,15),rollOffset:finite(a.rollOffset,0,-20,20)}}
+function fineTuneTransform(fit){const a=cleanFit(fit);return {position:[a.offsetX,-a.offsetY,a.offsetZ],rotation:[a.pitchOffset,a.yawOffset,Math.max(-20,Math.min(20,a.rotation+a.rollOffset))],scale:[a.scale,a.scale,a.scale]}}
+function normalizationTransforms(def){const n=def.normalizationProfile,p=def.assetCoordinateProfile?.pivot;if(!n||!p||p.length!==3||!p.every(Number.isFinite)||!Number.isFinite(n.scale)||n.scale<=0)throw Error('INVALID_ASSET_NORMALIZATION');const r=n.rotation||[0,0,0],matrix=multiply(poseMatrix({scale:n.scale,pitch:r[0],yaw:r[1],roll:r[2]}),poseMatrix({translation:p.map(x=>-x)}));return {valid:true,normalization:{position:[0,0,0],rotation:r.slice(),scale:[n.scale,n.scale,n.scale]},pivot:{position:p.map(x=>-x),rotation:[0,0,0],scale:[1,1,1]},matrix}}
+// Historical D37 numerical adapter kept for old test/tool compatibility, unused by R1 renderer.
+function transforms(profile,fit){const a=cleanFit(fit);return {calibration:{position:profile.positionOffset.map((n,i)=>n+(i===0?a.offsetX:i===1?-a.offsetY:0)),rotation:profile.rotationOffset.slice(),scale:profile.scale.slice()},user:{position:[0,0,0],rotation:[0,0,a.rotation],scale:[a.scale,a.scale,a.scale]}}}
+module.exports={cleanFit,transforms,normalizationTransforms,fineTuneTransform}

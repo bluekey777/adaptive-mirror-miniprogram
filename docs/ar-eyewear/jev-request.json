@@ -1,0 +1,17 @@
+{
+  "state": {
+    "task": "Integrate one already licensed Jeeliz rectangle GLB into independent native XRFace lab. V5 phone front/back/off depth controls passed per user. Preserve entire V5 sources, business/trial/server. GLB geometry from pinned Jeeliz source converted mechanically; upY/frontZ/arms-Z, bridge authorpivot[0,44.8,19], bounds width239.803. Official face width2.009 units, native pose3d unit scale. Existing normalization .0083 yields width1.99. Candidate anchor [0,.65,1.25] requires phone fit validation, not physical sizing. Use same tracker parent for face and glasses and V5 ZERO/ONE guard1990; frame2000 lens3000. Local GLB bytecopy avoids cross-subpackage path loading. No browser runtime or new geometry. No user image or face trace."
+  },
+  "questions": {
+    "route": {
+      "type": "choice",
+      "instructions": "Choose bounded next integration, not claimed phone fit.",
+      "criteria": {
+        "native_pivot_mount": "Reuse verified V5 renderer via independent extending component; native tracker unchanged. Apply measured authorpivot and existing scale, bounded user position/scale adjustments, controlled turned-head native pixel tests, phone validation remains required.",
+        "rebuild_model": "Recreate geometry to force fit.",
+        "manual_pose": "Replace pose3d with manual face matrices and custom second runtime."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

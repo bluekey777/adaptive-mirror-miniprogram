@@ -1,0 +1,21 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "experiment": {
+        "type": "choice",
+        "choice": "native_depth_diagnostic",
+        "confidence": 1.0,
+        "probabilities": {
+          "native_depth_diagnostic": 1.0,
+          "blind_offset": 0.0,
+          "stencil_substitute": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 595,
+      "output_tokens": 52
+    }
+  }
+]

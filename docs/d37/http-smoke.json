@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "transport": "actual local TCP HTTP, not inject",
+  "statesObserved": [
+    "queued",
+    "succeeded"
+  ],
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "response": {
+        "ok": true,
+        "provider": "mock",
+        "patientUploadEnabled": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tryon/session",
+      "status": 200,
+      "response": {
+        "sessionEstablished": true
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tryon/jobs",
+      "status": 202,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "created",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454680358,
+        "error": null,
+        "hasResult": false,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tryon/jobs",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "queued",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454680358,
+        "error": null,
+        "hasResult": false,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "queued",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454680358,
+        "error": null,
+        "hasResult": false,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "queued",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454680358,
+        "error": null,
+        "hasResult": false,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "queued",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454680358,
+        "error": null,
+        "hasResult": false,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "queued",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454680358,
+        "error": null,
+        "hasResult": false,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "succeeded",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454501061,
+        "error": null,
+        "hasResult": true,
+        "deletion": null,
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792/result"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792/result",
+      "status": 200,
+      "response": {
+        "imageBytes": 34174,
+        "sha256": "74101be0805b6c426abae4ac6781306f60c2ba56462b3d54438f6e79bbb4f11f"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/tryon/jobs/5382e2b1-e653-41c7-aef6-ab2c42961792",
+      "status": 200,
+      "response": {
+        "id": "5382e2b1-e653-41c7-aef6-ab2c42961792",
+        "kind": "bangs",
+        "templateId": "mock-bangs",
+        "state": "deleted",
+        "mock": true,
+        "createdAt": 1791450900358,
+        "expiresAt": 1791454501061,
+        "error": null,
+        "hasResult": false,
+        "deletion": {
+          "requested": true,
+          "confirmed": true,
+          "meaning": "本机模拟任务及缓存已删除；无第三方上传"
+        },
+        "notice": "模拟流程；结果为固定合成示例，非个体化生成",
+        "resultUrl": null
+      }
+    }
+  ]
+}

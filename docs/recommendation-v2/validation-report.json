@@ -1,0 +1,58 @@
+{
+  "requirementPaths": [
+    "structured",
+    "local-text"
+  ],
+  "localChinese": {
+    "tested": 50,
+    "passed": 50
+  },
+  "localInterpretation": {
+    "runs": 100,
+    "medianMs": 0.052,
+    "p95Ms": 0.1
+  },
+  "engine": "preference-v2.0.0",
+  "libraryVersion": "material-library-1.1.0",
+  "baseCombinations": {
+    "tested": 96,
+    "passed": 96
+  },
+  "chinese": {
+    "mode": "local-rules/mock",
+    "tested": 50,
+    "passed": 50,
+    "realJEVAccuracy": null
+  },
+  "ready": 28,
+  "modes": {
+    "LIVE_AR": 19,
+    "PHOTO_TRYON": 9,
+    "FACE_DECAL": 0
+  },
+  "performance": {
+    "currentCatalogV1": {
+      "medianMs": 0.075,
+      "p95Ms": 0.205,
+      "runs": 50
+    },
+    "currentCatalogV2": {
+      "medianMs": 0.162,
+      "p95Ms": 0.326,
+      "runs": 50
+    },
+    "synthetic1000V1": {
+      "medianMs": 2.552,
+      "p95Ms": 6.979,
+      "runs": 50
+    },
+    "synthetic1000V2": {
+      "medianMs": 3.816,
+      "p95Ms": 5.177,
+      "runs": 50
+    }
+  },
+  "realJEVIntegration": "not-executed",
+  "deviceValidation": "not-executed",
+  "notice": "Synthetic Mock labels and stub HTTP responses do not establish Chinese JEV accuracy or real-device try-on quality."
+}

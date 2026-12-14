@@ -1,0 +1,191 @@
+[
+  {
+    "file": "docs/d34a/references/miniprogram-demo/LICENSE",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/LICENSE",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/app.json",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/app.json",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/face-detect/face-detect.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/face-detect/face-detect.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/face-detect/behavior.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/face-detect/behavior.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/face-detect/yuvBehavior.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/face-detect/yuvBehavior.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/face-detect-3d/face-detect-3d.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/face-detect-3d/face-detect-3d.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/face-detect-3d-glasses/face-detect-3d-glasses.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/face-detect-3d-glasses/face-detect-3d-glasses.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/behavior/behavior-ar.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/behavior/behavior-ar.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/behavior/behavior-xrframe.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/behavior/behavior-xrframe.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/components/xr-frame/index.js",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/components/xr-frame/index.js",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/miniprogram-demo/miniprogram/packageAPI/pages/ar/components/xr-frame/index.wxml",
+    "sourceURL": "https://github.com/wechat-miniprogram/miniprogram-demo/blob/0fe5c7df8e90582dd0b89e283df7fe32e04413f9/miniprogram/packageAPI/pages/ar/components/xr-frame/index.wxml",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "0fe5c7df8e90582dd0b89e283df7fe32e04413f9"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/LICENSE",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/LICENSE",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/miniprogram/app.json",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/miniprogram/app.json",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/miniprogram/components/xr-ar-face/index.js",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/miniprogram/components/xr-ar-face/index.js",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/miniprogram/components/xr-ar-face-3d/index.js",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/miniprogram/components/xr-ar-face-3d/index.js",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/miniprogram/components/template/xr-template-arGlasses/index.js",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/miniprogram/components/template/xr-template-arGlasses/index.js",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/miniprogram/components/template/xr-template-gltfOcclusion/index.js",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/miniprogram/components/template/xr-template-gltfOcclusion/index.js",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/xr-frame-demo/miniprogram/components/template/xr-template-gltfOcclusion/index.wxml",
+    "sourceURL": "https://github.com/dtysky/xr-frame-demo/blob/50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10/miniprogram/components/template/xr-template-gltfOcclusion/index.wxml",
+    "author": "Tianyu Dai",
+    "license": "MIT",
+    "referenceCommitSHA": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "50f5ea9fe1ed761045b5b7d1b35c9e83caa0fa10"
+  },
+  {
+    "file": "docs/d34a/references/api-typings/LICENSE",
+    "sourceURL": "https://github.com/wechat-miniprogram/api-typings/blob/6092df9100c73b84e140c20b9a42a8e8799e0660/LICENSE",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "6092df9100c73b84e140c20b9a42a8e8799e0660",
+    "processing": "unmodified reference snapshot, not runtime dependency",
+    "version": "6092df9100c73b84e140c20b9a42a8e8799e0660"
+  },
+  {
+    "file": "docs/d34a/references/api-typings/excerpt-lib.wx.api.d.ts",
+    "sourceURL": "https://github.com/wechat-miniprogram/api-typings/blob/6092df9100c73b84e140c20b9a42a8e8799e0660/types/wx/lib.wx.api.d.ts",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "6092df9100c73b84e140c20b9a42a8e8799e0660",
+    "processing": "line-numbered relevant excerpts; omitted unrelated API types",
+    "version": "6092df9100c73b84e140c20b9a42a8e8799e0660"
+  },
+  {
+    "file": "docs/d34a/references/api-typings/excerpt-lib.wx.xr-frame.d.ts",
+    "sourceURL": "https://github.com/wechat-miniprogram/api-typings/blob/6092df9100c73b84e140c20b9a42a8e8799e0660/types/wx/lib.wx.xr-frame.d.ts",
+    "author": "wechat-miniprogram",
+    "license": "MIT",
+    "referenceCommitSHA": "6092df9100c73b84e140c20b9a42a8e8799e0660",
+    "processing": "line-numbered relevant excerpts; omitted unrelated API types",
+    "version": "6092df9100c73b84e140c20b9a42a8e8799e0660"
+  }
+]

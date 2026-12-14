@@ -1,0 +1,138 @@
+{
+  "description": "D37R1 independent head proxy, accessory anchors and frozen trial",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "adaptive-mirror-miniprogram",
+  "libVersion": "3.17.3",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "coverView": true,
+    "autoAudits": false,
+    "checkInvalidKey": true,
+    "compileHotReLoad": false,
+    "useMultiFrameRuntime": true
+  },
+  "condition": {},
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "suffix",
+        "value": ".svg"
+      },
+      {
+        "type": "file",
+        "value": "assets/square-glasses.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/glasses-thin-round.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/glasses-gray-square.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/glasses-amber-clear.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/glasses-dark-sunglasses.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/users-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/plus-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/arrow-up-right-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/house-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/split-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/briefcase-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/shield-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/info-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/move-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/layers-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/chevron-right-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/check-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/camera-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/calendar-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/sliders-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/ui-icons/image-white.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/tied-d29a-person-mask.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/tied-d29a-face-mask.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/tied-d29a-earRight-mask.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/tied-d29a-earLeft-mask.png"
+      },
+      {
+        "type": "file",
+        "value": "assets/tied-d29a-neck-mask.png"
+      },
+      {
+        "type": "folder",
+        "value": "packageHat3d"
+      }
+    ]
+  }
+}

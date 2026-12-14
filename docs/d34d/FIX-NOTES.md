@@ -1,0 +1,17 @@
+# d34d Transparent face depth proxy
+
+User physical-device evidence: d34c displays an opaque navy ellipse across the face despite requested imported GLB material colorWrite=0. The ellipse is the canonical head depth proxy, not the cap mesh. The phone behavior is verified by the user's screenshot; the precise mobile renderer reason that the original colour-mask override did not take effect has not been independently traced on-device.
+
+Fix: imported proxy cloth materials are replaced with an independent original custom depth material. Vertex shader uses u_projection*u_view*u_world. Fragment shader emits vec4(0). Pass states: depthTest/depthWrite true, colorWrite0; ZERO/ONE blending for both colour and alpha preserves existing camera pixels even if colour-mask support is ineffective. useMaterialRenderStates=false prevents imported PBR defaults or later material overrides changing the pass. RenderQueue10 precedes cap20. Cap material and geometry are unchanged.
+
+Safe failure: proxy initially hidden. If custom depth material cannot be constructed/assigned, it stays hidden and the hat/camera remain available; internal head depth occlusion is then disabled. No opaque proxy is used as a fallback. Scene-created effect/material are scene-scoped; node disposal detaches the meshes, references cleared, no undocumented material release API is invoked.
+
+Source of cap: original procedural geometry made during this project by tools/generate_hat_model.py. It is not an externally purchased/downloaded product model or a real-object scan. The GLB contains a dome shell, curved thick brim, mouth band, panel seams and top button, 15716 triangles. PBR uses constant navy colour/roughness rather than photographed fabric or a normal-map texture; this limits realism. File: miniprogram/packageHat3d/assets/models/baseball-cap-v1.glb. Coordinates Y-up/Z-front, mouth origin, half-width1. No outside images/textures or compressed extensions. Original generated model is marked CC0 in asset metadata; inherited user PNG licensing remains unchanged.
+
+For future improvement: edit/replace the cap GLB and/or procedural generator, preserve mouth-origin/axis convention or update accessory-fit-config calibration. Add genuinely textured PBR materials if suitable licensed textures become available. Current fix deliberately keeps cap appearance/calibration/tracking unchanged.
+
+Latest evidence: unit-test.log, static-check.log, native-depth-checks.json. Native screenshots are camera-free synthetic-pose tests. Proxy-only versus hidden-proxy pixel check demonstrates invisibility in simulator; deliberately overlapping hat on/off demonstrates depth occlusion. Physical-device fix outcome is PENDING USER RETEST. No experience upload or publication; QR is preview only. Prior d34a-d34c records are historical, including the deliberately grey proxy inspection images used only for model-fit diagnostics.
+
+Tool limitation: first native compile check timed out after55s during project-window opening. It was repeated once after open_project_window completed. Latest native results are recorded separately.
+
+Validation caught and rejected an initial u_vp shader variant that also occluded the hat. Final shader uses explicit camera projection*view*world, with hat-visible screenshot checked. Camera pixel preservation is additionally tested with colorWrite forced to15, simulating an ineffective color mask. Pixel comparisons are in pixel-verification.json.

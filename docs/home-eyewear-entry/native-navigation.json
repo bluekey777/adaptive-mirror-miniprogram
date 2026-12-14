@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "date": "2026-10-10T10:14:17.043Z",
+  "scope": "Actual DevTools homepage layout and click navigation. Layout compared with identical in-memory home view flags; persistent stores were not changed. No phone camera/visual acceptance claimed for this added entry.",
+  "before": {
+    "trial": {
+      "id": "trialStart",
+      "dataset": {},
+      "left": 119.5,
+      "right": 202.5,
+      "top": 593.125,
+      "bottom": 634.125,
+      "width": 83,
+      "height": 41
+    },
+    "width": 390,
+    "hasDraft": false,
+    "editingPlan": false
+  },
+  "after": {
+    "trial": {
+      "id": "trialStart",
+      "dataset": {},
+      "left": 119.5,
+      "right": 202.5,
+      "top": 593.125,
+      "bottom": 634.125,
+      "width": 83,
+      "height": 41
+    },
+    "width": 390,
+    "hasDraft": false,
+    "editingPlan": false
+  },
+  "lab": {
+    "route": "packageArDebug/pages/eyewear/eyewear",
+    "version": "EYE-LAB-v1",
+    "fit": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "scale": 1
+    }
+  },
+  "trial": {
+    "route": "pages/preferences/preferences",
+    "exhibit": true
+  },
+  "unchangedTrialBounds": true
+}

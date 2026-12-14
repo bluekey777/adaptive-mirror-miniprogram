@@ -1,0 +1,21 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "route": {
+        "type": "choice",
+        "choice": "native_pivot_mount",
+        "confidence": 1.0,
+        "probabilities": {
+          "native_pivot_mount": 1.0,
+          "rebuild_model": 0.0,
+          "manual_pose": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 592,
+      "output_tokens": 47
+    }
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "version": "d34a",
+  "generatedAt": "2026-10-07T07:13:38.456170+00:00",
+  "environment": {
+    "node": "25.8.0",
+    "pythonStandardLibrary": "3.9.6",
+    "pythonOffline": "bundled runtime, Pillow12.3.0 numpy2.3.5",
+    "wechatDevTools": "2.02.2609231",
+    "configuredBaseLibrary": "3.7.6",
+    "observedBaseLibrary": "3.17.3 (2026.9.30)",
+    "appid": "touristappid"
+  },
+  "upload": "NOT TESTED / NOT AUTHORIZED; no upload or publish",
+  "testCount": 32,
+  "syntax": {
+    "status": "PASS",
+    "evidence": [
+      "static-checks.json",
+      "static-check.log"
+    ],
+    "scope": "全部运行JS语法与本地require；工具和测试脚本实际执行。"
+  },
+  "asset_references": {
+    "status": "PASS",
+    "evidence": [
+      "static-checks.json",
+      "resource-manifest.json"
+    ],
+    "scope": "静态路径、动态款式、历史版本、场景图标、页面/组件注册、pack.ignore；已下架眼镜和禁用归档头发明确排除。"
+  },
+  "geometry_tests": {
+    "status": "PASS",
+    "evidence": [
+      "unit-test.log",
+      "screenshots/native-synthetic-roll-negative.jpg",
+      "screenshots/native-synthetic-roll-positive.jpg"
+    ],
+    "scope": "像素比例、旋转锚点、正负roll、flip独立、照片/实时共享、历史布局、异常尺寸；数值与原生WebGL模拟输入。"
+  },
+  "filter_tests": {
+    "status": "PASS",
+    "evidence": [
+      "unit-test.log",
+      "filter-metrics.json"
+    ],
+    "scope": "合成噪声、快慢移动、帧率独立、log尺寸、角度跨界、无效输入、换人重置、矩阵分解与slerp；不代表真机。"
+  },
+  "plan_migration": {
+    "status": "PASS",
+    "evidence": [
+      "unit-test.log",
+      "native-checks.json"
+    ],
+    "scope": "旧版本白名单、新参数保存/新store冷恢复、原图/坐标不存储、独立款式微调；原生3D→2D保留rotation15°和校准Y=.078。"
+  },
+  "lifecycle_tests": {
+    "status": "PASS",
+    "evidence": [
+      "unit-test.log",
+      "native-checks.json"
+    ],
+    "scope": "32项测试中包含启动拒绝/取消、晚回调、页面退出、模型失败、纹理失败、RAF/timer/session销毁；XR原生退出清理。真机相机资源行为未验收。"
+  },
+  "native_compile": {
+    "status": "PASS",
+    "evidence": [
+      "native-checks.json"
+    ],
+    "scope": "8页及XR组件共18次WXML/WXSS编译；JS与实际页面运行另验。"
+  },
+  "native_runtime": {
+    "status": "PARTIAL",
+    "evidence": [
+      "native-checks.json",
+      "screenshots/native-home.jpg",
+      "screenshots/native-2d-cap.jpg",
+      "screenshots/native-2d-bucket.jpg",
+      "screenshots/native-3d-front.jpg",
+      "screenshots/native-3d-side.jpg"
+    ],
+    "scope": "原生模拟器页面/照片/二维WebGL模拟倾斜/XR实际GLB与矩阵/遮挡/退出/回二维均通过；未开启真实相机，VK/YUV合成未验证。"
+  },
+  "physical_device": {
+    "status": "NOT TESTED",
+    "evidence": [
+      "REAL_DEVICE_CHECKLIST.md"
+    ],
+    "scope": "无可用测试真机；机型/系统/微信版本、相机跟踪、FPS、发热、持续使用均未测。"
+  },
+  "model_geometry": {
+    "status": "PASS",
+    "evidence": [
+      "model-geometry.json",
+      "model-generation.json"
+    ],
+    "scope": "实际自包含GLB、有限顶点、有效索引、非退化三角形、单位法线、UV和帽壳/厚帽檐/内圈；可复现脚本。"
+  },
+  "model_visual_quality": {
+    "status": "PARTIAL",
+    "evidence": [
+      "screenshots/native-3d-front.jpg",
+      "screenshots/native-3d-side.jpg",
+      "screenshots/offline-3d-front.png",
+      "screenshots/offline-3d-side.png"
+    ],
+    "scope": "原生和离线正侧向显示已查；原创近似样帽，非扫描产品，实人贴合/美术评价尚未验收。"
+  },
+  "tracking_3d": {
+    "status": "PARTIAL",
+    "evidence": [
+      "unit-test.log",
+      "native-checks.json"
+    ],
+    "scope": "原生模拟姿态经过adapter/filter/column-major矩阵并驱动GLB通过；真实VK transform、相机镜像、尺度和持续跟踪NOT TESTED。"
+  },
+  "face_occlusion": {
+    "status": "PARTIAL",
+    "evidence": [
+      "occlusion-metrics.json",
+      "screenshots/native-synthetic-occlusion-on.jpg",
+      "screenshots/native-synthetic-occlusion-off.jpg"
+    ],
+    "scope": "原生椭球脸模colorWrite0/depthWrite遮挡对照通过；真实脸型和头发遮挡NOT TESTED。"
+  },
+  "package_budget": {
+    "status": "PARTIAL",
+    "evidence": [
+      "static-checks.json",
+      "ARCHITECTURE.md"
+    ],
+    "scope": "按pack.ignore计算保守未压缩源文件估计，主包/单分包≤2MiB；本轮未上传。官方当前总额度页面读取失败，不将第三方30M/20M口径视为已核验，发布前以官方工具实际打包结果复核。"
+  }
+}

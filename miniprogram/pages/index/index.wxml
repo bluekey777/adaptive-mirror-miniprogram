@@ -1,0 +1,51 @@
+<view class="db-page">
+  <view class="db-card db-rise">
+    <view class="brand-row">
+      <view class="logo">
+        <view class="logo-ring"></view>
+        <view class="logo-head"></view>
+        <view class="logo-eye l"></view>
+        <view class="logo-eye r"></view>
+      </view>
+      <view class="brand-copy">
+        <view class="brand-name">自适造型镜</view>
+        <view class="brand-en">PERSONAL VISUAL CARE</view>
+      </view>
+      <view class="step-no">01 / 08</view>
+    </view>
+    <view class="segs">
+      <view wx:for="{{segs}}" wx:key="n" class="seg {{item.fill ? 'on' : ''}}" data-step="{{item.n}}" bindtap="onJump"></view>
+    </view>
+
+    <view class="kicker">STEP 01 · 欢迎</view>
+    <view class="db-title">从自己的样子出发</view>
+    <view class="db-sub">欢迎来到自适造型镜</view>
+
+    <view class="hero">
+      <view class="hero-kicker">YOUR STYLE, YOUR CHOICE</view>
+      <view class="hero-title">探索属于自己的日常形象</view>
+      <view class="orb">
+        <view class="ring a"></view>
+        <view class="ring b"></view>
+        <view class="ring c"></view>
+        <view class="spark s1"></view>
+        <view class="spark s2"></view>
+        <view class="spark s3"></view>
+        <view class="head"></view>
+        <view class="shoulder"></view>
+      </view>
+      <view class="hero-foot">从容选择，自在表达。</view>
+    </view>
+
+    <view class="db-sub">{{redline}}</view>
+    <view class="privacy-body">相机仅在选择实时试戴后申请权限。</view>
+
+    <button class="db-btn" bindtap="enterTryOn">进入外观管理 →</button>
+    <button class="db-btn" bindtap="openPersonalFitTest">个人适配测试 →</button>
+
+    <view wx:if="{{debug}}">
+      <view class="debug-link" bindtap="openEyewearTest">眼镜测试</view>
+      <view class="debug-link" bindtap="openTryOnDebug">试戴调试</view>
+    </view>
+  </view>
+</view>

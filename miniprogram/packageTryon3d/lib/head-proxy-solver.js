@@ -1,0 +1,15 @@
+const M=require('./head-space')
+const HEAD_PROFILE={id:'jeeliz-reference-head-r1',assetPath:'/packageTryonModels/assets/jeeliz-head-occluder.glb',position:[.0016,.30,-.65],rotation:[0,0,0],scale:[.0107,.0107,.0107],reference:{bridge:[0,.89,.03],eyeLineY:.82,temples:[[-.92,.80,-.75],[.92,.80,-.75]],hatSupport:[0,1.22,-1.11],hatSupportFront:[0,1.22,-.22],forehead:[0,1.20,-.15]},uncertainty:'Generic rigid head; no hair/individual skull reconstruction; reference bridge is not a detected VK semantic point.'}
+function proxyTransform(profile,scale=1){const k=Number.isFinite(scale)?Math.max(.85,Math.min(1.08,scale)):1,pivot=[0,50,55];return {position:profile.position.map((x,i)=>x+(1-k)*profile.scale[i]*pivot[i]),rotation:profile.rotation.slice(),scale:profile.scale.map(x=>x*k)}}
+function pointCloudExtent(points){if(!Array.isArray(points)||points.length!==106||!points.every(p=>p&&Number.isFinite(p.x)&&Number.isFinite(p.y)&&p.x>=-.1&&p.x<=1.1&&p.y>=-.1&&p.y<=1.1))return null;const xs=points.map(p=>p.x),ys=points.map(p=>p.y);return {width:Math.max(...xs)-Math.min(...xs),height:Math.max(...ys)-Math.min(...ys)}}
+function createHeadSolver(){let ratio=1,lastAt=null;return {reset(){ratio=1;lastAt=null},update(tracking,observation={},camera={}){
+ const pose=tracking?.pose,m=pose?.transform3d;if(pose?.matrixConvention!=='column-major'||!M.validColumnPose(m))return {valid:false,reason:'INVALID_COLUMN_HEAD_POSE'};
+ const p=M.parts(m),yaw=p.euler.yaw*180/Math.PI,pitch=p.euler.pitch*180/Math.PI,roll=p.euler.roll*180/Math.PI,extent=pointCloudExtent(observation.landmarks2d);
+ // Aggregate width fitting only. No undocumented VK106 semantic index assumptions.
+ let target=null;const projected=[[-1,.53,-1.09],[1,.53,-1.09]].map(v=>M.project(v,m,camera.view,camera.projection));
+ if(extent&&projected.every(Boolean)&&Math.abs(yaw)<20&&Math.abs(pitch)<15){const w=Math.abs(projected[1].x-projected[0].x);if(w>.02&&extent.width>.05){const measured=extent.width/w;if(measured>=.75&&measured<=1.25)target=Math.max(.85,Math.min(1.15,measured))}}
+ const now=pose.timestampMs||0,dt=lastAt==null?0:Math.max(0,Math.min(.2,(now-lastAt)/1000));if(target!=null)ratio+= (lastAt==null?1:1-Math.exp(-dt/.35))*(target-ratio);lastAt=now;
+ const semantic=observation.semanticHeadPoints;const verified=semantic?.source==='validated-head-local'&&Array.isArray(semantic.bridge)&&semantic.bridge.length===3&&semantic.bridge.every(Number.isFinite)&&semantic.bridge.every(x=>Math.abs(x)<2);
+ return {valid:true,matrix:Array.from(m),poseScale:p.scale,scaleRatio:ratio,fitTransform:{position:[0,0,0],rotation:[0,0,0],scale:[ratio,ratio,ratio]},yaw,pitch,roll,profile:HEAD_PROFILE,reference:{...HEAD_PROFILE.reference,bridge:verified?semantic.bridge.slice():HEAD_PROFILE.reference.bridge.slice()},landmarkMethod:verified?'validated-head-local':target!=null?'aggregate-face-width':'reference-pose',pointCount:extent?106:0,fittingConfidence:verified?.65:target!=null?.45:.35,uncertainty:HEAD_PROFILE.uncertainty}
+ }}}
+module.exports={HEAD_PROFILE,createHeadSolver,pointCloudExtent,proxyTransform}

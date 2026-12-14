@@ -1,0 +1,312 @@
+{
+  "sourceArchive": "optimized-models.zip",
+  "date": "2026-10-11",
+  "baseCommit": "3611ad8c6bb9623e085a36b6ef262bbe35e41e17",
+  "validation": {
+    "binary": "passed",
+    "phone": "not performed; real-device fit review required"
+  },
+  "items": [
+    {
+      "id": "lavender-visor",
+      "source": "0cd5c6cf762c1ab9817807a2800b6f43.glb",
+      "sourceSha256": "d2b24004b74465e9f622a7a1c151ac35a5b4d0985971e90bb04c7464fd3bcbe2",
+      "bytes": 259140,
+      "sha256": "4102fa56024193a4716d3386fe16349a81ffcf0a871e284c351107711d7b5ef5",
+      "triangles": 50000,
+      "profile": {
+        "id": "lavender-visor",
+        "pivot": [
+          0,
+          0.16213,
+          -0.16767
+        ],
+        "rotation": [
+          15,
+          0,
+          0
+        ],
+        "scale": 2.95,
+        "anchor": [
+          0,
+          0.88,
+          0.12
+        ],
+        "openingWidth": 0.73
+      }
+    },
+    {
+      "id": "navy-baseball",
+      "source": "6df587b983ba076904caf12770bdb72b.glb",
+      "sourceSha256": "88697eea3ef4852f1d65cefbb1503d5690245ea1135027869ce45b403d487341",
+      "bytes": 274528,
+      "sha256": "e04fadf6684c11381b47b86910334607f069b3285c70159c4aaa9f35da904ad7",
+      "triangles": 39994,
+      "profile": {
+        "id": "navy-baseball",
+        "pivot": [
+          0,
+          0.075,
+          -0.11
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 2.9,
+        "anchor": [
+          0,
+          0.88,
+          0.12
+        ],
+        "openingWidth": 0.7
+      }
+    },
+    {
+      "id": "straw-navy-bow",
+      "source": "771e3c1cffcc33b89146a05bb959833e.glb",
+      "sourceSha256": "349034f16b88811b2c282e2bd66f5050b8a360b28f4bbc648d75fa0a129ba540",
+      "bytes": 301496,
+      "sha256": "9ead0d1885c90e3e94fc7728159dc7158d7c624fb57684c152bbaa36d42dec1a",
+      "triangles": 50000,
+      "profile": {
+        "id": "straw-navy-bow",
+        "pivot": [
+          -0.02,
+          0.2,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": 3.8,
+        "anchor": [
+          0,
+          1,
+          0.3
+        ],
+        "openingWidth": 0.57
+      }
+    },
+    {
+      "id": "olive-sunhat",
+      "source": "69056259bc6c5e852f1bf4f903d65acc.glb",
+      "sourceSha256": "4430765f626a0e8861144de3d81aae4913df8f3a394b3afe7a9256fa6934b19c",
+      "bytes": 259508,
+      "sha256": "c14852cee32a21449fc6205b07dc501f032ce7dc79582c905e9bcf79bafd9e1e",
+      "triangles": 50000,
+      "profile": {
+        "id": "olive-sunhat",
+        "pivot": [
+          0,
+          0.43551,
+          0.0523
+        ],
+        "rotation": [
+          40,
+          0,
+          0
+        ],
+        "scale": 2.9853,
+        "anchor": [
+          0,
+          0.88,
+          0.12
+        ],
+        "openingWidth": 0.68
+      }
+    },
+    {
+      "id": "gray-pillbox",
+      "source": "c13fa65077dfcf30f45a6742f32f1348.glb",
+      "sourceSha256": "77c1f5129df6d20b951ef8473c3466951f4ed98c8e3b5bf7ba28756ab7063319",
+      "bytes": 234756,
+      "sha256": "9d46c48ff31d4198102cb15285a0cb43614f4c1a9f6d84bb364bc04d8281d1d1",
+      "triangles": 50000,
+      "profile": {
+        "id": "gray-pillbox",
+        "pivot": [
+          -0.04,
+          0.19056,
+          -0.14348
+        ],
+        "rotation": [
+          -20,
+          0,
+          0
+        ],
+        "scale": 2.6026,
+        "anchor": [
+          0,
+          0.88,
+          0.12
+        ],
+        "openingWidth": 0.78
+      }
+    },
+    {
+      "id": "black-newsboy",
+      "source": "e690d9717a79fc76669249b93304db19.glb",
+      "sourceSha256": "aa3fad3caeed22528f19d13025eda9665841a271497bcc3987ae7c79b05b68c8",
+      "bytes": 271124,
+      "sha256": "f881f8ed289a3210454ef6c166c4fca682bed8cc4324070a6abe671ba7cf0526",
+      "triangles": 50000,
+      "profile": {
+        "id": "black-newsboy",
+        "pivot": [
+          0,
+          0.0645,
+          -0.06587
+        ],
+        "rotation": [
+          5,
+          0,
+          0
+        ],
+        "scale": 2.7432,
+        "anchor": [
+          0,
+          0.88,
+          0.12
+        ],
+        "openingWidth": 0.74
+      }
+    },
+    {
+      "id": "khaki-headband",
+      "source": "卡其色发带.glb",
+      "sourceSha256": "f5543c4e5df7152be6d6b4aa4661a4d1ab20ececdb8f032fa571bf94b9b04223",
+      "bytes": 310704,
+      "sha256": "48769cdbc90aa779edce24e9210beae46c1e4cf4489d9d1ae03591c1e05f8bc6",
+      "triangles": 49998,
+      "profile": {
+        "id": "khaki-headband",
+        "pivot": [
+          0,
+          0.2,
+          -0.03
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 2.2556,
+        "anchor": [
+          0,
+          0.96,
+          0.18
+        ],
+        "openingWidth": 0.9
+      },
+      "preSheenSha256": "12c9a773e4602c0f65173c6a5fe5076532dc3559c4778d2ae9867ff6db68bcf4",
+      "preSheenBytes": 310596,
+      "materialPass": {
+        "extension": "KHR_materials_sheen",
+        "required": false,
+        "profile": "docs/fabric-sheen/profiles.json"
+      }
+    },
+    {
+      "id": "blue-headband",
+      "source": "蓝色发带.glb",
+      "sourceSha256": "639927b0e4b50d6f41c41c15a3bbb67828e2d25a65d648ab694fe44517610349",
+      "bytes": 271524,
+      "sha256": "94766422e7eef70a0c7ff8aa72591ba41689a77865624188f9c4014b90785ba1",
+      "triangles": 50000,
+      "profile": {
+        "id": "blue-headband",
+        "pivot": [
+          0,
+          0.55,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": 2.2556,
+        "anchor": [
+          0,
+          0.96,
+          0.18
+        ],
+        "openingWidth": 0.9
+      },
+      "preSheenSha256": "efe3c6eb452d456fa14cec4846a0e0ca096003418cd5aae44a7a10fae4f67809",
+      "preSheenBytes": 271416,
+      "materialPass": {
+        "extension": "KHR_materials_sheen",
+        "required": false,
+        "profile": "docs/fabric-sheen/profiles.json"
+      }
+    },
+    {
+      "id": "khaki-bucket",
+      "source": "卡其色渔夫帽.glb",
+      "sourceSha256": "1ad56b2cfad06f0117dd3e796e045b37c2bd1c6ab42a90d10a27509b9bc8be26",
+      "bytes": 246140,
+      "sha256": "3a3d1234939310b43c7c07e68e6f30b6bf0b4bed06f860a6db0c0aec1c645340",
+      "triangles": 40000,
+      "profile": {
+        "id": "khaki-bucket",
+        "pivot": [
+          0.01,
+          0.18,
+          0.005
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 3,
+        "anchor": [
+          0,
+          0.98,
+          0.32
+        ],
+        "openingWidth": 0.73
+      }
+    },
+    {
+      "id": "rose-earmuffs",
+      "source": "faac297a090b9b520d271e0bf554fb8e.glb",
+      "sourceSha256": "5ac49c54849b0becc0d539b38147d2545ad3c84bf35fa6566e5a364a2b1cabac",
+      "bytes": 290444,
+      "sha256": "232ea9a9df297a7caace049b01b580a021565f4cb705d0e78be6ef0d04f19483",
+      "triangles": 39997,
+      "profile": {
+        "id": "rose-earmuffs",
+        "pivot": [
+          -0.01,
+          0.24,
+          0.005
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 2.55,
+        "anchor": [
+          0,
+          0.2,
+          0.15
+        ],
+        "openingWidth": 0.83
+      },
+      "preSheenSha256": "75ecd64462da7338a4566ee5a01b38f897429a12fd9c5cc63079c7b6b8d2b70a",
+      "preSheenBytes": 290332,
+      "materialPass": {
+        "extension": "KHR_materials_sheen",
+        "required": false,
+        "profile": "docs/fabric-sheen/profiles.json"
+      }
+    }
+  ]
+}

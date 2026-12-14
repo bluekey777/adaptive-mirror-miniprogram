@@ -1,0 +1,17 @@
+{
+  "state": {
+    "task": "Independent native WeChat XRFrame head/occlusion lab; formal AR and trial frozen. User phone feedback interpreted ARReady=true, FaceTracker active=true, modelLoaded=true but only camera visible. No screenshot/rawphone transform available. Desktop fixed-camera bench custom unlit vertex shader plus dynamic XRGLTF in nested XRShadow passes depth/front/back pixeltests. Official face3d sample uses declarative XRGLTF in XRNode under FaceTracker and original PBR materials alphaModeBLEND; official ARGlasses adds never-cull to face model. Current lab native uses AR Face Front pose3d, autosync106 childnodes followed by shadowrig; dynamic head attaches later, original materials replaced by customshader. Shadow inherits Transform accordingofficialtypings. Exact rootcause on phone unknown: frustum/culling, renderpass/material compatibility, transformed attachment or ARbackground. Allcamera/model/tracker flags alone not visual proof. No extra ARruntime, no originalbusinesschanges, no arbitrary accessoryscale or offsets, no newassets."
+  },
+  "questions": {
+    "next_experiment": {
+      "type": "choice",
+      "instructions": "Choose the most evidence-seeking bounded next iteration. Do not equate Desktop tests with phone acceptance; avoid declaring fix without phone.",
+      "criteria": {
+        "official_baseline_plus_probes": "Use official declarative GLTF mounting + never-cull + original PBR for translucent mode, preserve independent tested depth pass, add world/clip/parent visibility diagnostics to phone page; compare on phone before concluding.",
+        "random_offsets": "Adjust scale/y/z to guess model into visible camera, no projection diagnostics.",
+        "force_pose": "Override native tracker pose to guessed matrix, distrust tracker without evidence."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

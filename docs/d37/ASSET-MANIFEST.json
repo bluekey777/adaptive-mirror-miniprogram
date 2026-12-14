@@ -1,0 +1,42 @@
+[
+  {
+    "file": "miniprogram/packageTryonModels/assets/SunglassesKhronos.glb",
+    "bytes": 371188,
+    "sha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c"
+  },
+  {
+    "file": "miniprogram/packageTryonModels/assets/fishermans_hat.bin",
+    "bytes": 276096,
+    "sha256": "793a27019bd1d99302452729a3feb0cd271b3f268f059a8fec60ec0c23a443e1"
+  },
+  {
+    "file": "miniprogram/packageTryonModels/assets/fishermans_hat.gltf",
+    "bytes": 1787,
+    "sha256": "d969b5da3b076bc368489a5554f60f7b6f2c76a29529a4f59f5acda545f29eb5"
+  },
+  {
+    "file": "miniprogram/packageTryonModels/assets/jeeliz-rectangle.glb",
+    "bytes": 127360,
+    "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+  },
+  {
+    "file": "miniprogram/packageTryonModels/assets/mediapipe-canonical-face.glb",
+    "bytes": 87436,
+    "sha256": "4f3768a7b4230be69eef16b4f6317ab4b140438581dcb7a8d8693e9e221ce135"
+  },
+  {
+    "file": "miniprogram/packageTryonTextures/textures/fishermans_hat_arm_1k.jpg",
+    "bytes": 771591,
+    "sha256": "345aee18896df5879d845dd3852b734fbb53551e1110245d6e5a4297b64e959d"
+  },
+  {
+    "file": "miniprogram/packageTryonTextures/textures/fishermans_hat_diff_1k.jpg",
+    "bytes": 458124,
+    "sha256": "68d281ac3b8d01a195ea4fc68dd6e403b7589a2c8fa950b7a732ae2e7bea6e5d"
+  },
+  {
+    "file": "miniprogram/packageTryonTextures/textures/fishermans_hat_nor_gl_1k.jpg",
+    "bytes": 831090,
+    "sha256": "906540073940562861e555f05f9359edec554272fcfa89452ac70e275a0f1430"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "file": "miniprogram/packageHat3d/assets/models/bucket-hat-v1.glb",
+  "triangles": 13344,
+  "vertices": 7760,
+  "bytes": 338032,
+  "sha256": "145f75ad8a62447894dd740dd31d323e57f78b159c6428c05737edc5d5b026d0",
+  "externalTextures": false,
+  "license": "CC0-1.0",
+  "source": "original procedural geometry; not scanned/purchased",
+  "fitValidation": "pending physical-device retest"
+}

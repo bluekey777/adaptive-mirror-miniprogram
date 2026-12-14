@@ -1,0 +1,72 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/live/live",
+    "pages/photo/photo",
+    "pages/concern/concern",
+    "pages/preferences/preferences",
+    "pages/recommendations/recommendations",
+    "pages/plans/plans"
+  ],
+  "window": {
+    "navigationBarTitleText": "自适·造型镜",
+    "navigationBarBackgroundColor": "#FAF9F6",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FAF9F6"
+  },
+  "pageOrientation": "portrait",
+  "permission": {
+    "scope.camera": {
+      "desc": "仅用于本机实时预览与单人脸贴图；不录制或上传画面。"
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "subPackages": [
+    {
+      "root": "packageTryon3d",
+      "pages": [
+        "pages/home/home",
+        "pages/live-ar/live-ar",
+        "pages/ai-photo/ai-photo",
+        "pages/plans/plans"
+      ]
+    },
+    {
+      "name": "packageTryonModels",
+      "root": "packageTryonModels",
+      "pages": [
+        "pages/ready/ready"
+      ]
+    },
+    {
+      "name": "packageTryonTextures",
+      "root": "packageTryonTextures",
+      "pages": [
+        "pages/ready/ready"
+      ]
+    },
+    {
+      "root": "packageArDebug",
+      "pages": [
+        "pages/experiment/experiment",
+        "pages/eyewear/eyewear"
+      ]
+    },
+    {
+      "name": "packageHeadwearA",
+      "root": "packageHeadwearA",
+      "pages": [
+        "pages/ready/ready"
+      ]
+    },
+    {
+      "name": "packageHeadwearB",
+      "root": "packageHeadwearB",
+      "pages": [
+        "pages/ready/ready"
+      ]
+    }
+  ],
+  "lazyCodeLoading": "requiredComponents"
+}

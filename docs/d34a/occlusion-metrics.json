@@ -1,0 +1,13 @@
+{
+  "type": "native XR-frame, deliberately simulated overlap; no camera; ellipsoid proxy",
+  "changedPixelsOver30": 3967,
+  "crop": [
+    40,
+    300,
+    535,
+    830
+  ],
+  "on": "screenshots/native-synthetic-occlusion-on.jpg",
+  "off": "screenshots/native-synthetic-occlusion-off.jpg",
+  "physicalFaceFit": "NOT TESTED"
+}

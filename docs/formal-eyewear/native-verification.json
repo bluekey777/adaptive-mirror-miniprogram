@@ -1,0 +1,796 @@
+{
+  "status": "PASS",
+  "scope": "Native desktop fixed-camera rendering, original-button no-output states, save/reopen and unmount. Synthetic face flags used only to exercise save handler, NOT phone tracking acceptance.",
+  "snapshots": [
+    {
+      "yaw": 0,
+      "framePixels": 248,
+      "diagnostic": {
+        "diagnosticSource": "copy-time",
+        "materialSampleAt": 1791607187942,
+        "componentControls": {
+          "mode": "depth",
+          "depthColorProbe": false,
+          "materialPath": "official",
+          "objectRenderer": "native",
+          "showHead": true
+        },
+        "trackerActiveNow": false,
+        "trackerLocalPosition": null,
+        "trackerRotationRad": null,
+        "trackerLocalScale": null,
+        "trackerWorldPosition": null,
+        "headLocal": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationRad": [
+            0,
+            0,
+            0
+          ]
+        },
+        "headWorldPosition": [
+          0,
+          0,
+          0
+        ],
+        "objectLocal": [
+          0,
+          0.65,
+          1.37
+        ],
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.65,
+            1.37
+          ],
+          "objectWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0.04615,
+              0.99665
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0.04615,
+              0.99665
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": null,
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100,
+          "fit": {
+            "x": 0,
+            "y": 0,
+            "z": 0.12,
+            "scale": 1.08
+          },
+          "assetScale": 0.008964000000000001,
+          "bridgeAnchor": [
+            0,
+            0.65,
+            1.37
+          ]
+        },
+        "materialPath": "official",
+        "headPipeline": "native-pbr-depth-color-guard",
+        "headAlphaMode": null,
+        "depthColorProbe": false,
+        "submittedHeadStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "headMaterialReadback": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 0,
+          "blendOn": true,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1,
+          "stencilTestOn": false
+        },
+        "objectMaterialReadback": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 4,
+          "blendDstRGB": 5,
+          "blendSrcAlpha": 1,
+          "blendDstAlpha": 5,
+          "stencilTestOn": false
+        },
+        "eyewear": {
+          "model": "jeeliz-rectangle",
+          "revision": "d37-import-1",
+          "fit": {
+            "x": 0,
+            "y": 0,
+            "z": 0.12,
+            "scale": 1.08
+          },
+          "transform": {
+            "anchor": [
+              0,
+              0.65,
+              1.37
+            ],
+            "pivot": [
+              0,
+              -44.8,
+              -19
+            ],
+            "scale": 0.008964000000000001
+          },
+          "meshStates": [
+            {
+              "queue": 2000,
+              "colorWrite": 15,
+              "depthWrite": true,
+              "blendOn": false
+            },
+            {
+              "queue": 3000,
+              "colorWrite": 15,
+              "depthWrite": false,
+              "blendOn": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "yaw": 30,
+      "framePixels": 472,
+      "diagnostic": {
+        "diagnosticSource": "copy-time",
+        "materialSampleAt": 1791607189224,
+        "componentControls": {
+          "mode": "depth",
+          "depthColorProbe": false,
+          "materialPath": "official",
+          "objectRenderer": "native",
+          "showHead": true
+        },
+        "trackerActiveNow": false,
+        "trackerLocalPosition": null,
+        "trackerRotationRad": null,
+        "trackerLocalScale": null,
+        "trackerWorldPosition": null,
+        "headLocal": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationRad": [
+            0,
+            0,
+            0
+          ]
+        },
+        "headWorldPosition": [
+          0,
+          0,
+          0
+        ],
+        "objectLocal": [
+          0,
+          0.65,
+          1.37
+        ],
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0.685,
+            0.65,
+            1.18645
+          ],
+          "objectWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0.22449,
+              0.04469,
+              0.99676
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0.22449,
+              0.04469,
+              0.99676
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": null,
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100,
+          "fit": {
+            "x": 0,
+            "y": 0,
+            "z": 0.12,
+            "scale": 1.08
+          },
+          "assetScale": 0.008964000000000001,
+          "bridgeAnchor": [
+            0,
+            0.65,
+            1.37
+          ]
+        },
+        "materialPath": "official",
+        "headPipeline": "native-pbr-depth-color-guard",
+        "headAlphaMode": null,
+        "depthColorProbe": false,
+        "submittedHeadStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "headMaterialReadback": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 0,
+          "blendOn": true,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1,
+          "stencilTestOn": false
+        },
+        "objectMaterialReadback": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 4,
+          "blendDstRGB": 5,
+          "blendSrcAlpha": 1,
+          "blendDstAlpha": 5,
+          "stencilTestOn": false
+        },
+        "eyewear": {
+          "model": "jeeliz-rectangle",
+          "revision": "d37-import-1",
+          "fit": {
+            "x": 0,
+            "y": 0,
+            "z": 0.12,
+            "scale": 1.08
+          },
+          "transform": {
+            "anchor": [
+              0,
+              0.65,
+              1.37
+            ],
+            "pivot": [
+              0,
+              -44.8,
+              -19
+            ],
+            "scale": 0.008964000000000001
+          },
+          "meshStates": [
+            {
+              "queue": 2000,
+              "colorWrite": 15,
+              "depthWrite": true,
+              "blendOn": false
+            },
+            {
+              "queue": 3000,
+              "colorWrite": 15,
+              "depthWrite": false,
+              "blendOn": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "yaw": -30,
+      "framePixels": 475,
+      "diagnostic": {
+        "diagnosticSource": "copy-time",
+        "materialSampleAt": 1791607190532,
+        "componentControls": {
+          "mode": "depth",
+          "depthColorProbe": false,
+          "materialPath": "official",
+          "objectRenderer": "native",
+          "showHead": true
+        },
+        "trackerActiveNow": false,
+        "trackerLocalPosition": null,
+        "trackerRotationRad": null,
+        "trackerLocalScale": null,
+        "trackerWorldPosition": null,
+        "headLocal": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationRad": [
+            0,
+            0,
+            0
+          ]
+        },
+        "headWorldPosition": [
+          0,
+          0,
+          0
+        ],
+        "objectLocal": [
+          0,
+          0.65,
+          1.37
+        ],
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            -0.685,
+            0.65,
+            1.18645
+          ],
+          "objectWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              -0.22449,
+              0.04469,
+              0.99676
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              -0.22449,
+              0.04469,
+              0.99676
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": null,
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100,
+          "fit": {
+            "x": 0,
+            "y": 0,
+            "z": 0.12,
+            "scale": 1.08
+          },
+          "assetScale": 0.008964000000000001,
+          "bridgeAnchor": [
+            0,
+            0.65,
+            1.37
+          ]
+        },
+        "materialPath": "official",
+        "headPipeline": "native-pbr-depth-color-guard",
+        "headAlphaMode": null,
+        "depthColorProbe": false,
+        "submittedHeadStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "headMaterialReadback": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 0,
+          "blendOn": true,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1,
+          "stencilTestOn": false
+        },
+        "objectMaterialReadback": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 4,
+          "blendDstRGB": 5,
+          "blendSrcAlpha": 1,
+          "blendDstAlpha": 5,
+          "stencilTestOn": false
+        },
+        "eyewear": {
+          "model": "jeeliz-rectangle",
+          "revision": "d37-import-1",
+          "fit": {
+            "x": 0,
+            "y": 0,
+            "z": 0.12,
+            "scale": 1.08
+          },
+          "transform": {
+            "anchor": [
+              0,
+              0.65,
+              1.37
+            ],
+            "pivot": [
+              0,
+              -44.8,
+              -19
+            ],
+            "scale": 0.008964000000000001
+          },
+          "meshStates": [
+            {
+              "queue": 2000,
+              "colorWrite": 15,
+              "depthWrite": true,
+              "blendOn": false
+            },
+            {
+              "queue": 3000,
+              "colorWrite": 15,
+              "depthWrite": false,
+              "blendOn": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "heldOriginal": {
+    "diagnosticSource": "copy-time",
+    "materialSampleAt": 1791607191717,
+    "componentControls": {
+      "mode": "depth",
+      "depthColorProbe": false,
+      "materialPath": "official",
+      "objectRenderer": "native",
+      "showHead": false
+    },
+    "trackerActiveNow": false,
+    "trackerLocalPosition": null,
+    "trackerRotationRad": null,
+    "trackerLocalScale": null,
+    "trackerWorldPosition": null,
+    "headLocal": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotationRad": [
+        0,
+        0,
+        0
+      ]
+    },
+    "headWorldPosition": [
+      0,
+      0,
+      0
+    ],
+    "objectLocal": [
+      0,
+      0.65,
+      1.37
+    ],
+    "projection": {
+      "headOriginClip": {
+        "available": true,
+        "point": [
+          0,
+          -0.12372,
+          0.99734
+        ],
+        "inside": true
+      },
+      "headWorldScale": [
+        1,
+        1,
+        1
+      ],
+      "objectWorldPosition": [
+        -0.685,
+        0.65,
+        1.18645
+      ],
+      "objectWorldScale": [
+        1,
+        1,
+        1
+      ],
+      "objectOriginClip": {
+        "available": true,
+        "point": [
+          -0.22449,
+          0.04469,
+          0.99676
+        ],
+        "inside": true
+      },
+      "stockOriginClip": {
+        "available": true,
+        "point": [
+          -0.22449,
+          0.04469,
+          0.99676
+        ],
+        "inside": true
+      },
+      "legacyOriginClip": null,
+      "objectVisible": false,
+      "objectRenderer": "native",
+      "headVisible": false,
+      "trackerVisible": null,
+      "trackerWorldScale": null,
+      "cameraNear": 0.009999999776482582,
+      "cameraFar": 100,
+      "fit": {
+        "x": 0,
+        "y": 0,
+        "z": 0.12,
+        "scale": 1.08
+      },
+      "assetScale": 0.008964000000000001,
+      "bridgeAnchor": [
+        0,
+        0.65,
+        1.37
+      ]
+    },
+    "materialPath": "official",
+    "headPipeline": "custom-or-translucent",
+    "headAlphaMode": null,
+    "depthColorProbe": false,
+    "submittedHeadStates": {
+      "renderQueue": 10,
+      "cullOn": false,
+      "depthTestOn": true,
+      "depthTestComp": 2,
+      "depthWrite": false,
+      "colorWrite": 16,
+      "blendOn": true,
+      "stencilTestOn": false,
+      "blendSrcRGB": 0,
+      "blendDstRGB": 1,
+      "blendSrcAlpha": 0,
+      "blendDstAlpha": 1
+    },
+    "headMaterialReadback": {
+      "renderQueue": 10,
+      "cullOn": false,
+      "depthTestOn": true,
+      "depthTestComp": 2,
+      "depthWrite": false,
+      "colorWrite": 0,
+      "blendOn": true,
+      "blendFunc": 0,
+      "blendSrcRGB": 0,
+      "blendDstRGB": 1,
+      "blendSrcAlpha": 0,
+      "blendDstAlpha": 1,
+      "stencilTestOn": false
+    },
+    "objectMaterialReadback": {
+      "renderQueue": 10,
+      "cullOn": false,
+      "depthTestOn": true,
+      "depthTestComp": 2,
+      "depthWrite": false,
+      "colorWrite": 0,
+      "blendOn": true,
+      "blendFunc": 0,
+      "blendSrcRGB": 0,
+      "blendDstRGB": 1,
+      "blendSrcAlpha": 0,
+      "blendDstAlpha": 1,
+      "stencilTestOn": false
+    },
+    "eyewear": {
+      "model": "jeeliz-rectangle",
+      "revision": "d37-import-1",
+      "fit": {
+        "x": 0,
+        "y": 0,
+        "z": 0.12,
+        "scale": 1.08
+      },
+      "transform": {
+        "anchor": [
+          0,
+          0.65,
+          1.37
+        ],
+        "pivot": [
+          0,
+          -44.8,
+          -19
+        ],
+        "scale": 0.008964000000000001
+      },
+      "meshStates": [
+        {
+          "queue": 10,
+          "colorWrite": 0,
+          "depthWrite": false,
+          "blendOn": true
+        },
+        {
+          "queue": 10,
+          "colorWrite": 0,
+          "depthWrite": false,
+          "blendOn": true
+        }
+      ]
+    }
+  },
+  "released": {
+    "dead": true,
+    "scene": null,
+    "eyewear": null
+  },
+  "trialClick": true,
+  "aiAndPlansNavigation": true
+}

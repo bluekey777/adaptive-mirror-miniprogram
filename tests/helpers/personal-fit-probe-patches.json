@@ -1,0 +1,54 @@
+{
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.js": [
+    {
+      "from": "const gesture = require('../../lib/tryon-gesture');",
+      "to": "const gesture = require('../../lib/tryon-gesture');\nconst { probeData, probeMethods } = require('../../lib/personal-fit-probe-page');"
+    },
+    {
+      "from": "  data: Object.assign({",
+      "to": "  data: Object.assign({}, probeData, {"
+    },
+    {
+      "from": "    this.clearPrep();\n    this.stop();\n  },",
+      "to": "    this.clearPrep();\n    this.stop();\n    this._fitProbeSamples = null;\n  },"
+    },
+    {
+      "from": "  stop() {\n    this.generation++;",
+      "to": "  stop() {\n    this.cancelFitProbe();\n    this.generation++;"
+    },
+    {
+      "from": "  toggleDebug() { this.setData(",
+      "to": "  toggleDebug() { if (this.data.debugOpen) this.cancelFitProbe(); this.setData("
+    },
+    {
+      "from": "  noop() {}\n});",
+      "to": "  noop() {},\n  ...probeMethods\n});"
+    },
+    {
+      "from": "    if (o.plan) {",
+      "to": "    if (o.fitTest === '1' && o.inspect !== '1') this.setData({ fitProbeOpen: true });\n    if (o.plan) {"
+    }
+  ],
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.wxml": [
+    {
+      "from": "        <text class=\"ar-badge\">{{phase",
+      "to": "        <button wx:if=\"{{!inspect}}\" class=\"small-button\" bindtap=\"onFitProbeToggle\">{{fitProbeOpen ? '收起测试' : '个人适配测试'}}</button>\n        <text class=\"ar-badge\">{{phase"
+    },
+    {
+      "from": "    <view class=\"face-hint\"",
+      "to": "    <view wx:if=\"{{fitProbeOpen && !inspect}}\" class=\"panel helper\">\n      <view>个人适配测试 · 已记录 {{fitProbeCount}}/6 组</view>\n      <view>{{fitProbeTip}}</view>\n      <picker mode=\"selector\" range=\"{{fitProbeLabels}}\" value=\"{{fitProbeIndex}}\" disabled=\"{{fitProbeBusy}}\" bindchange=\"onFitProbeSelect\">\n        <view class=\"fine-row\">当前组：{{fitProbeLabel}} · 点此选组或重新记录 ›</view>\n      </picker>\n      <button class=\"db-btn\" disabled=\"{{!mounted || fitProbeBusy}}\" bindtap=\"onFitProbeRecord\">{{fitProbeBusy ? '记录中，请保持正面…' : '记录一次（约 2 秒）'}}</button>\n      <view>{{fitProbeMessage}}</view>\n      <view class=\"foot-nav\">\n        <button class=\"small-button\" disabled=\"{{fitProbeBusy}}\" bindtap=\"onFitProbeGenerate\">生成总体结果</button>\n        <button class=\"small-button\" disabled=\"{{fitProbeBusy}}\" bindtap=\"onFitProbeCopy\">复制总体结果</button>\n        <button class=\"small-button\" bindtap=\"onFitProbeClear\">清空</button>\n      </view>\n      <view wx:for=\"{{fitProbeRows}}\" wx:key=\"label\">{{item.done ? '✓' : '○'}} {{item.label}}</view>\n      <view wx:for=\"{{fitProbeSummary}}\" wx:key=\"*this\">{{item}}</view>\n      <view>仅记录统计，不调整佩戴。数据在本次页面内存中保留，复制后可发给我。</view>\n    </view>\n    <view class=\"face-hint\""
+    }
+  ],
+  "miniprogram/pages/index/index.js": [
+    {
+      "from": "  openPlans() {",
+      "to": "  openPersonalFitTest() { openPage('/packageTryon3d/pages/live-ar/live-ar?fitTest=1'); },\n  openPlans() {"
+    }
+  ],
+  "miniprogram/pages/index/index.wxml": [
+    {
+      "from": "    <button class=\"db-btn\" bindtap=\"enterTryOn\">进入外观管理 →</button>",
+      "to": "    <button class=\"db-btn\" bindtap=\"enterTryOn\">进入外观管理 →</button>\n    <button class=\"db-btn\" bindtap=\"openPersonalFitTest\">个人适配测试 →</button>"
+    }
+  ]
+}

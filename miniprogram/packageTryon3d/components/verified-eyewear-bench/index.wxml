@@ -1,0 +1,20 @@
+<xr-scene id="scene" bind:ready="onReady" bind:ar-ready="onARReady">
+  <xr-assets bind:loaded="onAssetsLoaded" bind:error="onAssetError">
+    <xr-asset-load type="gltf" asset-id="official-face" src="{{headSource}}" />
+    <xr-asset-load type="gltf" asset-id="eyewear" src="{{modelSrc}}" /><xr-asset-material asset-id="point-mat" effect="simple" /><xr-asset-material asset-id="native-cube-mat" effect="simple" uniforms="u_baseColorFactor:1 0.1 0.04 1" /><xr-asset-material asset-id="cal-back-mat" effect="simple" uniforms="u_baseColorFactor:0.12 0.45 1 1" />
+  </xr-assets>
+  <xr-node wx:if="{{arReady}}">
+    <xr-ar-tracker wx:if="{{!bench}}" id="tracker" mode="Face" auto-sync="{{syncStr}}">
+      <!-- First 106 child nodes are reserved for documented autoSync0..105. -->
+      <xr-node wx:for="{{points}}" wx:key="*this">
+        <xr-mesh visible="{{showPoints}}" geometry="sphere" scale="0.025 0.025 0.025" material="point-mat" uniforms="u_baseColorFactor: 1 0.8 0.1 1" states="depthWrite:false,depthTestOn:false,renderQueue:4000" />
+      </xr-node>
+      <xr-node id="head-mount"><xr-gltf wx:if="{{loaded}}" id="face" node-id="face" position="0 0 0" rotation="0 0 0" scale="1 1 1" model="official-face" visible="{{mode !== 'off' && showHead}}" never-cull="{{mode !== 'off' && showHead}}" /><xr-mesh wx:if="{{showCubes}}" id="cal-front" geometry="cube" material="native-cube-mat" position="{{cubeFront}}" scale="0.5 0.5 0.5" never-cull /><xr-mesh wx:if="{{showCubes}}" id="cal-back" geometry="cube" material="cal-back-mat" position="{{cubeBack}}" scale="0.5 0.5 0.5" never-cull /><xr-node id="eyewear-mount"><xr-node id="eyewear-normalize"><xr-node id="eyewear-pivot"><xr-gltf wx:if="{{loaded}}" id="eyewear-model" model="eyewear" never-cull /></xr-node></xr-node></xr-node></xr-node><xr-shadow id="rig" />
+    </xr-ar-tracker>
+    <xr-node wx:if="{{bench}}" rotation="{{benchRotation}}"><xr-gltf wx:if="{{loaded}}" id="face" node-id="face" position="0 0 0" rotation="0 0 0" scale="1 1 1" model="official-face" visible="{{mode !== 'off' && showHead}}" never-cull="{{mode !== 'off' && showHead}}" /><xr-mesh wx:if="{{showCubes}}" id="cal-front" geometry="cube" material="native-cube-mat" position="{{cubeFront}}" scale="0.5 0.5 0.5" never-cull /><xr-mesh wx:if="{{showCubes}}" id="cal-back" geometry="cube" material="cal-back-mat" position="{{cubeBack}}" scale="0.5 0.5 0.5" never-cull /><xr-node id="eyewear-mount"><xr-node id="eyewear-normalize"><xr-node id="eyewear-pivot"><xr-gltf wx:if="{{loaded}}" id="eyewear-model" model="eyewear" never-cull /></xr-node></xr-node></xr-node><xr-shadow id="bench-rig" /></xr-node>
+    <xr-node id="camera-target" node-id="camera-target" position="0 0.5 0" />
+    <xr-camera wx:if="{{!bench}}" id="camera" node-id="camera" near="0.01" far="100" background="ar" is-ar-camera />
+    <xr-camera wx:if="{{bench}}" id="camera" node-id="camera" near="0.01" far="100" position="0 0.5 7" target="camera-target" clear-color="0.04 0.07 0.13 1" />
+  </xr-node>
+<xr-light type="ambient" color="1 1 1" intensity="1" /><xr-light type="directional" rotation="180 0 0" color="1 1 1" intensity="3" /></xr-scene>
+

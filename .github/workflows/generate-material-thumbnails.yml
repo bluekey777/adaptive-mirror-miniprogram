@@ -1,0 +1,67 @@
+name: Generate material thumbnails
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install offline renderer
+        run: sudo apt-get update -qq && sudo apt-get install -y blender python3-pil python3-numpy
+      - name: Select original ready GLBs
+        run: |
+          node <<'NODE' > /tmp/material-preview-jobs.json
+          const catalog=require('./miniprogram/packageTryon3d/data/catalog');
+          const cfg=require('./miniprogram/packageTryon3d/data/recommendation-config');
+          const jobs=catalog.ITEMS.filter(x=>x.assetPath&&x.assetPath.endsWith('.glb')&&(x.recommendation?.assetStatus||cfg.ITEM_OVERRIDES[x.id]?.assetStatus)==='ready').map(x=>({id:x.id,assetPath:x.assetPath,rotation:x.normalizationProfile.rotation.map((n,i)=>n+(x.fitProfile.rotationResidual?.[i]||0))}));
+          if(!jobs.length||new Set(jobs.map(x=>x.id)).size!==jobs.length)throw Error('Invalid preview source library');
+          console.log(JSON.stringify(jobs));
+          NODE
+      - name: Decode compressed copies for the offline renderer
+        run: |
+          npm install --prefix /tmp/gltf-preview --no-save @gltf-transform/core@4.2.1 @gltf-transform/extensions@4.2.1 draco3d@1.5.7
+          cat > /tmp/gltf-preview/decode.mjs <<'NODE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import {NodeIO} from '@gltf-transform/core';
+          import {ALL_EXTENSIONS} from '@gltf-transform/extensions';
+          import draco3d from 'draco3d';
+          const io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'draco3d.decoder':await draco3d.createDecoderModule()});
+          const jobs=JSON.parse(fs.readFileSync('/tmp/material-preview-jobs.json'));
+          for(const job of jobs){
+            const source=path.join(process.cwd(),'miniprogram',job.assetPath);
+            const doc=await io.read(source);
+            for(const extension of doc.getRoot().listExtensionsUsed())if(extension.extensionName==='KHR_draco_mesh_compression')extension.dispose();
+            const output='/tmp/gltf-preview/'+job.id+'.glb';
+            await io.write(output,doc);
+            job.decodedPath=output;
+          }
+          fs.writeFileSync('/tmp/material-preview-jobs.json',JSON.stringify(jobs));
+          NODE
+          node /tmp/gltf-preview/decode.mjs
+      - name: Render previews from model geometry and materials
+        run: blender --background --python-exit-code 1 --python tools/generate-material-thumbnails.py -- /tmp/material-preview-jobs.json
+      - name: Commit only preview outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add miniprogram/packageTryon3d/assets/material-thumbnails miniprogram/packageTryon3d/data/material-thumbnails.js docs/material-browse
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate actual model thumbnails for material browsing"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: material-thumbnail-review
+          path: |
+            docs/material-browse
+            miniprogram/packageTryon3d/assets/material-thumbnails

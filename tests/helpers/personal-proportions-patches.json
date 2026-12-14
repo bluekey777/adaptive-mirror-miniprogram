@@ -1,0 +1,122 @@
+{
+  "miniprogram/packageTryon3d/components/verified-eyewear/definition.js": [
+    {
+      "from": "const rotation=require('../../lib/tryon-rotation');",
+      "to": "const rotation=require('../../lib/tryon-rotation');\nconst personal=require('../../lib/personal-fit');"
+    },
+    {
+      "from": " d.properties.showOriginal={type:Boolean,value:false};",
+      "to": " d.properties.personalFit={type:Object,value:personal.clean()};\n d.properties.showOriginal={type:Boolean,value:false};"
+    },
+    {
+      "from": " d.observers['fit,authoring,modelId']",
+      "to": " d.observers['fit,authoring,modelId,personalFit']"
+    },
+    {
+      "from": "this.mount.setData({position:p.anchor,rotation:rotation.mount(this.properties.fit),visible:active});",
+      "to": "this.mount.setData({position:p.anchor,rotation:rotation.mount(this.properties.fit),scale:personal.scale(this.properties.personalFit),visible:active});"
+    }
+  ],
+  "miniprogram/packageTryon3d/components/verified-headwear/definition.js": [
+    {
+      "from": "const rotation=require('../../lib/tryon-rotation');",
+      "to": "const rotation=require('../../lib/tryon-rotation');\nconst personal=require('../../lib/personal-fit');"
+    },
+    {
+      "from": " d.properties.showOriginal={type:Boolean,value:false};",
+      "to": " d.properties.personalFit={type:Object,value:personal.clean()};\n d.properties.showOriginal={type:Boolean,value:false};"
+    },
+    {
+      "from": " d.observers['fit,authoring,modelId']",
+      "to": " d.observers['fit,authoring,modelId,personalFit']"
+    },
+    {
+      "from": "this.mount.setData({position:p.anchor,rotation:rotation.mount(this.properties.fit),visible:active});",
+      "to": "this.mount.setData({position:p.anchor,rotation:rotation.mount(this.properties.fit),scale:personal.scale(this.properties.personalFit),visible:active});"
+    }
+  ],
+  "miniprogram/packageTryon3d/components/verified-pair/definition.js": [
+    {
+      "from": "const hatFit = require('../../lib/native-headwear/fit');",
+      "to": "const hatFit = require('../../lib/native-headwear/fit');\nconst personal = require('../../lib/personal-fit');"
+    },
+    {
+      "from": "  d.properties.showOriginal = { type: Boolean, value: false };",
+      "to": "  d.properties.personalFit = { type: Object, value: personal.clean() };\n  d.properties.eyePersonalFit = { type: Object, value: personal.clean() };\n  d.properties.hatPersonalFit = { type: Object, value: personal.clean() };\n  d.properties.showOriginal = { type: Boolean, value: false };"
+    },
+    {
+      "from": "eyeModelId,hatModelId']",
+      "to": "eyeModelId,hatModelId,eyePersonalFit,hatPersonalFit']"
+    },
+    {
+      "from": "{ fit: this.properties.eyeFit, authoring:",
+      "to": "{ fit: this.properties.eyeFit, personalFit: this.properties.eyePersonalFit, authoring:"
+    },
+    {
+      "from": "{ fit: this.properties.hatFit, authoring:",
+      "to": "{ fit: this.properties.hatFit, personalFit: this.properties.hatPersonalFit, authoring:"
+    }
+  ],
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.js": [
+    {
+      "from": "const { probeData, probeMethods } = require('../../lib/personal-fit-probe-page');",
+      "to": "const { probeData, probeMethods } = require('../../lib/personal-fit-probe-page');\nconst { personalData, personalMethods } = require('../../lib/personal-fit-page');"
+    },
+    {
+      "from": "  data: Object.assign({}, probeData, {",
+      "to": "  data: Object.assign({}, personalData, probeData, {"
+    },
+    {
+      "from": "    this.hatFitStore = headwearSession.createCalibrationStore(wx);",
+      "to": "    this.hatFitStore = headwearSession.createCalibrationStore(wx);\n    this.initPersonalFit(wx);"
+    },
+    {
+      "from": "    this.setData(patch);\n  },\n  useTestFit()",
+      "to": "    this.setData(patch);\n    this.refreshPersonalFit();\n  },\n  useTestFit()"
+    },
+    {
+      "from": "    if (restart && this.visible) return this.start();\n  },\n  category(e)",
+      "to": "    this.refreshPersonalFit();\n    if (restart && this.visible) return this.start();\n  },\n  category(e)"
+    },
+    {
+      "from": "  ...probeMethods\n});",
+      "to": "  ...probeMethods,\n  ...personalMethods\n});"
+    }
+  ],
+  "miniprogram/packageTryon3d/pages/live-ar/live-ar.wxml": [
+    {
+      "from": "<verified-eyewear wx:if=\"{{verifiedEye && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\"/>",
+      "to": "<verified-eyewear wx:if=\"{{verifiedEye && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.eyewear}}\"/>"
+    },
+    {
+      "from": "<verified-eyewear-bench wx:if=\"{{verifiedEye && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\"/>",
+      "to": "<verified-eyewear-bench wx:if=\"{{verifiedEye && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{eyewearSrc}}\" authoring=\"{{eyewearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.eyewear}}\"/>"
+    },
+    {
+      "from": "<verified-headwear wx:if=\"{{verifiedHeadwear && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\"/>",
+      "to": "<verified-headwear wx:if=\"{{verifiedHeadwear && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.headwear}}\"/>"
+    },
+    {
+      "from": "<verified-headwear-bench wx:if=\"{{verifiedHeadwear && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\"/>",
+      "to": "<verified-headwear-bench wx:if=\"{{verifiedHeadwear && inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" fit=\"{{nativeFit}}\" model-id=\"{{selected}}\" model-src=\"{{headwearSrc}}\" authoring=\"{{headwearAuthoring}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bench=\"{{true}}\" bench-rotation=\"{{nativeRotation}}\" bind:status=\"onStatus\" personal-fit=\"{{personalProfiles.headwear}}\"/>"
+    },
+    {
+      "from": "<verified-pair wx:if=\"{{pair && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" eye-src=\"{{pairEyeSrc}}\" hat-src=\"{{pairHatSrc}}\" eye-authoring=\"{{pairEyeAuthoring}}\" hat-authoring=\"{{pairHatAuthoring}}\" eye-fit=\"{{pairEyeFit}}\" hat-fit=\"{{pairHatFit}}\" eye-model-id=\"{{pairEyeId}}\" hat-model-id=\"{{pairHatId}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\"/>",
+      "to": "<verified-pair wx:if=\"{{pair && !inspect}}\" id=\"accessory\" width=\"{{pixelWidth}}\" height=\"{{pixelHeight}}\" style=\"width:{{width}}px;height:{{height}}px\" eye-src=\"{{pairEyeSrc}}\" hat-src=\"{{pairHatSrc}}\" eye-authoring=\"{{pairEyeAuthoring}}\" hat-authoring=\"{{pairHatAuthoring}}\" eye-fit=\"{{pairEyeFit}}\" hat-fit=\"{{pairHatFit}}\" eye-model-id=\"{{pairEyeId}}\" hat-model-id=\"{{pairHatId}}\" show-cubes=\"{{showCubes}}\" mode=\"depth\" show-original=\"{{showOriginal}}\" show-head=\"{{!showOriginal}}\" bind:status=\"onStatus\" eye-personal-fit=\"{{personalProfiles.eyewear}}\" hat-personal-fit=\"{{personalProfiles.headwear}}\"/>"
+    },
+    {
+      "from": "        <button wx:if=\"{{!inspect}}\" class=\"small-button\" bindtap=\"onFitProbeToggle\">",
+      "to": "        <button wx:if=\"{{!inspect && (verifiedEye || verifiedHeadwear || pair)}}\" class=\"small-button\" bindtap=\"togglePersonalFit\">{{personalOpen ? '收起校准' : '个人校准'}}</button>\n        <button wx:if=\"{{!inspect}}\" class=\"small-button\" bindtap=\"onFitProbeToggle\">"
+    },
+    {
+      "from": "    <view wx:if=\"{{fitProbeOpen && !inspect}}\"",
+      "to": "    <view wx:if=\"{{personalOpen && (verifiedEye || verifiedHeadwear || pair)}}\" class=\"panel helper\">\n      <view>个人校准 · {{personalFamilyLabel}}{{personalDirty ? ' · 未保存' : ''}}</view>\n      <view>正面先调宽度、高度，再侧转查看深度。组合试戴时先选择要调的帽子或眼镜。</view>\n      <view class=\"fine-row\" wx:for=\"{{personalRows}}\" wx:key=\"axis\">\n        <text>{{item.label}} {{item.percent}}%</text>\n        <slider style=\"flex:1;min-width:0\" min=\"75\" max=\"125\" step=\"1\" value=\"{{item.percent}}\" data-axis=\"{{item.axis}}\" activeColor=\"#235B9A\" backgroundColor=\"#E1E9F1\" block-size=\"22\" block-color=\"#235B9A\" bindchanging=\"onPersonalDimension\" bindchange=\"onPersonalDimension\" />\n      </view>\n      <button class=\"db-btn\" bindtap=\"savePersonalFit\">保存个人校准</button>\n      <view class=\"foot-nav\"><button class=\"small-button\" bindtap=\"discardPersonalFit\">撤销未保存调整</button><button class=\"small-button\" bindtap=\"resetPersonalFamily\">此类恢复 100%</button></view>\n      <button class=\"text-finish\" bindtap=\"clearPersonalFit\">换人：清空两类个人校准</button>\n      <view>{{personalMessage}}</view>\n      <view>校准保存在本机并用于同类素材。原有大小和精确位置仍可按单件微调。</view>\n    </view>\n    <view wx:if=\"{{fitProbeOpen && !inspect}}\""
+    }
+  ],
+  "miniprogram/packageTryon3d/lib/personal-fit-probe-page.js": [
+    {
+      "from": "this.setData({ fitProbeOpen: !this.data.fitProbeOpen });",
+      "to": "this.setData({ fitProbeOpen: !this.data.fitProbeOpen, personalOpen: false });"
+    }
+  ]
+}

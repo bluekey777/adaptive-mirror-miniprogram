@@ -1,0 +1,25 @@
+{
+  "state": {
+    "task": "Independent XR-Frame native Face pose3d head/proxy/occlusion experiment; preserve formal module and trial. No physical phone. Official face sample puts face.glb at identity under ARTracker. Official gltfOcclusion uses stencil NEVER/REPLACE then NOTEQUAL and is silhouette-only (not depth-aware). Source typings EColorMask.NONE=16, not0. IRenderStates colorWrite supported >=2.31.1; current lib3.17.3. Want colorWrite16 depthTestLEQUAL depthWrite true atqueue10, object queue20 depthTestLEQUAL; ZERO/ONE preserving camera fallback; translucent BLEND queue3000 depthWritefalse. Run deterministic same model static camera engine bench front/back/none, explicitly not camera alignment acceptance. Model officialWXML says external users can directly use; separate redistribution license not located, prefer official remoteURL/noGLB redistribution and preserve urlChecktrue."
+  },
+  "questions": {
+    "occlusion_path": {
+      "type": "choice",
+      "instructions": "Choose least misleading primary verification; distinguish engineering estimator from test evidence.",
+      "criteria": {
+        "native_depth_and_bench": "Native depth-only + real XR engine pixel contrast front/back/off; native camera fitting remains phone pending.",
+        "stencil_only": "Official silhouette stencil used as general geometric occlusion, regardless object depth.",
+        "transparent_only": "Zero alpha material as sufficient proof of depth."
+      }
+    },
+    "license": {
+      "type": "choice",
+      "instructions": "Choose bounded resource treatment without inferring undocumented license.",
+      "criteria": {
+        "remote_reference": "Official sampleURL, no GLB in ZIP, document lawfuldomain requirement and lack of independent redistribution terms.",
+        "bundle_unknown": "Bundle blob and assume repoMIT covers externalmodel."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

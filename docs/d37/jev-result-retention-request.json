@@ -1,0 +1,25 @@
+{
+  "state": {
+    "context": "D37 private prototype; no photos or credentials in this request. Static AI is separate from live AR, default explicit device Mock, patient REST uploads disabled.",
+    "facts": [
+      "Current successful AI result must be deleted before choosing another style. A saved static plan then points to a deleted result, weakening comparison.",
+      "Plan store persists only task/template metadata; result URLs are authenticated, have a one-hour server cache TTL, and are not guaranteed after service/app-session restart.",
+      "User must proactively save a choice; no automatic patient photo persistence is allowed. Explicit task deletion remains available."
+    ],
+    "options": {
+      "keep_saved_only": "Allow starting another style only after the prior successful result was explicitly saved as a plan. Keep its task ID reachable for viewing/deletion; disclose retention/TTL; require fresh submit consent. Unsaved unwanted result still uses explicit delete.",
+      "delete_first": "Keep mandatory deletion of every successful result before a new style. Simple cleanup, but even saved plans immediately lose their result and cannot be reviewed."
+    }
+  },
+  "questions": {
+    "static_comparison": {
+      "type": "choice",
+      "instructions": "Choose the smallest change consistent with useful saved choices, explicit control and private-prototype privacy. Do not assume production identity, patient approval or successful real API tests.",
+      "criteria": {
+        "keep_saved_only": "Preserve explicitly saved result references with bounded lifetime and deletion controls.",
+        "delete_first": "Always delete the previous result, accepting loss of saved static comparison."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

@@ -1,0 +1,20 @@
+{
+  "userSupplied": true,
+  "observations": [
+    {
+      "file": "e1fb450db67a37d13b2979fd824926f6.jpg",
+      "finding": "Far temple appears over eye; front contact and depth occlusion visibly wrong."
+    },
+    {
+      "file": "e064a7befdeaaf4a3f2d4b95776ab4db.jpg",
+      "finding": "Front hat shows crown/forehead contact mismatch; image alone does not identify coordinate convention."
+    },
+    {
+      "file": "e9c034677b387da49faf4d03f3fd2049.jpg",
+      "finding": "Turned pose exposes a large underside opening ahead of head; cannot attribute solely to culling or material."
+    }
+  ],
+  "photoCopiesInDelivery": false,
+  "uploadedToJEV": false,
+  "conclusion": "D37 visual failure verified from screenshots; R1 improvements still require new physical phone acceptance."
+}

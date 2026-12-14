@@ -1,0 +1,17 @@
+{
+  "state": {
+    "facts": "Independent XRFrame Face/pose3d lab only. Phone native simple cube is visible. Native original PBR translucent GLTF head fits. In depth mode head uses custom vertex/fragment effect, color mask NONE, depthWrite true, queue10; cube stock simple queue2000. On phone rear cube stays fully visible despite head visible and readback correct. Fixed camera bench without AR background hides cube correctly. No native phone draw capture. Queue gap / AR background interference and custom effect phone path are hypotheses, not verified causes. No photos, face coordinates or patient data supplied. Preserve blue original PBR mount and all business files. Official stencil silhouette cannot distinguish front/rear."
+  },
+  "questions": {
+    "experiment": {
+      "type": "choice",
+      "instructions": "Choose best bounded next experiment. No assertion phone bug is fixed or root cause known; validation must be phone front/rear/off.",
+      "criteria": {
+        "native_depth_diagnostic": "Use same already-visible original PBR material for depth mode, opaque alpha and NONE color mask with depth writes, queue1990 before normal opaque cube2000; retain custom old shader as comparison. Add diagnostic opaque blue output of SAME depth pass (only color mask changes) to prove draw. Expose actual alpha/render queues. Keep translucent branch byte identical.",
+        "blind_offset": "Move head/cube position or scale until cube hidden.",
+        "stencil_substitute": "Treat silhouette stencil clipping as correct 3D front/back occlusion."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

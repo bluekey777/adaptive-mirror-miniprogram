@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "baselineFileCount": 216,
+  "unchangedFileCount": 213,
+  "allowedChangedRuntimeFiles": [
+    "miniprogram/app.json",
+    "miniprogram/pages/live/live.js",
+    "miniprogram/pages/index/index.js"
+  ],
+  "trialNodeExact": true,
+  "trialHandlerExact": true,
+  "trialRoutes": "D36A exhibit flow unchanged",
+  "newRuntimeEntry": "index.openHat→D37 home; index.openLive/live.open3D→D37 live; index.openPlans→D37 plans with a legacy-plan link; no trial handler/layout changes"
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "route": {
+        "type": "choice",
+        "choice": "one_verified_branch",
+        "confidence": 1.0,
+        "probabilities": {
+          "one_verified_branch": 1.0,
+          "replace_all": 0.0,
+          "cross_package": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 584,
+      "output_tokens": 44
+    }
+  }
+]

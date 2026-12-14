@@ -1,0 +1,21 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "route": {
+        "type": "choice",
+        "choice": "native_cube_ab",
+        "confidence": 1.0,
+        "probabilities": {
+          "native_cube_ab": 1.0,
+          "offset_guess": 0.0,
+          "metadata_only": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 655,
+      "output_tokens": 44
+    }
+  }
+]

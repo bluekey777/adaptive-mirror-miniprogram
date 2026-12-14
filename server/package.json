@@ -1,0 +1,17 @@
+{
+  "name": "scar-mirror-d37-server",
+  "version": "37.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node src/start.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "fastify": "5.12.5",
+    "sharp": "0.35.5"
+  }
+}

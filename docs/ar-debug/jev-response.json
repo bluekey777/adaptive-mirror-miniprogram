@@ -1,0 +1,30 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "occlusion_path": {
+        "type": "choice",
+        "choice": "native_depth_and_bench",
+        "confidence": 0.91,
+        "probabilities": {
+          "native_depth_and_bench": 0.94,
+          "stencil_only": 0.06,
+          "transparent_only": 0.0
+        }
+      },
+      "license": {
+        "type": "choice",
+        "choice": "remote_reference",
+        "confidence": 1.0,
+        "probabilities": {
+          "remote_reference": 1.0,
+          "bundle_unknown": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 680,
+      "output_tokens": 84
+    }
+  }
+]

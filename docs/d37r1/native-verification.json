@@ -1,0 +1,583 @@
+{
+  "status": "PASS",
+  "environment": "DevTools native GLTF; synthetic pose only; phone fit NOT verified",
+  "errors": [],
+  "checks": [
+    {
+      "name": "both-proxies-and-imported-Jeeliz",
+      "value": {
+        "model": "jeeliz-rectangle",
+        "head": true,
+        "face": true,
+        "anchor": {
+          "available": true,
+          "anchorType": "eyewear-bridge",
+          "position": [
+            0,
+            0.89,
+            0.045
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "fittingConfidence": 0.35,
+          "basis": "reference-pose",
+          "uncertainty": "Generic rigid head; no hair/individual skull reconstruction; reference bridge is not a detected VK semantic point."
+        },
+        "normalization": {
+          "scale": 0.0083,
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "occlusion": {
+          "requested": "full",
+          "effective": "full",
+          "fallback": false,
+          "zone": {
+            "minY": -75,
+            "maxY": 130,
+            "centralFrontLimit": 72
+          },
+          "reason": ""
+        },
+        "axes": false
+      }
+    },
+    {
+      "name": "jeeliz-rectangle-front",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "jeeliz-rectangle",
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ],
+        "fitScale": 1,
+        "normalizationScale": 0.0083,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.045
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "jeeliz-rectangle-left",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "jeeliz-rectangle",
+        "yaw": 29.999999636161657,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000106794128,
+          0.07000000029802322,
+          0.07000000106794128
+        ],
+        "fitScale": 1,
+        "normalizationScale": 0.0083,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.045
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "jeeliz-rectangle-right",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "jeeliz-rectangle",
+        "yaw": -29.999999636161657,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000106794128,
+          0.07000000029802322,
+          0.07000000106794128
+        ],
+        "fitScale": 1,
+        "normalizationScale": 0.0083,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.045
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "jeeliz-rectangle-down",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "jeeliz-rectangle",
+        "yaw": 0,
+        "pitch": 14.999999564527634,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000072541053,
+          0.07000000072541053
+        ],
+        "fitScale": 1,
+        "normalizationScale": 0.0083,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.045
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "jeeliz-rectangle-up",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "jeeliz-rectangle",
+        "yaw": 0,
+        "pitch": -14.999999564527634,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000072541053,
+          0.07000000072541053
+        ],
+        "fitScale": 1,
+        "normalizationScale": 0.0083,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.045
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "khronos-metal-front",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "khronos-metal",
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ],
+        "fitScale": 1,
+        "normalizationScale": 13,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.055
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "khronos-metal-left",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "khronos-metal",
+        "yaw": 29.999999636161657,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000106794128,
+          0.07000000029802322,
+          0.07000000106794128
+        ],
+        "fitScale": 1,
+        "normalizationScale": 13,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.055
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "khronos-metal-right",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "khronos-metal",
+        "yaw": -29.999999636161657,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000106794128,
+          0.07000000029802322,
+          0.07000000106794128
+        ],
+        "fitScale": 1,
+        "normalizationScale": 13,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.055
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "khronos-metal-down",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "khronos-metal",
+        "yaw": 0,
+        "pitch": 14.999999564527634,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000072541053,
+          0.07000000072541053
+        ],
+        "fitScale": 1,
+        "normalizationScale": 13,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.055
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "khronos-metal-up",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "khronos-metal",
+        "yaw": 0,
+        "pitch": -14.999999564527634,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000072541053,
+          0.07000000072541053
+        ],
+        "fitScale": 1,
+        "normalizationScale": 13,
+        "anchorType": "eyewear-bridge",
+        "anchor": [
+          0,
+          0.89,
+          0.055
+        ],
+        "fitBasis": "reference-pose",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "fishermans-hat-front",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "fishermans-hat",
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ],
+        "fitScale": 1,
+        "normalizationScale": 8.2,
+        "anchorType": "headwear-cranium",
+        "anchor": [
+          0,
+          1.22,
+          -1.04
+        ],
+        "fitBasis": "generic-cranium-support",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "fishermans-hat-left",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "fishermans-hat",
+        "yaw": 29.999999636161657,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000106794128,
+          0.07000000029802322,
+          0.07000000106794128
+        ],
+        "fitScale": 1,
+        "normalizationScale": 8.2,
+        "anchorType": "headwear-cranium",
+        "anchor": [
+          0,
+          1.22,
+          -1.04
+        ],
+        "fitBasis": "generic-cranium-support",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "fishermans-hat-right",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "fishermans-hat",
+        "yaw": -29.999999636161657,
+        "pitch": 0,
+        "roll": 0,
+        "poseScale": [
+          0.07000000106794128,
+          0.07000000029802322,
+          0.07000000106794128
+        ],
+        "fitScale": 1,
+        "normalizationScale": 8.2,
+        "anchorType": "headwear-cranium",
+        "anchor": [
+          0,
+          1.22,
+          -1.04
+        ],
+        "fitBasis": "generic-cranium-support",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "fishermans-hat-down",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "fishermans-hat",
+        "yaw": 0,
+        "pitch": 14.999999564527634,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000072541053,
+          0.07000000072541053
+        ],
+        "fitScale": 1,
+        "normalizationScale": 8.2,
+        "anchorType": "headwear-cranium",
+        "anchor": [
+          0,
+          1.22,
+          -1.04
+        ],
+        "fitBasis": "generic-cranium-support",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "fishermans-hat-up",
+      "value": {
+        "tracking": "TRACKING",
+        "model": "fishermans-hat",
+        "yaw": 0,
+        "pitch": -14.999999564527634,
+        "roll": 0,
+        "poseScale": [
+          0.07000000029802322,
+          0.07000000072541053,
+          0.07000000072541053
+        ],
+        "fitScale": 1,
+        "normalizationScale": 8.2,
+        "anchorType": "headwear-cranium",
+        "anchor": [
+          0,
+          1.22,
+          -1.04
+        ],
+        "fitBasis": "generic-cranium-support",
+        "fittingConfidence": 0.35,
+        "pointCount": 0,
+        "headProxy": true,
+        "proxyScale": 1,
+        "occlusion": "full",
+        "fallback": false,
+        "axesAvailable": false,
+        "error": "",
+        "frame": null,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "same-pose-occlusion-modes",
+      "value": true
+    },
+    {
+      "name": "stop-restart-unload",
+      "value": true
+    },
+    {
+      "name": "normal-UI-hides-developer-tools",
+      "value": true
+    },
+    {
+      "name": "frozen-trial",
+      "value": true
+    }
+  ]
+}

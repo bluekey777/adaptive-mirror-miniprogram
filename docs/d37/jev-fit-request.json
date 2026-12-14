@@ -1,0 +1,25 @@
+{
+  "state": {
+    "context": "D37 accessory renderer, native head pose matrix, one authorized camera session, imported Jeeliz frame local width239.8 vs Khronos width0.15m and Poly Haven hatwidth0.324m. No user images.",
+    "facts": [
+      "Calibration scales: Jeeliz .0083, Khronos13, hat8.2; current hierarchy face*assetCalibration*user has user translation multiplied by those very different scales.",
+      "UI +/- position controls currently use same numerical step .03 for each style; this yields almost invisible motion for Jeeliz and huge motion for hat.",
+      "User fit is stored per asset. Existing frozen trial never uses the D37 correction code. Instance transforms are allowed, source geometry must remain unchanged."
+    ],
+    "options": {
+      "head_translation": "Apply user x/y residual in canonical head coordinates by adding it to per-asset positionOffset before asset scaling; preserve user rotation and relative size separately. Unit tests prove a given x/y step moves the same head-coordinate distance.",
+      "source_local_steps": "Keep child-local residuals but define a different UI step for every authoring scale and coordinate convention, and persist source-local values."
+    }
+  },
+  "questions": {
+    "residual_semantics": {
+      "type": "choice",
+      "instructions": "Choose the simplest defensible correction semantics for cross-asset manual position UI, given per-asset fit storage. Do not infer wearer fit or metric dimensions from the matrix.",
+      "criteria": {
+        "head_translation": "Head-coordinate translation residuals, separate asset scale and bounded relative fit.",
+        "source_local_steps": "Source-local residuals with independently scaled UI increments per asset."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

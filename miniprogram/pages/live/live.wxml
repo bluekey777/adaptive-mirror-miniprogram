@@ -1,0 +1,67 @@
+<view class="page-shell {{legacyUI ? '' : 'kumo-ui'}} live-shell">
+  <view class="title live-title">实时前摄</view>
+  <view class="subtitle">当前试戴：{{styleName}} · {{styleRegion}}</view>
+  <view class="muted">{{styleNote}}</view>
+  <view class="row backend-row"><view class="status-chip">二维试戴</view><button wx:if="{{selectedId === 'hat-curved-cap' || selectedId === 'hat-light-bucket'}}" class="small-button" bindtap="open3D">三维试戴</button></view>
+  <view class="preview-wrap">
+    <canvas type="webgl" id="liveCanvas" class="preview-canvas {{!active ? 'canvas-idle' : ''}}"></canvas>
+    <view wx:if="{{active && !faceVisible}}" class="face-status">
+      <view class="face-status-main">{{faceStatus}}</view>
+      <view class="face-status-action">回到正面并改善光线</view>
+      <button class="small-button face-status-button" bindtap="openAlbumFallback">改用照片试戴</button>
+    </view>
+  </view>
+
+  <!-- 相机未启动的指引放在正常流里：模拟器实测画布层合成在取景区之上，压在画布上的封面会被盖住 -->
+  <view wx:if="{{!active}}" class="card idle-card">
+    <view class="card-title">{{starting ? '正在启动相机…' : '相机未开启'}}</view>
+    <view class="muted">{{starting ? '可取消启动' : '点按下方按钮后才请求相机授权'}}</view>
+    <button wx:if="{{!starting}}" class="button-primary idle-button" bindtap="startCamera">开启非镜像前摄</button>
+    <button wx:else class="button-secondary idle-button" bindtap="stopCamera">取消启动</button>
+  </view>
+
+  <view class="section-gap row"><view class="card-title">{{catalogAll ? '自主浏览素材' : '本次候选'}}</view><button class="small-button" bindtap="toggleCatalog">{{catalogAll ? '看候选' : '看全部'}}</button></view>
+  <scroll-view scroll-x class="preview-catalog" scroll-into-view="style-{{selectedId}}"><view class="preview-items"><button wx:for="{{previewItems}}" wx:key="id" id="style-{{item.id}}" class="preview-item {{selectedId === item.id ? 'preview-selected' : ''}}" data-id="{{item.id}}" bindtap="changeStyle"><image src="{{item.src}}" mode="aspectFit" /><view>{{item.name}}</view><text>{{selectedId === item.id ? '已选择' : item.categoryLabel}}</text></button></view></scroll-view>
+  <button wx:if="{{active && faceVisible}}" class="button-primary" disabled="{{!materialReady}}" bindtap="savePlan">{{editingPlan ? '更新这份个人计划' : '保存个人计划'}}</button>
+  <button class="button-secondary" bindtap="toggleFine">{{fineOpen ? '收起精细调整' : '精细调整'}}</button>
+  <view wx:if="{{fineOpen}}" class="card adjust-card">
+    <view class="card-title">贴图位置微调</view>
+    <view class="muted">用 −− / ++ 粗调，再用 − / + 微调；也可翻转贴图。</view>
+    <view class="control-row"><text>左右偏移</text><button class="small-button" data-axis="x" data-step="-0.10" bindtap="adjust">−−</button><button class="small-button" data-axis="x" data-step="-0.02" bindtap="adjust">−</button><text class="control-value">{{offsetXLabel}}</text><button class="small-button" data-axis="x" data-step="0.02" bindtap="adjust">+</button><button class="small-button" data-axis="x" data-step="0.10" bindtap="adjust">++</button></view>
+    <view class="control-row"><text>上下偏移</text><button class="small-button" data-axis="y" data-step="-0.25" bindtap="adjust">−−</button><button class="small-button" data-axis="y" data-step="-0.05" bindtap="adjust">−</button><text class="control-value">{{offsetYLabel}}</text><button class="small-button" data-axis="y" data-step="0.05" bindtap="adjust">+</button><button class="small-button" data-axis="y" data-step="0.25" bindtap="adjust">++</button></view>
+    <view class="control-row"><text>整体缩放</text><button class="small-button" data-axis="scale" data-step="-0.20" bindtap="adjust">−−</button><button class="small-button" data-axis="scale" data-step="-0.05" bindtap="adjust">−</button><text class="control-value">{{scaleLabel}}</text><button class="small-button" data-axis="scale" data-step="0.05" bindtap="adjust">+</button><button class="small-button" data-axis="scale" data-step="0.20" bindtap="adjust">++</button></view>
+    <view class="control-row"><text>角度</text><button class="small-button" data-axis="rotation" data-step="-5" bindtap="adjust">−</button><text class="control-value">{{rotationLabel}}</text><button class="small-button" data-axis="rotation" data-step="5" bindtap="adjust">+</button></view>
+    <view class="control-row"><text>贴图左右方向</text><button class="small-button flip-button" bindtap="toggleSpriteFlip">{{spriteFlip ? '左右翻转' : '默认方向'}}</button><text class="control-value muted">点按切换</text></view>
+    <button class="button-secondary reset-button" bindtap="resetAdjust">重置位置</button>
+  </view>
+
+  <view class="row debug-toggle-row">
+    <button class="small-button" bindtap="toggleDebugPanel">{{debugOpen ? '收起开发诊断' : '开发诊断'}}</button>
+    <view class="muted debug-hint">{{debugOpen ? '再次点按收起' : '排查问题时再展开'}}</view>
+  </view>
+  <view wx:if="{{debugOpen}}" class="row status-row">
+    <view class="status-chip">{{cameraStatus}}</view>
+    <view class="status-chip">FPS {{fps}}</view><view class="status-chip">后端 {{rendererBackend}}</view><view class="status-chip">姿态 {{poseCapability}}</view><view class="status-chip">跟踪 {{trackingLabel}} · {{filterLabel}}</view>
+    <view class="status-chip">有效锚点 {{trackPercentLabel}}</view>
+    <view class="status-chip">贴图绘制 {{stickerPercentLabel}}</view>
+    <view class="status-chip">丢失帧 {{lostFrameLabel}}</view>
+    <view class="status-chip">锚点拒绝 {{poseRejectLabel}}</view>
+    <view class="status-chip">{{anchorInfoLabel}}</view>
+    <view class="status-chip">取帧纹理 {{textureFormLabel}}</view>
+    <view class="status-chip">锚点对象 {{anchorRefLabel}}</view>
+    <view wx:if="{{diagnosticCameraOnly}}" class="status-chip diagnose-chip">诊断 仅相机</view>
+    <view class="status-chip">设备 {{deviceLabel}} · 基础库 {{sdkVersion}}</view>
+  </view>
+  <!-- /开发诊断（其后必须保持错误码与构建标记常驻） -->
+  <view wx:if="{{developmentMode && errorCode}}" class="error-code-row">
+    <view class="muted error-code">错误码 {{developmentMode && errorCode}}</view>
+    <button class="small-button" bindtap="copyErrorCode">复制</button>
+  </view>
+  <view wx:if="{{debugOpen}}" class="build-line">构建 {{buildTag}}</view>
+
+  <button wx:if="{{active && faceVisible}}" class="button-secondary compare-button" bindtouchstart="onCompareStart" bindtouchend="onCompareEnd" bindtouchcancel="onCompareEnd">{{showOriginal ? '正在显示原画面…' : '按住看原图'}}</button>
+  <button wx:if="{{active && debugOpen}}" class="button-secondary diagnose-button" bindtap="toggleDiagnosticCameraOnly">{{diagnosticCameraOnly ? '诊断：仅相机（已跳过贴图绘制）' : '诊断：仅相机画面（A/B 对照）'}}</button>
+  <button wx:if="{{active}}" class="button-primary stop-button" bindtap="stopCamera">停止相机</button>
+  <button wx:if="{{cameraDenied || cameraError}}" class="button-secondary" bindtap="openAlbumFallback">从相册选择已有照片</button>
+
+</view>

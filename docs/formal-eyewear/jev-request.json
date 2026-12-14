@@ -1,0 +1,17 @@
+{
+  "state": {
+    "task": "Move one phone-tested native XRFrame/pose3d eyewear renderer into existing formal live page. Keep entire E1/V5 debug sources, trial/exhibit/staticAI/server frozen. Existing live page supports Jeeliz, other glasses and hats through legacy native VK/XR renderer. Cross-subpackage JS require is prohibited; validated factory and original model can be copied into formal subpackage. One active renderer at a time, engine changes unmount old and wait resource preparation. New plans identify verified native renderer via assetRevision; historic Jeeliz plans keep original renderer/configuration. New calibration stored in independent key only after user action; test calibration is opt-in preset, not universal fit. No new assets, patient photos or face traces."
+  },
+  "questions": {
+    "route": {
+      "type": "choice",
+      "instructions": "Select minimal integration that preserves old schemes, camera lifecycle, privacy and testability; no claim untested models inherit phone acceptance.",
+      "criteria": {
+        "one_verified_branch": "Separate native component in formal package, conditional for current Jeeliz only. Legacy component for other models/historic schemes; stop/remount on engine transitions. Save renderer revision in new plans; independent calibration key. Test modes, save/reopen, pause and trial.",
+        "replace_all": "Route all models/hats through new branch without calibration/phone tests.",
+        "cross_package": "Import debug JS across independent subpackages and assume runtime supports it."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "page": "preferences",
+    "baselineSize": [
+      570,
+      1234
+    ],
+    "D37Size": [
+      285,
+      617
+    ]
+  },
+  {
+    "page": "candidates",
+    "baselineSize": [
+      570,
+      1234
+    ],
+    "D37Size": [
+      285,
+      617
+    ]
+  },
+  {
+    "page": "photo",
+    "baselineSize": [
+      570,
+      1234
+    ],
+    "D37Size": [
+      285,
+      617
+    ]
+  }
+]

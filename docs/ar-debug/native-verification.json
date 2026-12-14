@@ -1,0 +1,963 @@
+{
+  "status": "PASS",
+  "environment": "WeChat DevTools3.17.3; native XR fixed-camera bench; real Face tracking/fit/phone FPS NOT verified",
+  "checks": [
+    {
+      "name": "official-head-native-load",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            2.3
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "translucent",
+        "headVisible": true,
+        "objectPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 3000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": false,
+          "colorWrite": 15,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendSrcRGB": 4,
+          "blendDstRGB": 5,
+          "blendSrcAlpha": 1,
+          "blendDstAlpha": 5
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": false
+        },
+        "actualHeadStates": {
+          "colorWrite": 15,
+          "depthWrite": false,
+          "depthTestOn": true,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "stencilComp": 0
+        }
+      }
+    },
+    {
+      "name": "translucent-head",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            2.3
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "translucent",
+        "headVisible": true,
+        "objectPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 3000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": false,
+          "colorWrite": 15,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendSrcRGB": 4,
+          "blendDstRGB": 5,
+          "blendSrcAlpha": 1,
+          "blendDstAlpha": 5
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": false
+        },
+        "actualHeadStates": {
+          "colorWrite": 15,
+          "depthWrite": false,
+          "depthTestOn": true,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "stencilComp": 0
+        }
+      }
+    },
+    {
+      "name": "depth-front",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            2.3
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "depth",
+        "headVisible": true,
+        "objectPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": false
+        },
+        "actualHeadStates": {
+          "colorWrite": 0,
+          "depthWrite": true,
+          "depthTestOn": true,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "stencilComp": 0
+        }
+      }
+    },
+    {
+      "name": "depth-back",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            -1.5
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "depth",
+        "headVisible": true,
+        "objectPosition": [
+          0,
+          0.5,
+          -1.5
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 1990,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendFunc": 0,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": false
+        },
+        "actualHeadStates": {
+          "colorWrite": 0,
+          "depthWrite": true,
+          "depthTestOn": true,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "stencilComp": 0
+        }
+      }
+    },
+    {
+      "name": "off-back",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            -1.5
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": false,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "off",
+        "headVisible": false,
+        "objectPosition": [
+          0,
+          0.5,
+          -1.5
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 10,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": false,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": false
+        },
+        "actualHeadStates": {
+          "colorWrite": 0,
+          "depthWrite": false,
+          "depthTestOn": true,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "stencilComp": 0
+        }
+      }
+    },
+    {
+      "name": "off-front",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            2.3
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": false,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "off",
+        "headVisible": false,
+        "objectPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 10,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": false,
+          "colorWrite": 16,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "blendSrcRGB": 0,
+          "blendDstRGB": 1,
+          "blendSrcAlpha": 0,
+          "blendDstAlpha": 1
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": false
+        },
+        "actualHeadStates": {
+          "colorWrite": 0,
+          "depthWrite": false,
+          "depthTestOn": true,
+          "blendOn": true,
+          "stencilTestOn": false,
+          "stencilComp": 0
+        }
+      }
+    },
+    {
+      "name": "stencil-front",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            2.3
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99594
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "stencil",
+        "headVisible": true,
+        "objectPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 10,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": false,
+          "colorWrite": 16,
+          "blendOn": false,
+          "stencilTestOn": true,
+          "stencilComp": 7,
+          "stencilRef": 1,
+          "stencilReadMask": 1,
+          "stencilWriteMask": 1,
+          "stencilPass": 1,
+          "stencilFail": 2,
+          "stencilZFail": 1
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": true,
+          "stencilComp": 6,
+          "stencilRef": 1,
+          "stencilReadMask": 1,
+          "stencilWriteMask": 0,
+          "stencilPass": 1,
+          "stencilFail": 1,
+          "stencilZFail": 1
+        },
+        "actualHeadStates": {
+          "colorWrite": 0,
+          "depthWrite": false,
+          "depthTestOn": true,
+          "blendOn": false,
+          "stencilTestOn": true,
+          "stencilComp": 7
+        }
+      }
+    },
+    {
+      "name": "stencil-back",
+      "result": {
+        "projection": {
+          "headOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              -0.12372,
+              0.99734
+            ],
+            "inside": true
+          },
+          "headWorldScale": [
+            1,
+            1,
+            1
+          ],
+          "objectWorldPosition": [
+            0,
+            0.5,
+            -1.5
+          ],
+          "objectWorldScale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "objectOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "stockOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "legacyOriginClip": {
+            "available": true,
+            "point": [
+              0,
+              0,
+              0.99785
+            ],
+            "inside": true
+          },
+          "objectVisible": true,
+          "objectRenderer": "native",
+          "headVisible": true,
+          "trackerVisible": null,
+          "trackerWorldScale": null,
+          "cameraNear": 0.009999999776482582,
+          "cameraFar": 100
+        },
+        "materialPath": "official",
+        "bench": true,
+        "headLoaded": true,
+        "meshes": 1,
+        "mode": "stencil",
+        "headVisible": true,
+        "objectPosition": [
+          0,
+          0.5,
+          -1.5
+        ],
+        "headScale": [
+          1,
+          1,
+          1
+        ],
+        "headRenderStates": {
+          "renderQueue": 10,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": false,
+          "colorWrite": 16,
+          "blendOn": false,
+          "stencilTestOn": true,
+          "stencilComp": 7,
+          "stencilRef": 1,
+          "stencilReadMask": 1,
+          "stencilWriteMask": 1,
+          "stencilPass": 1,
+          "stencilFail": 2,
+          "stencilZFail": 1
+        },
+        "objectRenderStates": {
+          "renderQueue": 2000,
+          "cullOn": false,
+          "depthTestOn": true,
+          "depthTestComp": 2,
+          "depthWrite": true,
+          "colorWrite": 15,
+          "blendOn": false,
+          "stencilTestOn": true,
+          "stencilComp": 6,
+          "stencilRef": 1,
+          "stencilReadMask": 1,
+          "stencilWriteMask": 0,
+          "stencilPass": 1,
+          "stencilFail": 1,
+          "stencilZFail": 1
+        },
+        "actualHeadStates": {
+          "colorWrite": 0,
+          "depthWrite": false,
+          "depthTestOn": true,
+          "blendOn": false,
+          "stencilTestOn": true,
+          "stencilComp": 7
+        }
+      }
+    },
+    {
+      "name": "axes-proxy-toggle-depth-reset",
+      "result": {
+        "headVisible": false,
+        "axesVisible": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "restart-detaches-old-scene-and-loads-new",
+      "result": {
+        "newInstance": true,
+        "oldDead": true,
+        "oldSceneReleased": true
+      }
+    },
+    {
+      "name": "frozen-trial-real-click",
+      "result": {
+        "route": "pages/preferences/preferences",
+        "exhibit": true
+      }
+    },
+    {
+      "name": "formal-pages-still-open",
+      "result": true
+    }
+  ],
+  "exceptions": []
+}

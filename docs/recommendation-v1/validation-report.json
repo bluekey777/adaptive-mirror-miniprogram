@@ -1,0 +1,6349 @@
+{
+  "libraryVersion": "material-library-1.1.0",
+  "rules": {
+    "version": "material-library-1.1.0",
+    "weights": {
+      "region": 0.55,
+      "scene": 0.25,
+      "style": 0.2
+    },
+    "regionThreshold": 30,
+    "limit": 4,
+    "maxPerCategory": 2,
+    "regions": [
+      {
+        "id": "forehead",
+        "name": "额头"
+      },
+      {
+        "id": "temple",
+        "name": "太阳穴"
+      },
+      {
+        "id": "eye",
+        "name": "眼周"
+      },
+      {
+        "id": "side",
+        "name": "侧脸"
+      },
+      {
+        "id": "jaw",
+        "name": "下颌"
+      },
+      {
+        "id": "neck",
+        "name": "颈部"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "daily",
+        "name": "日常生活",
+        "icon": "sun"
+      },
+      {
+        "id": "work",
+        "name": "工作通勤",
+        "icon": "bag"
+      },
+      {
+        "id": "social",
+        "name": "朋友聚会",
+        "icon": "people"
+      },
+      {
+        "id": "leisure",
+        "name": "外出休闲",
+        "icon": "cup"
+      }
+    ],
+    "styles": [
+      {
+        "id": "natural",
+        "name": "自然简约"
+      },
+      {
+        "id": "neat",
+        "name": "清爽利落"
+      },
+      {
+        "id": "bold",
+        "name": "柔和优雅"
+      },
+      {
+        "id": "easy",
+        "name": "休闲轻松"
+      }
+    ]
+  },
+  "records": 58,
+  "statusCounts": {
+    "ready": 28,
+    "planned": 29,
+    "in_progress": 1
+  },
+  "readyRoutes": [
+    {
+      "id": "jeeliz-rectangle",
+      "name": "深灰矩形眼镜",
+      "categoryId": "C02",
+      "subtype": "C02-S02",
+      "assetPath": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "jeeliz-haze",
+      "name": "浅灰矩形眼镜",
+      "categoryId": "C02",
+      "subtype": "C02-S02",
+      "assetPath": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "jeeliz-champagne",
+      "name": "香槟金矩形眼镜",
+      "categoryId": "C02",
+      "subtype": "C02-S02",
+      "assetPath": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "jeeliz-amber",
+      "name": "琥珀棕矩形眼镜",
+      "categoryId": "C02",
+      "subtype": "C02-S02",
+      "assetPath": "/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "khronos-metal",
+      "name": "金属墨镜 · 技术样例",
+      "categoryId": "C02",
+      "subtype": "C02-S05",
+      "assetPath": "/packageTryonModels/assets/SunglassesKhronos.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "rose-gold-round",
+      "name": "玫瑰金圆框",
+      "categoryId": "C02",
+      "subtype": "C02-S01",
+      "assetPath": "/packageTryonModels/assets/rose-gold-round.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "charcoal-flat",
+      "name": "深灰扁框",
+      "categoryId": "C02",
+      "subtype": "C02-S02",
+      "assetPath": "/packageTryonModels/assets/charcoal-flat.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "black-bold",
+      "name": "黑色大框",
+      "categoryId": "C02",
+      "subtype": "C02-S04",
+      "assetPath": "/packageTryonModels/assets/black-bold.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "baseball-dark",
+      "name": "深色棒球帽",
+      "categoryId": "C01",
+      "subtype": "C01-S01",
+      "assetPath": "/packageTryonModels/assets/baseball-dark.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "lavender-visor",
+      "name": "淡紫色空顶帽",
+      "categoryId": "C01",
+      "subtype": "C01-S05",
+      "assetPath": "/packageHeadwearA/assets/lavender-visor.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "navy-baseball",
+      "name": "藏蓝棒球帽",
+      "categoryId": "C01",
+      "subtype": "C01-S01",
+      "assetPath": "/packageHeadwearA/assets/navy-baseball.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "straw-navy-bow",
+      "name": "藏蓝蝴蝶结草帽",
+      "categoryId": "C01",
+      "subtype": "C01-S07",
+      "assetPath": "/packageHeadwearA/assets/straw-navy-bow.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "olive-sunhat",
+      "name": "米色宽檐遮阳帽",
+      "categoryId": "C01",
+      "subtype": "C01-S07",
+      "assetPath": "/packageHeadwearA/assets/olive-sunhat.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "gray-pillbox",
+      "name": "藕粉色筒帽",
+      "categoryId": "C01",
+      "subtype": "C01-S08",
+      "assetPath": "/packageHeadwearA/assets/gray-pillbox.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "black-newsboy",
+      "name": "黑色报童帽",
+      "categoryId": "C01",
+      "subtype": "C01-S09",
+      "assetPath": "/packageHeadwearB/assets/black-newsboy.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "khaki-headband",
+      "name": "卡其色发带",
+      "categoryId": "C03",
+      "subtype": "C03-S01",
+      "assetPath": "/packageHeadwearB/assets/khaki-headband.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "blue-headband",
+      "name": "蓝色发带",
+      "categoryId": "C03",
+      "subtype": "C03-S04",
+      "assetPath": "/packageHeadwearB/assets/blue-headband.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "khaki-bucket",
+      "name": "卡其色渔夫帽",
+      "categoryId": "C01",
+      "subtype": "C01-S02",
+      "assetPath": "/packageHeadwearB/assets/khaki-bucket.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "rose-earmuffs",
+      "name": "粉色耳包",
+      "categoryId": "C05",
+      "subtype": "C05-S02",
+      "assetPath": "/packageHeadwearB/assets/rose-earmuffs.glb",
+      "renderMode": "LIVE_AR"
+    },
+    {
+      "id": "side-fringe",
+      "name": "自然侧分发型",
+      "categoryId": "C08",
+      "subtype": "C08-S01",
+      "assetPath": "/assets/fringe-cleaned.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "straight-fringe",
+      "name": "自然齐刘海",
+      "categoryId": "C08",
+      "subtype": "C08-S01",
+      "assetPath": "/assets/straight-fringe.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "short-crop",
+      "name": "柔和侧分局部刘海",
+      "categoryId": "C08",
+      "subtype": "C08-S01",
+      "assetPath": "/assets/local-fringe-d27a.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "short-sidepart",
+      "name": "侧分短发",
+      "categoryId": "C08",
+      "subtype": "C08-S04",
+      "assetPath": "/assets/short-sidepart.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "hair-soft-curtain",
+      "name": "层次八字刘海",
+      "categoryId": "C08",
+      "subtype": "C08-S04",
+      "assetPath": "/assets/hair-soft-curtain.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "hair-french-bob",
+      "name": "法式碎刘海短发",
+      "categoryId": "C08",
+      "subtype": "C08-S04",
+      "assetPath": "/assets/hair-french-bob.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "hair-textured-forward",
+      "name": "蓬松纹理前梳",
+      "categoryId": "C08",
+      "subtype": "C08-S04",
+      "assetPath": "/assets/hair-textured-forward.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "hair-soft-wavy-crop",
+      "name": "自然微卷中短发",
+      "categoryId": "C08",
+      "subtype": "C08-S04",
+      "assetPath": "/assets/hair-soft-wavy-crop.png",
+      "renderMode": "PHOTO_TRYON"
+    },
+    {
+      "id": "hair-layered-fringe",
+      "name": "长碎盖刘海",
+      "categoryId": "C08",
+      "subtype": "C08-S01",
+      "assetPath": "/assets/hair-layered-fringe.png",
+      "renderMode": "PHOTO_TRYON"
+    }
+  ],
+  "singleSelectionCombinations": 96,
+  "emptyCombinations": 32,
+  "diversityViolations": 0,
+  "timings": [
+    {
+      "count": 100,
+      "iterations": 30,
+      "medianMs": 0.219,
+      "p95Ms": 0.758
+    },
+    {
+      "count": 1000,
+      "iterations": 30,
+      "medianMs": 2.451,
+      "p95Ms": 3.518
+    }
+  ],
+  "timingEnvironment": "Node v25.8.0; host benchmark only, not WeChat phone timing",
+  "failures": [],
+  "matrix": [
+    {
+      "region": "forehead",
+      "scene": "daily",
+      "style": "natural",
+      "items": [
+        {
+          "id": "baseball-dark",
+          "score": 89.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "short-crop",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 89.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-bucket",
+          "score": 88.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "daily",
+      "style": "neat",
+      "items": [
+        {
+          "id": "baseball-dark",
+          "score": 92.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 91.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "short-sidepart",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 87.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "daily",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-french-bob",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 88.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 84.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straw-navy-bow",
+          "score": 84,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 70,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 17.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "daily",
+      "style": "easy",
+      "items": [
+        {
+          "id": "baseball-dark",
+          "score": 92.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 89.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-layered-fringe",
+          "score": 88.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-bucket",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "work",
+      "style": "natural",
+      "items": [
+        {
+          "id": "short-crop",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 89.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 80.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "baseball-dark",
+          "score": 78.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 45,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 11.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "work",
+      "style": "neat",
+      "items": [
+        {
+          "id": "straight-fringe",
+          "score": 91.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "short-sidepart",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 83.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "baseball-dark",
+          "score": 81.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 45,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 11.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "work",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-french-bob",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 88.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 80.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "gray-pillbox",
+          "score": 79.25,
+          "details": {
+            "regionFit": 80,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 80
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 44,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "work",
+      "style": "easy",
+      "items": [
+        {
+          "id": "straight-fringe",
+          "score": 89.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-layered-fringe",
+          "score": 88.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 82.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "baseball-dark",
+          "score": 81.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 45,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 11.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "social",
+      "style": "natural",
+      "items": [
+        {
+          "id": "short-crop",
+          "score": 88.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 88.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 80,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 20,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "olive-sunhat",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-bucket",
+          "score": 87.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "social",
+      "style": "neat",
+      "items": [
+        {
+          "id": "straight-fringe",
+          "score": 90.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 80,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 20,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 88.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "short-sidepart",
+          "score": 88.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "baseball-dark",
+          "score": 86.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "social",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-french-bob",
+          "score": 88.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straw-navy-bow",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 87.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 80,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 20,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 85.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "social",
+      "style": "easy",
+      "items": [
+        {
+          "id": "straight-fringe",
+          "score": 88.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 80,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 20,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-newsboy",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "olive-sunhat",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-layered-fringe",
+          "score": 87.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "leisure",
+      "style": "natural",
+      "items": [
+        {
+          "id": "khaki-bucket",
+          "score": 91.25,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 95,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 23.75,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "baseball-dark",
+          "score": 91,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 95,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 23.75,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "short-crop",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 84.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "leisure",
+      "style": "neat",
+      "items": [
+        {
+          "id": "baseball-dark",
+          "score": 94,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 95,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 23.75,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-bucket",
+          "score": 89.25,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 86.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "short-sidepart",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "leisure",
+      "style": "bold",
+      "items": [
+        {
+          "id": "straw-navy-bow",
+          "score": 90.25,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 95,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 23.75,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-bucket",
+          "score": 86.25,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 95,
+            "styleFit": 65,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 23.75,
+              "style": 13
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 83.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 75,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "forehead",
+      "scene": "leisure",
+      "style": "easy",
+      "items": [
+        {
+          "id": "baseball-dark",
+          "score": 94,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 95,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 23.75,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-bucket",
+          "score": 90.25,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 95,
+            "styleFit": 85,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 23.75,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "straight-fringe",
+          "score": 84.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 80,
+            "perRegion": {
+              "forehead": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-layered-fringe",
+          "score": 83.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 90,
+            "perRegion": {
+              "forehead": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "daily",
+      "style": "natural",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 88.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 85,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 61.5,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 90,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 22.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "daily",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 70,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 84,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 63.5,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "daily",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 87,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 82.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 60,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 63.5,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "daily",
+      "style": "easy",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 86.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 85.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 85,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-bold",
+          "score": 63.5,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "work",
+      "style": "natural",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 85,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 83.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 90,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 60.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "work",
+      "style": "neat",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 70,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 84,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 82.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 62.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "work",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 89.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 87,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 77.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 60,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 62.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "work",
+      "style": "easy",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 86.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 85,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 80.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 75,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-bold",
+          "score": 62.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "social",
+      "style": "natural",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 88.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 88.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 83.75,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 80,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 20,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 60.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "social",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 87.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 83.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 70,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 82.75,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 80,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 20,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 62.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "social",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 88.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 85.75,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 82.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 60,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 62.25,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "social",
+      "style": "easy",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 85.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 85.5,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 80,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 20,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 83.75,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 80,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 20,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 63.5,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "leisure",
+      "style": "natural",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 90,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 90,
+            "styleFit": 90,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 22.5,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 80.75,
+          "details": {
+            "regionFit": 80,
+            "sceneFit": 95,
+            "styleFit": 65,
+            "perRegion": {
+              "temple": 80
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 44,
+              "scene": 23.75,
+              "style": 13
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 57.75,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 75,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 18.75,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "leisure",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 89,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 90,
+            "styleFit": 85,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 22.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 83.75,
+          "details": {
+            "regionFit": 80,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 80
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 44,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 79.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 70,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 61.75,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "leisure",
+      "style": "bold",
+      "items": [
+        {
+          "id": "hair-soft-curtain",
+          "score": 84.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 84,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 90,
+            "styleFit": 60,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 22.5,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 82,
+          "details": {
+            "regionFit": 85,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 85
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 46.75000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 61.75,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "temple",
+      "scene": "leisure",
+      "style": "easy",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 87,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 90,
+            "styleFit": 75,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 22.5,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 86.75,
+          "details": {
+            "regionFit": 80,
+            "sceneFit": 95,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 80
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 44,
+              "scene": 23.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 81.75,
+          "details": {
+            "regionFit": 90,
+            "sceneFit": 65,
+            "styleFit": 80,
+            "perRegion": {
+              "temple": 90
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 49.50000000000001,
+              "scene": 16.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 64.75,
+          "details": {
+            "regionFit": 40,
+            "sceneFit": 95,
+            "styleFit": 95,
+            "perRegion": {
+              "temple": 40
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 22,
+              "scene": 23.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "daily",
+      "style": "natural",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 91.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 91.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "daily",
+      "style": "neat",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 93.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "jeeliz-amber",
+          "score": 93.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "daily",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-gold-round",
+          "score": 93.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "jeeliz-amber",
+          "score": 88.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 70,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "daily",
+      "style": "easy",
+      "items": [
+        {
+          "id": "black-bold",
+          "score": 93.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 91.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "work",
+      "style": "natural",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 90.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 90.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "work",
+      "style": "neat",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "jeeliz-amber",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "work",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-gold-round",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "jeeliz-amber",
+          "score": 87.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 70,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "work",
+      "style": "easy",
+      "items": [
+        {
+          "id": "black-bold",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 90.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "social",
+      "style": "natural",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 90.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 90.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "social",
+      "style": "neat",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "jeeliz-amber",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "social",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-gold-round",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 90.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 80,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "social",
+      "style": "easy",
+      "items": [
+        {
+          "id": "khronos-metal",
+          "score": 93.75,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-bold",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "leisure",
+      "style": "natural",
+      "items": [
+        {
+          "id": "charcoal-flat",
+          "score": 88,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 75,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 18.75,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 88,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 75,
+            "styleFit": 85,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 18.75,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "leisure",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khronos-metal",
+          "score": 92,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "charcoal-flat",
+          "score": 90,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 75,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 18.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "leisure",
+      "style": "bold",
+      "items": [
+        {
+          "id": "khronos-metal",
+          "score": 92,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-gold-round",
+          "score": 90,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 75,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 18.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "eye",
+      "scene": "leisure",
+      "style": "easy",
+      "items": [
+        {
+          "id": "khronos-metal",
+          "score": 95,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 95,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 23.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "black-bold",
+          "score": 90,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 75,
+            "styleFit": 95,
+            "perRegion": {
+              "eye": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 18.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "daily",
+      "style": "natural",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 86.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 60,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 15,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 80.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 73.25,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 46.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 75,
+            "styleFit": 55,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 18.75,
+              "style": 11
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "daily",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 79.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-earmuffs",
+          "score": 76.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 60,
+            "styleFit": 45,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 15,
+              "style": 9
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 70.5,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 75,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 18.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 51.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 75,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 18.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "daily",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 82.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 60,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 15,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 74.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 60,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 73.25,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 51.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 75,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 18.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "daily",
+      "style": "easy",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 84.25,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 60,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 15,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 77.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 73.5,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 75,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 18.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 54.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 75,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 18.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "work",
+      "style": "natural",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 77.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 25,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 6.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 75.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 65,
+            "styleFit": 90,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 16.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 73.25,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 41.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 55,
+            "styleFit": 55,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 13.75,
+              "style": 11
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "work",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 74.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 65,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 16.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 68.25,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 85,
+            "styleFit": 70,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 21.25,
+              "style": 14
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 67.5,
+          "details": {
+            "regionFit": 55,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 55
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 30.250000000000004,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 46.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 55,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 13.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "work",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 73.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 25,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 6.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 73.25,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-french-bob",
+          "score": 70.5,
+          "details": {
+            "regionFit": 55,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 55
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 30.250000000000004,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 46.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 55,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 13.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "work",
+      "style": "easy",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 75.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 25,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 6.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 72.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 65,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 16.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 70.25,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 85,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 21.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 49.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 55,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 13.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "social",
+      "style": "natural",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 87.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 80.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 90,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 72,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 50,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 90,
+            "styleFit": 55,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 22.5,
+              "style": 11
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "social",
+      "style": "neat",
+      "items": [
+        {
+          "id": "khaki-headband",
+          "score": 79.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "rose-earmuffs",
+          "score": 77.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 45,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 9
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 68,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 65,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 16.25,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 55,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 90,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 22.5,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "social",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 83.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 74.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 60,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "hair-soft-curtain",
+          "score": 72,
+          "details": {
+            "regionFit": 60,
+            "sceneFit": 80,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 60
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 33,
+              "scene": 20,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 55,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 90,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 22.5,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "social",
+      "style": "easy",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 85.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 65,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 16.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 77.5,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 71,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 65,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 16.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 58,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 90,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 22.5,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "leisure",
+      "style": "natural",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 92.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 81.75,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 90,
+            "styleFit": 90,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 22.5,
+              "style": 18
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 72.5,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 95,
+            "styleFit": 65,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 23.75,
+              "style": 13
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 51.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 95,
+            "styleFit": 55,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 23.75,
+              "style": 11
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "leisure",
+      "style": "neat",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 82.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 45,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 9
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 80.75,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 90,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 22.5,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 75.5,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 56.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "leisure",
+      "style": "bold",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 88.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 75.75,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 90,
+            "styleFit": 60,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 22.5,
+              "style": 12
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 69.5,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 95,
+            "styleFit": 50,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 23.75,
+              "style": 10
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 56.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 95,
+            "styleFit": 80,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 23.75,
+              "style": 16
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "side",
+      "scene": "leisure",
+      "style": "easy",
+      "items": [
+        {
+          "id": "rose-earmuffs",
+          "score": 90.5,
+          "details": {
+            "regionFit": 95,
+            "sceneFit": 85,
+            "styleFit": 85,
+            "perRegion": {
+              "side": 95
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 52.25000000000001,
+              "scene": 21.25,
+              "style": 17
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khaki-headband",
+          "score": 78.75,
+          "details": {
+            "regionFit": 75,
+            "sceneFit": 90,
+            "styleFit": 75,
+            "perRegion": {
+              "side": 75
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 41.25,
+              "scene": 22.5,
+              "style": 15
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "blue-headband",
+          "score": 78.5,
+          "details": {
+            "regionFit": 65,
+            "sceneFit": 95,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 65
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 35.75,
+              "scene": 23.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        },
+        {
+          "id": "khronos-metal",
+          "score": 59.25,
+          "details": {
+            "regionFit": 30,
+            "sceneFit": 95,
+            "styleFit": 95,
+            "perRegion": {
+              "side": 30
+            },
+            "weights": {
+              "region": 0.55,
+              "scene": 0.25,
+              "style": 0.2
+            },
+            "weighted": {
+              "region": 16.5,
+              "scene": 23.75,
+              "style": 19
+            },
+            "regionAggregation": "max-any-selected",
+            "missingDimensions": []
+          }
+        }
+      ]
+    },
+    {
+      "region": "jaw",
+      "scene": "daily",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "daily",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "daily",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "daily",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "work",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "work",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "work",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "work",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "social",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "social",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "social",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "social",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "leisure",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "leisure",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "leisure",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "jaw",
+      "scene": "leisure",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "daily",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "daily",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "daily",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "daily",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "work",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "work",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "work",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "work",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "social",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "social",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "social",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "social",
+      "style": "easy",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "leisure",
+      "style": "natural",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "leisure",
+      "style": "neat",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "leisure",
+      "style": "bold",
+      "items": []
+    },
+    {
+      "region": "neck",
+      "scene": "leisure",
+      "style": "easy",
+      "items": []
+    }
+  ]
+}

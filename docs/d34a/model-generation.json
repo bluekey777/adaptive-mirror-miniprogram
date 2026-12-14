@@ -1,0 +1,18 @@
+[
+  {
+    "file": "miniprogram/packageHat3d/assets/models/baseball-cap-v1.glb",
+    "triangles": 15716,
+    "vertices": 8881,
+    "bytes": 393088,
+    "sha256": "7c5c5f886d1b4e30732ceb6b55415acc5f5b9872ca1dc06bd0b78e1fc4bcdebc",
+    "externalTextures": false
+  },
+  {
+    "file": "miniprogram/packageHat3d/assets/models/face-proxy-v1.glb",
+    "triangles": 2208,
+    "vertices": 1225,
+    "bytes": 54136,
+    "sha256": "e1605ee17d36e06cf70309c372e88bbd395f46adb1ce84c445e69fcc4fc4cff5",
+    "externalTextures": false
+  }
+]

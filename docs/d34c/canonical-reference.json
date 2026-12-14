@@ -1,0 +1,22 @@
+{
+  "source": "https://mmbizwxaminiprogram-1258344707.cos.ap-guangzhou.myqcloud.com/xr-frame/demo/face.glb",
+  "linkedBy": "official miniprogram-demo 0fe5c7df8e90582dd0b89e283df7fe32e04413f9 face-detect-3d-glasses.js",
+  "sha256": "e09aec67495c5565621b6bf657798e8f468c39f204cf95582d31f22567314e0d",
+  "downloadedForBoundsInspectionOnly": true,
+  "assetNotRedistributed": true,
+  "bounds": {
+    "min": [
+      -1.004372000694275,
+      -0.8481219410896301,
+      -1.016646146774292
+    ],
+    "max": [
+      1.004372000694275,
+      1.8905160427093506,
+      1.4830290079116821
+    ]
+  },
+  "localFrontAxis": "+Z",
+  "localUpAxis": "+Y",
+  "originNearNose": true
+}

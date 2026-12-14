@@ -1,0 +1,17 @@
+{
+  "state": {
+    "facts": "Independent XRFrame Face lab. V4 phone rear cube disappears with native PBR depth1990, off restores cube. But opaque blue proxy remains visible although color probe false and NONE mask readback0. Thus depth-only acceptance failed; GPU color state behavior cause not known. Verified source bug: object material readback is emitted during applySettings only, but tracking-active transition updates actual object without fresh material report, leaving stale queue10/no-op display. Native head PBR and geometry fit must stay unchanged. Native PBR depth mask alone failed on phone. Existing ZERO/ONE RGB+alpha blend can preserve destination color even if color mask is ignored. Cube must pass front/rear/off controls; no hidden cube by code. No photos, coordinates or personal data in this API."
+  },
+  "questions": {
+    "experiment": {
+      "type": "choice",
+      "instructions": "Pick bounded next experiment, distinguish mitigation from proven root cause. Do not suggest repeated coordinate shifts or stencil as complete geometry.",
+      "criteria": {
+        "blend_guard_and_live_readback": "Keep native PBR and queue1990. Enable explicit additive blend ZERO source/ONE destination RGBA during depth-only mode, keep opaque shader alpha and depth writes. Add synthetic color mask failure test to prove destination color preservation independent of mask. Probe uses visible overwrite blend without changing depth/pose. Refresh material readback per sampled tick and copy-time directly from component. Phone must confirm.",
+        "alpha_zero_only": "Set head alpha0 and assume depth works.",
+        "accept_v4": "Declare success from disappeared cube despite visible blue proxy and stale logs."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

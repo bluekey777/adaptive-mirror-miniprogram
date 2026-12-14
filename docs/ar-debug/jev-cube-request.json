@@ -1,0 +1,17 @@
+{
+  "state": {
+    "task": "Independent native XRFrame Face/pose3d lab only. Phone V2 now shows original blue head with good coarse fit (user screenshots); ARReady/FaceTracker/model loaded. Orange debug cube still invisible even head occlusionoff/frontpreset. Head was changed from dynamic XRShadow customshader to declarative originalPBR+neverCull; cube still dynamic Mesh under XRShadow with custom unlit shader, queue20, no neverCull. Official face3d sample uses declarative XRMesh under same ARTracker, simple/PBR builtin. Docs say XRShadow inheritsTransform, cannot assert it inherently breaks inheritance. No phone world/clip diagnostic for cube yet; asked user for existing diagnostics. Potential causes include culling, native AR shader/render-order, clip plane/position. Cannot change proven head fit or business/trial/server; no photos to this API."
+  },
+  "questions": {
+    "route": {
+      "type": "choice",
+      "instructions": "Choose next bounded engineering experiment, not a claimed definitive cause. Keep original branch as comparison, add objectworld/clip/visibility/readback diagnostics, no manualfacepose override or arbitrary fit edits.",
+      "criteria": {
+        "native_cube_ab": "Default declarative stock Mesh/simple, normal opaquequeue2000, documented neverCull. Same verified head parent; retain legacy cube queue20 as optional comparison. Keep coordinates explicit and report clip status; phone must confirm.",
+        "offset_guess": "Change cube/face coordinate offsets and scale until presumed visible, no projectiondiagnostics.",
+        "metadata_only": "No codechange, assume modelLoaded means cube visible and declare occlusion works."
+      }
+    }
+  },
+  "model": "jev-latest"
+}

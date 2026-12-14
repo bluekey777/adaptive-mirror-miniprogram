@@ -1,0 +1,14 @@
+{
+  "source": "Original geometric icon drawings in tools/build-ui-icons.py; no downloaded artwork",
+  "license": "Project use authorized by user; original authored code/artwork",
+  "viewBox": [
+    24,
+    24
+  ],
+  "stroke": 1.6,
+  "png": [
+    96,
+    96
+  ],
+  "runtime": "bundled PNG; no network dependency"
+}

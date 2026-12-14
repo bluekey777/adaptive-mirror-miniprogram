@@ -1,0 +1,18 @@
+.preview-wrap { margin-top:24rpx;border-radius:24rpx;overflow:hidden;background:var(--nav); }
+.status-text {margin:20rpx 0;color:var(--ink-2);font-size:26rpx;}
+.control-row {display:flex;gap:16rpx;align-items:center;margin:20rpx 0;justify-content:space-between;}
+.control-row text:first-child {min-width:100rpx;}
+.debug-toggle {margin-top:24rpx;}
+.button-secondary,.button-primary {margin-top:16rpx;}
+.quick-guide {margin:20rpx 0;padding:20rpx 24rpx;background:var(--surface);border:1rpx solid var(--line);border-radius:20rpx;}
+.guide-step {display:flex;align-items:center;gap:18rpx;margin:10rpx 0;font-size:28rpx;}
+.guide-step>text {width:40rpx;height:40rpx;border-radius:50%;background:var(--nav);color:white;text-align:center;line-height:40rpx;}
+.guide-step .muted {font-size:23rpx;}
+.model-tabs {display:grid;grid-template-columns:1fr 1fr;gap:20rpx;margin:20rpx 0;}
+.model-tab {background:white;border:2rpx solid var(--line);border-radius:20rpx;padding:14rpx;line-height:1.4;font-size:28rpx;}
+.model-tab image {width:150rpx;height:92rpx;display:block;margin:0 auto 10rpx;}
+.model-selected {border-color:var(--nav);background:var(--warm-2);color:var(--nav);}
+.choice-card {padding:22rpx;background:var(--surface);border-radius:20rpx;margin:18rpx 0;}
+.choice-line {font-size:26rpx;margin:16rpx 0;color:var(--text);}
+.choice-note {font-size:26rpx;background:white;border:1rpx solid var(--line);padding:20rpx;border-radius:12rpx;height:44rpx;}
+.inline-button {display:inline;font-size:24rpx;margin-left:14rpx;padding:0;}

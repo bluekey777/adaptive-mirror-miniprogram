@@ -1,0 +1,30 @@
+name: Verify project and accessory import
+on:
+  push:
+    branches: ['main']
+  pull_request:
+    branches: ['main']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm ci --prefix server
+      - run: npm test --prefix server
+      - run: npm run check
+      - run: npm run recommendation:report
+      - run: npm run recommendation:v2-report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recommendation-validation
+          path: |
+            docs/recommendation-v1/validation-report.json
+            docs/recommendation-v2/validation-report.json

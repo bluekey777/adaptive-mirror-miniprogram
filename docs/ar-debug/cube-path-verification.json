@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "scope": "Native engine bench comparison only; phone still pending",
+  "checks": [
+    {
+      "renderer": "native",
+      "actualQueue": 2000,
+      "stockVisible": true,
+      "legacyVisible": false,
+      "stockColorWrite": 15,
+      "projection": {
+        "headOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            -0.12372,
+            0.99734
+          ],
+          "inside": true
+        },
+        "headWorldScale": [
+          1,
+          1,
+          1
+        ],
+        "objectWorldPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "objectWorldScale": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "objectOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "stockOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "legacyOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "objectVisible": true,
+        "objectRenderer": "native",
+        "headVisible": false,
+        "trackerVisible": null,
+        "trackerWorldScale": null,
+        "cameraNear": 0.009999999776482582,
+        "cameraFar": 100
+      }
+    },
+    {
+      "renderer": "legacy",
+      "actualQueue": 20,
+      "stockVisible": false,
+      "legacyVisible": true,
+      "stockColorWrite": 0,
+      "projection": {
+        "headOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            -0.12372,
+            0.99734
+          ],
+          "inside": true
+        },
+        "headWorldScale": [
+          1,
+          1,
+          1
+        ],
+        "objectWorldPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "objectWorldScale": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "objectOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "stockOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "legacyOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "objectVisible": true,
+        "objectRenderer": "legacy",
+        "headVisible": false,
+        "trackerVisible": null,
+        "trackerWorldScale": null,
+        "cameraNear": 0.009999999776482582,
+        "cameraFar": 100
+      }
+    },
+    {
+      "renderer": "native",
+      "actualQueue": 2000,
+      "stockVisible": true,
+      "legacyVisible": false,
+      "stockColorWrite": 15,
+      "projection": {
+        "headOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            -0.12372,
+            0.99734
+          ],
+          "inside": true
+        },
+        "headWorldScale": [
+          1,
+          1,
+          1
+        ],
+        "objectWorldPosition": [
+          0,
+          0.5,
+          2.3
+        ],
+        "objectWorldScale": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "objectOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "stockOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "legacyOriginClip": {
+          "available": true,
+          "point": [
+            0,
+            0,
+            0.99594
+          ],
+          "inside": true
+        },
+        "objectVisible": true,
+        "objectRenderer": "native",
+        "headVisible": false,
+        "trackerVisible": null,
+        "trackerWorldScale": null,
+        "cameraNear": 0.009999999776482582,
+        "cameraFar": 100
+      }
+    }
+  ]
+}

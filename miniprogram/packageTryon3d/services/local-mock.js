@@ -1,0 +1,10 @@
+// Explicit device-local mock. Never uses camera data or simulates a personalized AI result.
+const missing=()=>{const e=Error('本次模拟会话已结束，请重新生成');e.code='JOB_NOT_FOUND';return e}
+const RESULT='/packageTryon3d/assets/mock-result.jpg'
+function createMock(clock=()=>Date.now()){
+ const tasks=new Map(),keys=new Map();
+ const catalog=[{id:'mock-bangs',name:'刘海流程演示',kind:'bangs',provider:'mock'},{id:'mock-hairstyle',name:'完整发型流程演示',kind:'hairstyle',provider:'mock'}];
+ const status=j=>{if(!['deleted','deleting'].includes(j.state)){const dt=clock()-j.createdAt;j.state=j.simulation==='timeout'?(dt>15000?'failed':'processing'):dt<400?'uploading':dt<1100?'queued':dt<2200?'processing':j.simulation==='failure'?'failed':'succeeded';j.error=j.simulation==='timeout'&&dt>15000?'MOCK_TIMEOUT':j.state==='failed'?'MOCK_FAILURE':null}return {...j,mock:true,provider:'mock',hasResult:j.state==='succeeded',resultUrl:j.state==='succeeded'?RESULT:null,notice:'本机流程模拟；固定合成示例，不是根据当前照片生成。照片没有上传。'}}
+ return {async catalog(){return {items:catalog,provider:'mock',patientUploadEnabled:false}},async create(body,key){if(!body.consent?.upload||!body.consent?.aiPreview)throw Error('请先阅读并确认预览说明');if(!catalog.some(x=>x.id===body.templateId&&x.kind===body.kind))throw Error('模板无效');const fingerprint=JSON.stringify(body);if(keys.has(key)){const old=keys.get(key);if(old.fingerprint!==fingerprint)throw Error('重复请求编号对应不同内容');return status(tasks.get(old.id))}const id='mock-'+clock()+'-'+Math.random().toString(36).slice(2,8),j={id,kind:body.kind,templateId:body.templateId,createdAt:clock(),state:'created',simulation:body.simulation||'success',deletion:null};tasks.set(id,j);keys.set(key,{id,fingerprint});return {...j,mock:true,hasResult:false}},async get(id){if(!tasks.has(id))throw missing();return status(tasks.get(id))},async result(id){if(!tasks.has(id))throw missing();const j=status(tasks.get(id));if(j.state!=='succeeded')throw Error('结果不可用');return RESULT},async remove(id){const j=tasks.get(id);if(!j)throw missing();j.state='deleted';j.deletion={requested:true,confirmed:true,meaning:'本机模拟任务已删除，未向第三方上传'};return status(j)}}
+}
+module.exports={createMock}

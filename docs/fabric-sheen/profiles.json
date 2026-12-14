@@ -1,0 +1,40 @@
+{
+  "extension": "KHR_materials_sheen",
+  "required": false,
+  "minBaseLib": "2.32.1",
+  "items": {
+    "rose-earmuffs": {
+      "asset": "miniprogram/packageHeadwearB/assets/rose-earmuffs.glb",
+      "fabric": "plush fleece ear cups",
+      "sheenColorFactor": [
+        0.84,
+        0.69,
+        0.66
+      ],
+      "sheenRoughnessFactor": 0.65,
+      "binChunkSha256": "96b23d9d5d4894f86ee45e62fbbb35d5aeecdb93772decd4198e8b9d3747d230"
+    },
+    "khaki-headband": {
+      "asset": "miniprogram/packageHeadwearB/assets/khaki-headband.glb",
+      "fabric": "cotton knit band",
+      "sheenColorFactor": [
+        0.78,
+        0.7,
+        0.62
+      ],
+      "sheenRoughnessFactor": 0.5,
+      "binChunkSha256": "d8f40aeebfc2691f9869c5f24a21d4de3fb7bfcc84aa9daa9faf795ce0d5234d"
+    },
+    "blue-headband": {
+      "asset": "miniprogram/packageHeadwearB/assets/blue-headband.glb",
+      "fabric": "cotton knit band",
+      "sheenColorFactor": [
+        0.55,
+        0.61,
+        0.72
+      ],
+      "sheenRoughnessFactor": 0.5,
+      "binChunkSha256": "731c4bdd709ce96330f1c2aadfffa4d2049326b13df1af94d4beff683805a652"
+    }
+  }
+}

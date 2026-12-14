@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "AR 头部与遮挡实验",
+  "usingComponents": {
+    "head-lab": "../../components/head-lab/index",
+    "bench-lab": "../../components/bench-lab/index"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "独立眼镜试戴实验",
+  "usingComponents": {
+    "head-lab": "../../components/eyewear-lab/index",
+    "bench-lab": "../../components/eyewear-bench/index"
+  }
+}

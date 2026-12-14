@@ -1,0 +1,14 @@
+{
+  "name": "Jeeliz glassesVTO existing full head occluder",
+  "author": "Jeeliz repository; individual mesh author not separately identified",
+  "sourceURL": "https://github.com/jeeliz/jeelizFaceFilter/blob/6f2695120b992511fd6cb1fd80c600bb957cd08c/demos/threejs/glassesVTO/models3D/face.json",
+  "commit": "6f2695120b992511fd6cb1fd80c600bb957cd08c",
+  "gitBlob": "7df5149afd89e679afd304a428c385bb55a426b0",
+  "gitBlobVerified": true,
+  "license": "Apache-2.0, repository README explicitly includes demos",
+  "rawSourceSHA256": "8a4bd49f33d15c246e76286ac04f9f0b3d8473375be2599e2719003481c81d70",
+  "runtimePath": "miniprogram/packageTryonModels/assets/jeeliz-head-occluder.glb",
+  "sourceGeometryUnmodified": true,
+  "scope": "full skull/temples/ears/neck; runtime depth clipping excludes neck and guards front",
+  "phoneVerified": false
+}

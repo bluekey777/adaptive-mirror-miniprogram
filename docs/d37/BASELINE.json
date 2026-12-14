@@ -1,0 +1,6 @@
+{
+  "input": "自适造型镜_D36A_D35A基准_Kumo蓝色UI版.zip",
+  "sha256": "fddd4ba2a4ae4e038d34f5dead7fe7fdac0690a5983a1f6b6242848859f7de72",
+  "trialRoute": "/pages/preferences/preferences?exhibit=1",
+  "trialNode": "<button id=\"trialStart\" class=\"trial-button\" bindtap=\"startTrial\">试用</button>"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "comparedBusinessAndConfigFiles": 285,
+  "changedExistingFiles": [
+    "miniprogram/app.json"
+  ],
+  "trialButtonWxml": "<button id=\"trialStart\" class=\"trial-button\" bindtap=\"startTrial\">试用</button>",
+  "trialRoute": "/pages/preferences/preferences?exhibit=1",
+  "trialEntryJsUnchanged": true,
+  "allExistingImagesUnchanged": true,
+  "allExistingServerFilesUnchanged": true,
+  "formalArUnchanged": true,
+  "staticAiUnchanged": true,
+  "projectConfigUnchanged": true,
+  "newRoutingOnly": {
+    "root": "packageArDebug",
+    "pages": [
+      "pages/experiment/experiment"
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "baseZip": "自适造型镜_D37R1_头部代理与真实佩戴修复版.zip",
+  "project": {
+    "description": "D37R1 independent head proxy, accessory anchors and frozen trial",
+    "miniprogramRoot": "miniprogram/",
+    "compileType": "miniprogram",
+    "appid": "touristappid",
+    "projectname": "scar-mirror-d37r1",
+    "libVersion": "3.17.3",
+    "setting": {
+      "urlCheck": true,
+      "es6": true,
+      "enhance": true,
+      "postcss": true,
+      "minified": true,
+      "newFeature": true,
+      "coverView": true,
+      "autoAudits": false,
+      "checkInvalidKey": true,
+      "compileHotReLoad": false,
+      "useMultiFrameRuntime": true
+    },
+    "condition": {},
+    "packOptions": {
+      "ignore": [
+        {
+          "type": "suffix",
+          "value": ".svg"
+        },
+        {
+          "type": "file",
+          "value": "assets/square-glasses.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/glasses-thin-round.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/glasses-gray-square.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/glasses-amber-clear.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/glasses-dark-sunglasses.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/users-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/plus-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/arrow-up-right-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/house-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/split-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/briefcase-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/shield-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/info-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/move-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/layers-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/chevron-right-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/check-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/camera-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/calendar-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/sliders-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/ui-icons/image-white.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/tied-d29a-person-mask.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/tied-d29a-face-mask.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/tied-d29a-earRight-mask.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/tied-d29a-earLeft-mask.png"
+        },
+        {
+          "type": "file",
+          "value": "assets/tied-d29a-neck-mask.png"
+        },
+        {
+          "type": "folder",
+          "value": "packageHat3d"
+        }
+      ]
+    }
+  },
+  "app": {
+    "pages": [
+      "pages/index/index",
+      "pages/live/live",
+      "pages/photo/photo",
+      "pages/concern/concern",
+      "pages/preferences/preferences",
+      "pages/recommendations/recommendations",
+      "pages/plans/plans"
+    ],
+    "window": {
+      "navigationBarTitleText": "自适·造型镜",
+      "navigationBarBackgroundColor": "#FAF9F6",
+      "navigationBarTextStyle": "black",
+      "backgroundColor": "#FAF9F6"
+    },
+    "pageOrientation": "portrait",
+    "permission": {
+      "scope.camera": {
+        "desc": "仅用于本机实时预览与单人脸贴图；不录制或上传画面。"
+      }
+    },
+    "style": "v2",
+    "sitemapLocation": "sitemap.json",
+    "subPackages": [
+      {
+        "root": "packageTryon3d",
+        "pages": [
+          "pages/home/home",
+          "pages/live-ar/live-ar",
+          "pages/ai-photo/ai-photo",
+          "pages/plans/plans"
+        ]
+      },
+      {
+        "name": "packageTryonModels",
+        "root": "packageTryonModels",
+        "pages": [
+          "pages/ready/ready"
+        ]
+      },
+      {
+        "name": "packageTryonTextures",
+        "root": "packageTryonTextures",
+        "pages": [
+          "pages/ready/ready"
+        ]
+      },
+      {
+        "root": "packageArDebug",
+        "pages": [
+          "pages/experiment/experiment"
+        ]
+      }
+    ],
+    "lazyCodeLoading": "requiredComponents"
+  },
+  "existingSourceFiles": 643,
+  "XRComponents": [
+    "miniprogram/packageArDebug/components/head-lab/index.json",
+    "miniprogram/packageArDebug/components/bench-lab/index.json",
+    "miniprogram/packageHat3d/components/hat-tryon-3d/index.json",
+    "miniprogram/packageTryon3d/components/accessory-ar-renderer/index.json"
+  ],
+  "GLBFiles": [
+    {
+      "file": "miniprogram/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "bytes": 127360,
+      "meshes": 2,
+      "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/jeeliz-head-occluder.glb",
+      "bytes": 220292,
+      "meshes": 1,
+      "sha256": "90a09523209f45615c08e46b9a0ec6c7fab08f7b3af86fff35cc1f376a9bfe1a"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/mediapipe-canonical-face.glb",
+      "bytes": 87436,
+      "meshes": 1,
+      "sha256": "4f3768a7b4230be69eef16b4f6317ab4b140438581dcb7a8d8693e9e221ce135"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/SunglassesKhronos.glb",
+      "bytes": 371188,
+      "meshes": 8,
+      "sha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/face-proxy-v1.glb",
+      "bytes": 54136,
+      "meshes": 1,
+      "sha256": "e1605ee17d36e06cf70309c372e88bbd395f46adb1ce84c445e69fcc4fc4cff5"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/bucket-hat-v1.glb",
+      "bytes": 338032,
+      "meshes": 10,
+      "sha256": "145f75ad8a62447894dd740dd31d323e57f78b159c6428c05737edc5d5b026d0"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/baseball-cap-v1.glb",
+      "bytes": 393088,
+      "meshes": 16,
+      "sha256": "7c5c5f886d1b4e30732ceb6b55415acc5f5b9872ca1dc06bd0b78e1fc4bcdebc"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/face-proxy-canonical-v2.glb",
+      "bytes": 54168,
+      "meshes": 1,
+      "sha256": "338c19383c444f63b1d96074281fdab21c65ccad6532972d103657eeaca38ec5"
+    }
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node tools/check_project.js"
+  },
+  "serverScripts": {
+    "start": "node src/start.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

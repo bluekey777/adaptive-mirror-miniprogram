@@ -1,0 +1,38 @@
+[
+  {
+    "page": "preferences",
+    "shape": [
+      1234,
+      570,
+      3
+    ],
+    "excludedTopPixels": 70,
+    "changedPixelsAboveTolerance3": 0,
+    "maxChannelDelta": 2,
+    "meanChannelDelta": 3.7177709451176625e-05
+  },
+  {
+    "page": "candidates",
+    "shape": [
+      1234,
+      570,
+      3
+    ],
+    "excludedTopPixels": 70,
+    "changedPixelsAboveTolerance3": 0,
+    "maxChannelDelta": 2,
+    "meanChannelDelta": 1.7081650288378448e-05
+  },
+  {
+    "page": "photo",
+    "shape": [
+      1234,
+      570,
+      3
+    ],
+    "excludedTopPixels": 70,
+    "changedPixelsAboveTolerance3": 0,
+    "maxChannelDelta": 1,
+    "meanChannelDelta": 6.5312192279094066e-06
+  }
+]

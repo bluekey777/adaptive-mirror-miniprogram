@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "model": "fishermans-hat",
+  "anchor": [
+    0,
+    1.22,
+    -1.04
+  ],
+  "head": true,
+  "cacheKeys": [
+    "face-eyewear-false--75-130-72",
+    "full-eyewear-false--75-130-72",
+    "face-headwear-false-35-130-32",
+    "full-headwear-false-35-130-32"
+  ],
+  "headwearZone": {
+    "minY": 35,
+    "maxY": 130,
+    "centralFrontLimit": 32
+  },
+  "axesAbsent": true,
+  "source": "native final compiled runtime"
+}

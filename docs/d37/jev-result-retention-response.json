@@ -1,0 +1,20 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "static_comparison": {
+        "type": "choice",
+        "choice": "keep_saved_only",
+        "confidence": 1.0,
+        "probabilities": {
+          "delete_first": 0.0,
+          "keep_saved_only": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 591,
+      "output_tokens": 39
+    }
+  }
+]

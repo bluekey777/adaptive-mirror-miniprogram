@@ -1,0 +1,44 @@
+{
+  "state": {
+    "project": "D37 native WeChat appearance try-on. Frozen legacy trial and data. No procedural model creation, mesh reduction or unauthorized assets. No photos sent in this request.",
+    "facts": [
+      "D36A main source about 2.093MB close to 2MiB conservative limit; existing old hats are rejected, must not be reachable formally.",
+      "Existing tested VK -> row-to-column face pose -> XR pipeline, transparent depth-only proxy and filtering can be reused without changing legacy modules.",
+      "Poly Haven fishermans_hat is CC0, existing 10,304 triangles, authored 1k glTF: bin276KB + diffuse458KB + normal831KB + ARM772KB, about2.34MB. No re-meshing allowed.",
+      "D37 needs a distinct backend: mock by default; PerfectCorp real static API must remain consent/license gated, no confirmed vendor key in task.",
+      "No verified Mini Program hair segmentation adapter. Browser MediaPipe compatibility and mobile performance unknown."
+    ],
+    "options": {
+      "native_isolated": "Native XR subpackage, lazy one-at-a-time model load, shared session, original source-hash assets. Split texture files into an independent preloaded subpackage if package limit requires. No mesh edits.",
+      "web_migration": "Put mature browser try-on and HairSegmenter behind a WebView and try to replace native VK. Camera, domain, browser APIs and licensing still require validation; trial excluded.",
+      "native_progressive": "Deliver native core and server, expose hair color/headband catalog slots unavailable until compatible legal assets and inference are verified; no fake demo asserted as live feature."
+    }
+  },
+  "model": "jev-latest",
+  "questions": {
+    "core_route": {
+      "type": "choice",
+      "instructions": "Select the defensible core architecture given the known constraints and existing working native pipeline; this is a planning estimate, not a hardware quality certification.",
+      "criteria": {
+        "native_isolated": "Native isolated XR/resource subpackages, source-hash assets, shared VK session, lazy switching.",
+        "web_migration": "First migrate the new experience to WebView using browser frameworks."
+      }
+    },
+    "segmentation_scope": {
+      "type": "choice",
+      "instructions": "With no verified native segmentation runtime, choose the next bounded action; no option may invent completed segmentation or violate material prohibition.",
+      "criteria": {
+        "prove_adapter_first": "Attempt a separate native inference compatibility probe; enable real hair color only after real model output/latency evidence, keep truthful unavailable mode meanwhile.",
+        "integrate_browser_first": "Prioritize packaging browser MediaPipe and full WebView camera compatibility now before core AR/server completion."
+      }
+    },
+    "mock_contract": {
+      "type": "choice",
+      "instructions": "Select an honest mock result contract: neither option calls the vendor or returns original input as generated; model probabilities do not prove patient outcomes.",
+      "criteria": {
+        "labelled_fixture": "End-to-end job states and a fixed clearly labelled inherited synthetic demo result, with explicit statement that it is not personalized generation.",
+        "failure_only": "Only mock failures until a real vendor key is available, omit successful result/save/delete workflow."
+      }
+    }
+  }
+}

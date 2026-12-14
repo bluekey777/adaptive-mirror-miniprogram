@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "environment": "WeChat DevTools simulator; synthetic inspection poses; NOT physical phone",
+  "sdk": "miniprogram-automator@0.12.1",
+  "exceptions": [],
+  "checks": [
+    {
+      "name": "new-home",
+      "value": true
+    },
+    {
+      "name": "Jeeliz-native-load",
+      "value": {
+        "model": "jeeliz-rectangle",
+        "meshes": 2
+      }
+    },
+    {
+      "name": "switch-fishermans-hat",
+      "value": {
+        "sourceModel": "fishermans-hat",
+        "syntheticYaw": 30,
+        "syntheticPitch": 15
+      }
+    },
+    {
+      "name": "switch-khronos-metal",
+      "value": {
+        "sourceModel": "khronos-metal",
+        "syntheticYaw": 30,
+        "syntheticPitch": 15
+      }
+    },
+    {
+      "name": "switch-jeeliz-rectangle",
+      "value": {
+        "sourceModel": "jeeliz-rectangle",
+        "syntheticYaw": 30,
+        "syntheticPitch": 15
+      }
+    },
+    {
+      "name": "stop-restart-unmount",
+      "value": true
+    },
+    {
+      "name": "local-Mock-success-and-immutable-metadata",
+      "value": {
+        "state": "succeeded",
+        "kind": "hairstyle",
+        "templateId": "mock-hairstyle",
+        "mock": true
+      }
+    },
+    {
+      "name": "restore-task-without-false-original",
+      "value": {
+        "deleted": true,
+        "originalRetained": false
+      }
+    },
+    {
+      "name": "unified-plans",
+      "value": {
+        "count": 5
+      }
+    },
+    {
+      "name": "frozen-trial",
+      "value": {
+        "route": "pages/photo/photo",
+        "exhibit": true,
+        "candidateCount": 2
+      }
+    }
+  ]
+}

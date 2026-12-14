@@ -1,0 +1,31 @@
+{
+  "url": "https://mmbizwxaminiprogram-1258344707.cos.ap-guangzhou.myqcloud.com/xr-frame/demo/face.glb",
+  "retrieved": "2026-10-09",
+  "bytes": 130628,
+  "sha256": "e09aec67495c5565621b6bf657798e8f468c39f204cf95582d31f22567314e0d",
+  "bounds": {
+    "min": [
+      -1.004372000694275,
+      -0.8481219410896301,
+      -1.016646146774292
+    ],
+    "max": [
+      1.004372000694275,
+      1.8905160427093506,
+      1.4830290079116821
+    ]
+  },
+  "positionCount": 5476,
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "mean"
+    }
+  ],
+  "originalAssetHeader": {
+    "generator": "Khronos glTF Blender I/O v3.6.27",
+    "version": "2.0"
+  },
+  "includedInZip": false,
+  "license": "Official sample explicitly says external users may directly use; independent asset redistribution terms not found; keep official remote reference."
+}

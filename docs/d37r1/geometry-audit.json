@@ -1,0 +1,141 @@
+{
+  "head": {
+    "bounds": {
+      "min": [
+        -93.5262,
+        -156.291,
+        -148.62
+      ],
+      "max": [
+        93.2243,
+        122.739,
+        95.8199
+      ]
+    },
+    "vertices": 6102,
+    "triangles": 12100,
+    "note": "Existing asset includes neck; scope clipping is needed. Full cranium adequacy also inspected visually."
+  },
+  "hat": {
+    "bounds": {
+      "min": [
+        -0.16224108636379242,
+        -0.03443446010351181,
+        -0.1722601354122162
+      ],
+      "max": [
+        0.16136017441749573,
+        0.08951406180858612,
+        0.17771895229816437
+      ]
+    },
+    "sections": [
+      {
+        "y": -0.005,
+        "count": 493,
+        "bounds": {
+          "min": [
+            -0.1612783968448639,
+            -0.007984614931046963,
+            -0.16924931108951569
+          ],
+          "max": [
+            0.15593360364437103,
+            -0.002003641566261649,
+            0.177704319357872
+          ]
+        }
+      },
+      {
+        "y": 0.005,
+        "count": 955,
+        "bounds": {
+          "min": [
+            -0.09316407144069672,
+            0.002006933558732271,
+            -0.09938353300094604
+          ],
+          "max": [
+            0.09298008680343628,
+            0.007990163750946522,
+            0.09997674822807312
+          ]
+        }
+      },
+      {
+        "y": 0.015,
+        "count": 298,
+        "bounds": {
+          "min": [
+            -0.09088855981826782,
+            0.01246845256537199,
+            -0.09708331525325775
+          ],
+          "max": [
+            0.09091145545244217,
+            0.017829924821853638,
+            0.09819332510232925
+          ]
+        }
+      },
+      {
+        "y": 0.06,
+        "count": 267,
+        "bounds": {
+          "min": [
+            -0.08059937506914139,
+            0.05703132599592209,
+            -0.08674148470163345
+          ],
+          "max": [
+            0.08054974675178528,
+            0.06294199079275131,
+            0.08725058287382126
+          ]
+        }
+      }
+    ],
+    "authorDoubleSided": true,
+    "mouthReference": [
+      0,
+      0.005,
+      0
+    ],
+    "note": "Measured narrow crown ring at y=.005 vs broad brim at y=-.005. Ring reference is asset measurement, not wearer head detection."
+  },
+  "jeelizBridgeRegion": {
+    "min": [
+      -9.9388,
+      31.9275,
+      14.8717
+    ],
+    "max": [
+      9.291,
+      57.7188,
+      22.4475
+    ]
+  },
+  "d37ReferenceMismatch": {
+    "bridgeReference": [
+      0,
+      0.89,
+      0.045
+    ],
+    "jeelizOldFrameCenter": [
+      0,
+      0.8518399999999999,
+      0.7577
+    ],
+    "hatOldMouth": [
+      0,
+      1.361,
+      0
+    ],
+    "hatNewSupportReference": [
+      0,
+      1.22,
+      -1.04
+    ],
+    "status": "calibration/reference discrepancies verified numerically; screenshot pixel fit remains inferred, requires phone confirmation"
+  }
+}

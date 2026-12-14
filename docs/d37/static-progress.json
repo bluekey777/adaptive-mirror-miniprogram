@@ -1,0 +1,101 @@
+
+> scar-mirror-d37-verification@37.0.0 check
+> node tools/check_project.js
+
+{
+  "status": "PASS",
+  "counts": {
+    "js": 74,
+    "requires": 163,
+    "assets": 133,
+    "pages": 13,
+    "components": 2
+  },
+  "packageSizes": {
+    "main": 2093384,
+    "subpackage": 2983427,
+    "total": 5076811,
+    "kind": "uncompressed-source conservative estimate; not uploaded package size",
+    "subpackages": {
+      "packageTryon3d": 58621,
+      "packageTryonModels": 863934,
+      "packageTryonTextures": 2060872
+    }
+  },
+  "models": [
+    {
+      "file": "miniprogram/packageHat3d/assets/models/baseball-cap-v1.glb",
+      "triangles": 15716,
+      "bytes": 393088,
+      "external": false,
+      "sha256": "7c5c5f886d1b4e30732ceb6b55415acc5f5b9872ca1dc06bd0b78e1fc4bcdebc"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/bucket-hat-v1.glb",
+      "triangles": 13344,
+      "bytes": 338032,
+      "external": false,
+      "sha256": "145f75ad8a62447894dd740dd31d323e57f78b159c6428c05737edc5d5b026d0"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/face-proxy-canonical-v2.glb",
+      "triangles": 2208,
+      "bytes": 54168,
+      "external": false,
+      "sha256": "338c19383c444f63b1d96074281fdab21c65ccad6532972d103657eeaca38ec5"
+    },
+    {
+      "file": "miniprogram/packageHat3d/assets/models/face-proxy-v1.glb",
+      "triangles": 2208,
+      "bytes": 54136,
+      "external": false,
+      "sha256": "e1605ee17d36e06cf70309c372e88bbd395f46adb1ce84c445e69fcc4fc4cff5"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/SunglassesKhronos.glb",
+      "triangles": 13396,
+      "bytes": 371188,
+      "external": false,
+      "sha256": "25d72dd0869c99f94a3c0d6dfe0707714eca056e531f6ff77e7545719c86ab8c"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/jeeliz-rectangle.glb",
+      "triangles": 6948,
+      "bytes": 127360,
+      "external": false,
+      "sha256": "8e8b731e71bb206bf721e070abefaf8568a004d71fab3825175f81a11b23ef02"
+    },
+    {
+      "file": "miniprogram/packageTryonModels/assets/mediapipe-canonical-face.glb",
+      "triangles": 898,
+      "bytes": 87436,
+      "external": false,
+      "sha256": "4f3768a7b4230be69eef16b4f6317ab4b140438581dcb7a8d8693e9e221ce135"
+    }
+  ],
+  "failures": [],
+  "ignoredRetiredEyewear": [
+    {
+      "type": "file",
+      "value": "assets/square-glasses.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-thin-round.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-gray-square.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-amber-clear.png"
+    },
+    {
+      "type": "file",
+      "value": "assets/glasses-dark-sunglasses.png"
+    }
+  ],
+  "unchangedAppId": true,
+  "runtimeDependencies": []
+}

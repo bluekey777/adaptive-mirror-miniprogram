@@ -1,0 +1,18 @@
+{
+  "miniprogram/packageArDebug/components/head-lab/index.wxml": "8147dc73c4246305c4b6a546bb1b03be254eeb3dd625c12ed385d7928c8037bd",
+  "miniprogram/packageArDebug/components/head-lab/index.js": "03c734af3ed2becead19cafa0d2b6abfdd3e45ffbabc4749042f4f7d8bdce1cd",
+  "miniprogram/packageArDebug/components/head-lab/index.wxss": "75d4961f44da42b3a180538dd50f6d5ac20436bd174dea1e73e22af8e1f621a3",
+  "miniprogram/packageArDebug/components/head-lab/index.json": "36e9f094e85dbbf11197dd5020ab722c32835d4abf185e6b93ee03e0c8b6b544",
+  "miniprogram/packageArDebug/components/head-lab/definition.js": "d44e6756c4a7d1a29e569d5e0e7ba341c61f11f6f655fe2b1ea4e4f0e4242575",
+  "miniprogram/packageArDebug/components/bench-lab/index.wxml": "2d96a060276e01e56e34a79ae48c1ce9c3fccba1e7d7a4a4e8a113bc0493ad07",
+  "miniprogram/packageArDebug/components/bench-lab/index.js": "8b110231295ceb01546de0ba5d974d2edf3342f512b0a67fc20f5f255ce17342",
+  "miniprogram/packageArDebug/components/bench-lab/index.wxss": "75d4961f44da42b3a180538dd50f6d5ac20436bd174dea1e73e22af8e1f621a3",
+  "miniprogram/packageArDebug/components/bench-lab/index.json": "36e9f094e85dbbf11197dd5020ab722c32835d4abf185e6b93ee03e0c8b6b544",
+  "miniprogram/packageArDebug/lib/materials.js": "2bc5319d87d2a7037f5f21ecf6c8e09a2c1b781ca41593893f156e88e5ea3d19",
+  "miniprogram/packageArDebug/lib/debug-core.js": "ca306575220c948a20e2ad90d11b84ce834513267d9c703ed592693f556ac650",
+  "miniprogram/packageArDebug/pages/experiment/experiment.wxss": "2d74f4775b649071e188598bfaf5e937a066d82c7d75acae2ee10b9ad96879fb",
+  "miniprogram/packageArDebug/pages/experiment/experiment.wxml": "86dd1be7588f05766124a0f836189fece3086d7bc100e2d57bdf975afd5920db",
+  "miniprogram/packageArDebug/pages/experiment/experiment.json": "0b0d6cb4ca7845e25b30c23197f1e0ba472e02815416c38f606ec3f91f16e138",
+  "miniprogram/packageArDebug/pages/experiment/experiment.js": "5b243f2f426643af6af189ed0a53ded36c237d480c2cd8d49c0d7b52873977d6",
+  "miniprogram/app.json": "4d8359ca8d3a554f0e6db6a03a85f5e69f1f1e862d6e9fa901a709e57237516e"
+}

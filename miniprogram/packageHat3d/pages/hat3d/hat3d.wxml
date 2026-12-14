@@ -1,0 +1,48 @@
+<view class="page-shell hat-ui {{legacyUI ? '' : 'kumo-ui'}}">
+ <view class="title">实时帽饰试戴</view>
+ <view class="subtitle">{{styleName}}</view>
+ <view wx:if="{{helpOpen && !inspect}}" class="quick-guide">
+  <view class="guide-step"><text>1</text><view>开启相机<view class="muted">保持正面与适当距离</view></view></view>
+  <view class="guide-step"><text>2</text><view>比较两款<view class="muted">稍转头核对贴合</view></view></view>
+  <view class="guide-step"><text>3</text><view>留下选择<view class="muted">首选与备用由你决定</view></view></view>
+  <button class="text-button" bindtap="toggleHelp">收起指导</button>
+ </view>
+ <view class="preview-wrap">
+  <hat-tryon-3d wx:if="{{mounted}}" id="hat3d" width="{{pixelWidth}}" height="{{pixelHeight}}" frame-width="{{pixelWidth}}" frame-height="{{pixelHeight}}" style="width:{{cssWidth}}px;height:{{cssHeight}}px" model-id="{{selectedId}}" adjustment="{{adjustment}}" calibration="{{calibration}}" show-original="{{showOriginal}}" occlusion-off="{{occlusionOff}}" inspect="{{inspect}}" inspect-yaw="{{inspectYaw}}" inspect-pitch="{{inspectPitch}}" bind:status="onStatus" bind:failure="onFailure" bind:metrics="onMetrics"/>
+ </view>
+ <view class="status-text">{{status}}</view>
+ <view wx:if="{{mounted && !occlusionReady}}" class="muted">头部遮挡暂不可用，请重试后再确认选择。</view>
+ <view wx:if="{{!mounted && !inspect}}" class="row"><button class="button-primary" disabled="{{starting}}" bindtap="start">{{starting ? '正在准备…' : '开启实时试戴'}}</button><button wx:if="{{starting}}" class="button-secondary" bindtap="stop">取消</button></view>
+ <view class="model-tabs">
+  <button wx:for="{{models}}" wx:key="id" id="model-{{item.id}}" class="model-tab {{selectedId === item.id ? 'model-selected' : ''}}" data-id="{{item.id}}" bindtap="changeStyle"><image src="{{item.src}}" mode="aspectFit"/><view>{{index === 0 ? 'A' : 'B'}} · {{item.label}}</view></button>
+ </view>
+ <view wx:if="{{mounted && !inspect}}" class="row">
+  <button class="button-secondary" bindtouchstart="compareStart" bindtouchend="compareEnd" bindtouchcancel="compareEnd">按住看原画面</button>
+  <button class="text-button" bindtap="toggleFine">{{fineOpen ? '收起调整' : '位置微调'}}</button>
+ </view>
+ <view wx:if="{{fineOpen}}" class="card">
+  <view class="muted">每款分别保留调整；修改后请重新选定。</view>
+  <view class="control-row"><text>左右</text><button class="small-button" data-axis="offsetX" data-step="-0.02" bindtap="adjust">−</button><text>{{xLabel}}</text><button class="small-button" data-axis="offsetX" data-step="0.02" bindtap="adjust">+</button></view>
+  <view class="control-row"><text>上下</text><button class="small-button" data-axis="offsetY" data-step="-0.05" bindtap="adjust">−</button><text>{{yLabel}}</text><button class="small-button" data-axis="offsetY" data-step="0.05" bindtap="adjust">+</button></view>
+  <view class="control-row"><text>大小</text><button class="small-button" data-axis="scale" data-step="-0.05" bindtap="adjust">−</button><text>{{scaleLabel}}</text><button class="small-button" data-axis="scale" data-step="0.05" bindtap="adjust">+</button></view>
+  <view class="control-row"><text>角度</text><button class="small-button" data-axis="rotation" data-step="-5" bindtap="adjust">−</button><text>{{rotationLabel}}</text><button class="small-button" data-axis="rotation" data-step="5" bindtap="adjust">+</button></view>
+  <button class="text-button" bindtap="reset">重置这款</button>
+ </view>
+ <view wx:if="{{mounted && !inspect}}" class="choice-card">
+  <view class="row"><button class="button-primary" disabled="{{!faceVisible || !occlusionReady || occlusionOff}}" bindtap="choosePrimary">{{primaryId === selectedId ? '已选为首选' : '这款作为首选'}}</button><button class="button-secondary" disabled="{{!faceVisible || !occlusionReady || occlusionOff || primaryId === selectedId}}" bindtap="chooseBackup">{{backupId === selectedId ? '已选为备用' : '这款作为备用'}}</button></view>
+  <view class="choice-line">首选：{{primaryName}}</view><view class="choice-line">备用：{{backupName}}<button wx:if="{{backupId}}" class="text-button inline-button" bindtap="clearBackup">取消备用</button></view>
+  <input maxlength="400" value="{{choiceNote}}" bindinput="inputNote" placeholder="愿意尝试的理由（可选）" class="choice-note"/>
+  <button class="button-primary" disabled="{{!primaryId || !faceVisible || !occlusionReady || occlusionOff}}" bindtap="savePlan">保存我的选择</button>
+  <view class="muted">不喜欢可以继续比较或结束，备用也可暂不选。</view>
+ </view>
+ <view wx:if="{{inspect}}" class="card"><view class="muted">模型查看：模拟姿态，未开启相机</view><button class="small-button" data-yaw="0" bindtap="inspectAngle">正面</button><button class="small-button" data-yaw="30" bindtap="inspectAngle">左转</button><button class="small-button" data-yaw="-30" bindtap="inspectAngle">右转</button><button class="small-button" data-pitch="20" bindtap="inspectAngle">低头</button><button class="small-button" data-pitch="-20" bindtap="inspectAngle">抬头</button></view>
+ <view class="row"><button wx:if="{{mounted && !inspect}}" class="text-button" bindtap="stop">停止相机</button><button wx:if="{{!helpOpen && !inspect}}" class="text-button" bindtap="toggleHelp">使用指导</button><button wx:if="{{!inspect}}" class="text-button" bindtap="back2D">二维实时试戴</button></view>
+ <view class="muted footnote">三维样帽提供搭配预览，实际佩戴仍需核对。</view>
+ <button class="small-button debug-toggle" bindtap="toggleDebug">{{debugOpen ? '收起开发诊断' : '开发诊断'}}</button>
+ <view wx:if="{{debugOpen}}" class="card muted">
+  <view>模型 {{modelRevision}} · FPS {{fps}} · 有效跟踪 {{validPercent}}%</view><view>{{tracking}} · {{poseLabel}} · 滤波 {{filter}}</view><view>{{acquisitionLabel}}</view><view>{{modelFitLabel}}</view><view>错误码 {{errorCode || '—'}} · {{buildTag}}</view>
+  <view class="row"><button class="small-button" disabled="{{!mounted || inspect}}" bindtap="startTrace">记录10秒</button><button class="small-button" bindtap="copyTrace">复制诊断</button></view><view>{{traceLabel}}</view>
+  <button class="text-button" bindtap="toggleOcclusion">{{occlusionOff ? '恢复头部遮挡' : '诊断：暂时关闭头部遮挡'}}</button>
+  <view class="muted">诊断仅暂存本次会话，复制后由你决定是否提供。</view>
+ </view>
+</view>

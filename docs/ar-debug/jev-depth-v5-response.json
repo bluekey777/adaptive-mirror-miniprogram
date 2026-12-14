@@ -1,0 +1,21 @@
+[
+  {
+    "model": "jev-1.13.0",
+    "answers": {
+      "experiment": {
+        "type": "choice",
+        "choice": "blend_guard_and_live_readback",
+        "confidence": 1.0,
+        "probabilities": {
+          "blend_guard_and_live_readback": 1.0,
+          "alpha_zero_only": 0.0,
+          "accept_v4": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 613,
+      "output_tokens": 54
+    }
+  }
+]

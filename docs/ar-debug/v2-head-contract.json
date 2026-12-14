@@ -1,0 +1,9 @@
+{
+  "headTags": [
+    "<xr-gltf wx:if=\"{{loaded}}\" id=\"face\" node-id=\"face\" position=\"0 0 0\" rotation=\"0 0 0\" scale=\"1 1 1\" model=\"official-face\" visible=\"{{mode !== 'off' && showHead}}\" never-cull=\"{{mode !== 'off' && showHead}}\" />",
+    "<xr-gltf wx:if=\"{{loaded}}\" id=\"face\" node-id=\"face\" position=\"0 0 0\" rotation=\"0 0 0\" scale=\"1 1 1\" model=\"official-face\" visible=\"{{mode !== 'off' && showHead}}\" never-cull=\"{{mode !== 'off' && showHead}}\" />"
+  ],
+  "headRenderBlock": "this.head.transform.setData({scale:Array(3).fill(core.cleanScale(this.properties.headScale)),visible:state.headVisible&&this.properties.showHead});\n   for(let i=0;i<this.head.gltf.meshes.length;i++){const mesh=this.head.gltf.meshes[i];if(active&&state.mode==='translucent'&&this.properties.materialPath!=='custom'){const original=this.head.originalMaterials[i];original.alphaMode='BLEND';original.renderQueue=3000;original.setVector('u_baseColorFactor',this.sys.Vector4.createFromNumber(.15,.65,1,.4));original.setRenderStates(core.renderStates('translucent','head'));mesh.material=original;}else mesh.material=headMaterial.material;}\n   ",
+  "headContractSHA256": "ea3b3cb0a655436a6dd449a9720a8bfd5d58c1e87914f621e1bd692d96434646",
+  "status": "UNCHANGED"
+}

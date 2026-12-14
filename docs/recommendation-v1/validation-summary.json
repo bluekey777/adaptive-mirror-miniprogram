@@ -1,0 +1,38 @@
+{
+  "verifiedImplementationCommit": "6011fea023164ce03e8c7b8cb8a2f985249bfc90",
+  "workflowUrl": "https://github.com/bluekey777/face/actions/runs/38115264193",
+  "artifactUrl": "https://github.com/bluekey777/face/actions/runs/38115264193/artifacts/11693102525",
+  "tests": {
+    "passed": 310,
+    "failed": 0,
+    "skipped": 0,
+    "singleSelections": 96,
+    "multiSelectionCombinations": 1008
+  },
+  "projectCheck": "PASS",
+  "libraryVersion": "material-library-1.0.0",
+  "statusCounts": {
+    "ready": 28,
+    "in_progress": 2,
+    "planned": 29
+  },
+  "emptySingleSelections": 16,
+  "emptyReason": "No ready neck material reaches the region admission threshold",
+  "diversityViolations": 0,
+  "timings": [
+    {
+      "count": 100,
+      "iterations": 30,
+      "medianMs": 0.788,
+      "p95Ms": 2.73
+    },
+    {
+      "count": 1000,
+      "iterations": 30,
+      "medianMs": 4.148,
+      "p95Ms": 7.312
+    }
+  ],
+  "timingEnvironment": "Node v22.23.3; host benchmark only, not WeChat phone timing",
+  "deviceVerification": "Not executed in this run; WeChat DevTools and phone validation remain required"
+}

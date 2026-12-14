@@ -1,0 +1,24 @@
+{
+  "source": "Jeeliz FaceFilter glassesVTO/models3D/face.json",
+  "commit": "6f2695120b992511fd6cb1fd80c600bb957cd08c",
+  "license": "Apache-2.0",
+  "sourceSHA256": "8a4bd49f33d15c246e76286ac04f9f0b3d8473375be2599e2719003481c81d70",
+  "outputSHA256": "90a09523209f45615c08e46b9a0ec6c7fab08f7b3af86fff35cc1f376a9bfe1a",
+  "positionsUnchanged": true,
+  "indicesUnchanged": true,
+  "vertices": 6102,
+  "triangles": 12100,
+  "bounds": {
+    "min": [
+      -93.52619934082031,
+      -156.29100036621094,
+      -148.6199951171875
+    ],
+    "max": [
+      93.22429656982422,
+      122.73899841308594,
+      95.81990051269531
+    ]
+  },
+  "bytes": 220292
+}

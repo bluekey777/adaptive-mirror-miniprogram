@@ -1,0 +1,8 @@
+{
+  "attempted": true,
+  "helper": "existing configured call_jev.py, reused unchanged",
+  "photosTransmitted": false,
+  "result": "HTTP 529; no decision result available",
+  "fallback": "Use pinned official source, licensed geometry measurements, automated and native renderer checks",
+  "retry": "no automatic retry"
+}

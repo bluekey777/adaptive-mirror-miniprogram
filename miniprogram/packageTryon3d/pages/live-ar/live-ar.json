@@ -1,0 +1,15 @@
+{
+  "navigationBarTitleText": "自适造型镜",
+  "navigationBarBackgroundColor": "#E7EEF4",
+  "backgroundColor": "#E7EEF4",
+  "backgroundColorTop": "#E7EEF4",
+  "backgroundColorBottom": "#E7EEF4",
+  "usingComponents": {
+    "accessory-ar-renderer": "../../components/accessory-ar-renderer/index",
+    "verified-eyewear": "../../components/verified-eyewear/index",
+    "verified-eyewear-bench": "../../components/verified-eyewear-bench/index",
+    "verified-headwear": "../../components/verified-headwear/index",
+    "verified-headwear-bench": "../../components/verified-headwear-bench/index",
+    "verified-pair": "../../components/verified-pair/index"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "baselineRuntimeFiles": 265,
+  "unchangedRuntimeFiles": 258,
+  "allowedARChanges": [
+    "miniprogram/packageTryon3d/components/accessory-ar-renderer/index.js",
+    "miniprogram/packageTryon3d/data/catalog.js",
+    "miniprogram/packageTryon3d/lib/asset-calibration.js",
+    "miniprogram/packageTryon3d/lib/face-depth-material.js",
+    "miniprogram/packageTryon3d/pages/live-ar/live-ar.js",
+    "miniprogram/packageTryon3d/pages/live-ar/live-ar.wxml",
+    "miniprogram/packageTryon3d/pages/live-ar/live-ar.wxss"
+  ],
+  "originalMainAppAndExhibit": "all byte-identical to D37",
+  "staticAIAndServer": "all byte-identical to D37",
+  "newUserPhotoCopies": false
+}
